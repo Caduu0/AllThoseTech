@@ -1,0 +1,113 @@
+{
+  "quest.265248CBC589E143.title": "Addon de Velocidade Nível 2",
+  "quest.213367C75B448D59.quest_desc": [
+    "Mais produção com a mesma entrada.",
+    "Bancada: 5x Plastic Plate, 2x Barra de Electro, Lente Endérica, Plating.",
+  ],
+  "quest.22115A82AD9AF0C7.title": "Núcleo de Máquina de Elite",
+  "quest.0CE94DA1B7678E10.quest_desc": [
+    "Cria peças avançadas com laser.",
+    "Bancada: 3x Plating, 2x Portão de Fluxo, 2x Plastic Plate, Lingote de Duratium, Composto Endérico.",
+  ],
+  "quest.265248CBC589E143.quest_desc": [
+    "Um addon de velocidade mais forte. Os níveis vão até 9.",
+    "Bancada: 3x Plastic Plate, 2x Complemento de Velocidade, 2x Silício, Extensor de Complemento de Máquina, Bloco de Bioaço.",
+  ],
+  "quest.03B0FE6A0B69D39F.quest_desc": [
+    "Um addon de eficiência mais forte.",
+    "Bancada: 3x Plastic Plate, 2x Complemento de Eficiência, 2x Silício, Extensor de Complemento de Máquina, Bloco de Electro.",
+  ],
+  "quest.0AE4FE76342F31CA.title": "Absorvedor de Táquions",
+  "quest.796A069F05C27AD3.quest_desc": [
+    "Permite ao laser caçar mobs.",
+    "Bancada: 5x Plastic Plate, 2x Motor, Iron Sword, Plating.",
+  ],
+  "quest.7D72DADB3272101C.quest_desc": [
+    "Processa mais itens de uma vez.",
+    "Bancada: 3x Plastic Plate, 2x Complemento de Câmara de Processamento Auxiliar, 2x Comparator, Extensor de Complemento de Máquina, Bloco de Electro.",
+  ],
+  "quest.62D6FA36C8BD8629.title": "Extrator de Rocha Matriz",
+  "quest.56C68314350BEA85.quest_desc": [
+    "Carrega suas ferramentas e armadura.",
+    "Bancada: 3x Baú de Madeira, 2x Barra de Aço, 2x Tubo de Energia, Dispenser, Bloco de Redstone.",
+  ],
+  "quest.2F22E7C6784095A5.title": "Núcleo de Máquina Ultra",
+  "quest.04FD3601CECB9E9E.quest_desc": [
+    "Transforma um laser em pedreira.",
+    "Bancada: 5x Plastic Plate, 2x Motor, Picareta de Diamante, Plating.",
+  ],
+  "quest.0AE4FE76342F31CA.quest_desc": [
+    "Uma fonte de energia avançada.",
+    "Bancada: 6x Supercondutor, 2x Compensador de Heisenberg, Painel Solar Grande.",
+  ],
+  "quest.0CE94DA1B7678E10.title": "Forja Atômica",
+  "quest.5A1CF0A9128700C1.quest_desc": [
+    "Resfria fluidos e materiais.",
+    "Bancada: 5x Lingote de Ferro, 2x Ice, Motor, Cauldron.",
+  ],
+  "quest.796A069F05C27AD3.title": "Complemento de Caçador",
+  "quest.6CD6D39E0AE29FFA.title": "Armazenamento de Energia Grande",
+  "quest.56C68314350BEA85.title": "Carregador de Equipamentos",
+  "quest.5C4893CCADB7B81E.quest_desc": [
+    "Permite minerar com Toque Suave.",
+    "Bancada: 5x Plastic Plate, 2x Lã, Picareta de Diamante, Plating.",
+  ],
+  "quest.52AAA122319BEA21.title": "&4&n&oDireitos Autorais",
+  "quest.657935DA7B21EEC6.quest_desc": [
+    "O núcleo final, usado pelo Rabo Piggy.",
+    "Bancada: 8x Promécio, Supercondutor.",
+  ],
+  "quest.08641B62958AE74B.title": "Laser Endérico",
+  "quest.6CD6D39E0AE29FFA.quest_desc": [
+    "Uma bateria grande.",
+    "Bancada: 3x Bateria Avançada, 2x Bobina Magnética, 2x Barra de Aço, Portão de Fluxo, Recipiente Suspeito.",
+  ],
+  "quest.3E3FCBF41F859823.quest_desc": [
+    "O início dos níveis avançados.",
+    "Bancada: 8x Plating, Composto Endérico.",
+  ],
+  "quest.0EE8F854DD484402.quest_desc": [
+    "Um módulo avançado muito poderoso.",
+    "Bancada: 4x Pastilha de Plutônio, 4x Compensador de Heisenberg, Tnt.",
+  ],
+  "quest.03B0FE6A0B69D39F.title": "Addon de Eficiência Nível 2",
+  "quest.5C4893CCADB7B81E.title": "Complemento de Toque Suave",
+  "quest.657935DA7B21EEC6.title": "Núcleo de Máquina Supremo",
+  "quest.3964DB85EA8B0EEA.title": "Porto de Drones",
+  "quest.0EE8F854DD484402.title": "Módulo Manhattan",
+  "quest.641EAF49D81A38AC.title": "Addon de Capacitor Nível 2",
+  "quest.04FD3601CECB9E9E.title": "Complemento de Pedreira",
+  "quest.08641B62958AE74B.quest_desc": [
+    "Alimenta a Forja Atômica e minera com luz.",
+    "Bancada: 3x Plating, 2x Carbon Fibre, 2x Motor, Lente Endérica, Barra de Electro.",
+  ],
+  "quest.213367C75B448D59.title": "Complemento de Rendimento",
+  "quest.5A1CF0A9128700C1.title": "Resfriador Industrial",
+  "quest.7D72DADB3272101C.title": "Addon de Processamento Nível 2",
+  "quest.741D031A9669FDE1.title": "Supercondutor",
+  "quest.3E3FCBF41F859823.title": "Núcleo de Máquina Avançado",
+  "quest.741D031A9669FDE1.quest_desc": [
+    "Move enormes quantidades de energia.",
+    "Bancada: Duto de Supercondutor.",
+  ],
+  "quest.22115A82AD9AF0C7.quest_desc": [
+    "Um núcleo de quinto nível.",
+    "Bancada: 8x Lingote de Adamante, Motor de Computação Avançada.",
+  ],
+  "quest.3964DB85EA8B0EEA.quest_desc": [
+    "Envia itens por drone a longas distâncias.",
+    "Bancada: 3x Plating, 2x Motor de Computação Avançada, 2x Motor, Inteligência Profana, Supercondutor.",
+  ],
+  "quest.2F22E7C6784095A5.quest_desc": [
+    "Um núcleo de sexto nível.",
+    "Bancada: 8x Lingote de Duratium, Recipiente Suspeito.",
+  ],
+  "quest.641EAF49D81A38AC.quest_desc": [
+    "Mais reserva de energia para máquinas.",
+    "Bancada: 3x Plastic Plate, 2x Complemento de Capacitor, 2x Tubo de Energia, Extensor de Complemento de Máquina, Energite Block.",
+  ],
+  "quest.62D6FA36C8BD8629.quest_desc": [
+    "Extrai recursos de depósitos.",
+    "Bancada: 3x Plating, 2x Lingote de Duratium, 2x Motor, Cristal Sobrecarregado, Compensador de Heisenberg.",
+  ],
+}

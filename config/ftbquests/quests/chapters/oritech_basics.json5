@@ -1,0 +1,646 @@
+{
+  id: "46B1B7EF2F138611",
+  group: "084888D56687E3B4",
+  order_index: 0,
+  icon: {
+    id: "oritech:assembler",
+    count: 1,
+  },
+  filename: "oritech_basics",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "2003D3CF10B9FA8D",
+  quests: [
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "2003D3CF10B9FA8D",
+      tasks: [
+        {
+          id: "799A85F9F61ABE41",
+          type: "item",
+          item: {
+            id: "oritech:basic_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "79D2AF27DCD6253F",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "2003D3CF10B9FA8D",
+      ],
+      size: 1.0,
+      id: "65F8825DF44BDCBF",
+      tasks: [
+        {
+          id: "10F211B88A0E0C8B",
+          type: "item",
+          item: {
+            id: "oritech:pulverizer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "077078575361637D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "65F8825DF44BDCBF",
+      ],
+      size: 1.0,
+      id: "25B5B6BD0DF97C8C",
+      tasks: [
+        {
+          id: "475DBE7113134006",
+          type: "item",
+          item: {
+            id: "oritech:powered_furnace",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "57528F126A641E3E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "25B5B6BD0DF97C8C",
+      ],
+      size: 1.0,
+      id: "7D29A364722C7DEB",
+      tasks: [
+        {
+          id: "2872F3983103A038",
+          type: "item",
+          item: {
+            id: "oritech:assembler",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "74924418FD809D0D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "7D29A364722C7DEB",
+      ],
+      size: 1.0,
+      id: "51787908F95248D3",
+      tasks: [
+        {
+          id: "0FD2BBDE2C246000",
+          type: "item",
+          item: {
+            id: "oritech:foundry",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "41A4A0C59D0DCA45",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "65F8825DF44BDCBF",
+      ],
+      size: 1.0,
+      id: "26DD7258C1C3E073",
+      tasks: [
+        {
+          id: "323DFF9878B9F150",
+          type: "item",
+          item: {
+            id: "oritech:fragment_forge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2DF3DCC9D4233F27",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "26DD7258C1C3E073",
+      ],
+      size: 1.25,
+      id: "0457365EB46A292D",
+      tasks: [
+        {
+          id: "5BD28AACAEDC20C6",
+          type: "item",
+          item: {
+            id: "oritech:centrifuge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5B981041277E6F47",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "2003D3CF10B9FA8D",
+      ],
+      size: 1.0,
+      id: "73AF6A519663F4DD",
+      tasks: [
+        {
+          id: "25BA8DDE26C9F451",
+          type: "item",
+          item: {
+            id: "oritech:energy_pipe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3BB999570467895C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2003D3CF10B9FA8D",
+      ],
+      size: 1.0,
+      id: "1C9A7A4A8BEE5B3B",
+      tasks: [
+        {
+          id: "3AD2B62A8E9CC1E6",
+          type: "item",
+          item: {
+            id: "oritech:fluid_pipe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "08135AF692BC5E04",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "7D29A364722C7DEB",
+      ],
+      size: 1.25,
+      id: "2B04574E74807A48",
+      tasks: [
+        {
+          id: "5D567AE7B4834D14",
+          type: "item",
+          item: {
+            id: "oritech:item_pipe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4C3A560C60372D24",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "7D29A364722C7DEB",
+      ],
+      size: 1.0,
+      id: "2657D8B0B06F1554",
+      tasks: [
+        {
+          id: "489CCE7BC58E8A44",
+          type: "item",
+          item: {
+            id: "oritech:machine_core_1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "623A2738678AE734",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "2657D8B0B06F1554",
+      ],
+      size: 1.0,
+      id: "5389BEBBAB91818E",
+      tasks: [
+        {
+          id: "6283BADE69D685E7",
+          type: "item",
+          item: {
+            id: "oritech:machine_core_2",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5869635ABD58D9E2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "5389BEBBAB91818E",
+      ],
+      size: 1.25,
+      id: "12736255162B5587",
+      tasks: [
+        {
+          id: "6390DC0135E735A7",
+          type: "item",
+          item: {
+            id: "oritech:machine_core_3",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "660D37A591585EC8",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "7D29A364722C7DEB",
+      ],
+      size: 1.0,
+      id: "215F683B4CD015FA",
+      tasks: [
+        {
+          id: "0C06013EE47A23D4",
+          type: "item",
+          item: {
+            id: "oritech:lava_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5D7D65F4444E9E4E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "215F683B4CD015FA",
+      ],
+      size: 1.0,
+      id: "344FA57C62ADAFA6",
+      tasks: [
+        {
+          id: "51CF1AA4B1452F92",
+          type: "item",
+          item: {
+            id: "oritech:fuel_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "34DD1273DEAEF740",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "344FA57C62ADAFA6",
+      ],
+      size: 1.0,
+      id: "429220D3C67081FE",
+      tasks: [
+        {
+          id: "39DFE02DEBE86B69",
+          type: "item",
+          item: {
+            id: "oritech:steam_engine",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "37824D6CAA1CB4BF",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "429220D3C67081FE",
+      ],
+      size: 1.25,
+      id: "344A6B390FEE0863",
+      tasks: [
+        {
+          id: "66A162A347368B14",
+          type: "item",
+          item: {
+            id: "oritech:bio_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "126BE8FDBF5D2CBB",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "51787908F95248D3",
+      ],
+      size: 1.0,
+      id: "541621FF175126CE",
+      tasks: [
+        {
+          id: "1EEFE3E3CDA730F9",
+          type: "item",
+          item: {
+            id: "oritech:refinery",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4C62360DFF952892",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "541621FF175126CE",
+      ],
+      size: 1.25,
+      id: "5EB040458083A319",
+      tasks: [
+        {
+          id: "2CDB5FB1B57EDB8B",
+          type: "item",
+          item: {
+            id: "oritech:refinery_chamber_module",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "403AF77091A9E787",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2657D8B0B06F1554",
+      ],
+      size: 1.0,
+      id: "5BF061FA6730636E",
+      tasks: [
+        {
+          id: "2EF6DC10C6472EB3",
+          type: "item",
+          item: {
+            id: "oritech:machine_speed_addon",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2D2F3D6C8A190185",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5BF061FA6730636E",
+      ],
+      size: 1.0,
+      id: "3FE7B9E09AB2D2C3",
+      tasks: [
+        {
+          id: "349B4E892D5D5178",
+          type: "item",
+          item: {
+            id: "oritech:machine_efficiency_addon",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5B2435BE8768E792",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "3FE7B9E09AB2D2C3",
+      ],
+      size: 1.25,
+      id: "15E8824EDFC93201",
+      tasks: [
+        {
+          id: "05C95449AC6558F0",
+          type: "item",
+          item: {
+            id: "oritech:machine_capacitor_addon",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "707BF6D9DB9D2FBF",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 5.25,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "728B7AA74D6862C2",
+      tasks: [
+        {
+          id: "4768DC383A093073",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

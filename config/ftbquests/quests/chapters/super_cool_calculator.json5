@@ -1,0 +1,613 @@
+{
+  id: "552FC3129CB5EE4E",
+  group: "2D94C833B9097DA3",
+  order_index: 1,
+  icon: {
+    id: "scc:logic_calculator",
+    count: 1,
+  },
+  filename: "super_cool_calculator",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "208B487D76D01F59",
+  quests: [
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "208B487D76D01F59",
+      tasks: [
+        {
+          id: "3313B928BE631311",
+          type: "item",
+          item: {
+            id: "scc:logic_calculator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3E6071CEFC8ED2F9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "208B487D76D01F59",
+      ],
+      size: 1.0,
+      id: "3D90B8D5C93EB58D",
+      tasks: [
+        {
+          id: "54D7415073A8C718",
+          type: "item",
+          item: {
+            id: "scc:calculator_controller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "576A12E21C58C868",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "3D90B8D5C93EB58D",
+      ],
+      size: 1.0,
+      id: "5BC6AAAF4DB0DCAF",
+      tasks: [
+        {
+          id: "7DA0254CA0C92DB6",
+          type: "item",
+          item: {
+            id: "scc:calculator_monitor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "34B1C3C06FABB3D0",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "5BC6AAAF4DB0DCAF",
+      ],
+      size: 1.0,
+      id: "3E7BEF49EB8D3319",
+      tasks: [
+        {
+          id: "67E34F851C83CEE0",
+          type: "item",
+          item: {
+            id: "scc:calculation_crafter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "08723ACE81EAE638",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "208B487D76D01F59",
+      ],
+      size: 1.0,
+      id: "028C1186F93B08BC",
+      tasks: [
+        {
+          id: "10FDE12730E9AA8B",
+          type: "item",
+          item: {
+            id: "scc:item_storage",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4DE460B7C7B24CBF",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "028C1186F93B08BC",
+      ],
+      size: 1.0,
+      id: "4C83FC066F835C93",
+      tasks: [
+        {
+          id: "6C69B86321287874",
+          type: "item",
+          item: {
+            id: "scc:fluid_storage",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5A32806699E2A67C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "4C83FC066F835C93",
+      ],
+      size: 1.0,
+      id: "4F469A88DE5A759A",
+      tasks: [
+        {
+          id: "7B19AA1D8C88333B",
+          type: "item",
+          item: {
+            id: "scc:energy_storage",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7C406D08518195B4",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "4F469A88DE5A759A",
+      ],
+      size: 1.25,
+      id: "17B8E8D098346762",
+      tasks: [
+        {
+          id: "671835B6F220514B",
+          type: "item",
+          item: {
+            id: "scc:crafting_terminal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "64EB9B70AF033204",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "3E7BEF49EB8D3319",
+      ],
+      size: 1.0,
+      id: "72BCA64D1C99FBB4",
+      tasks: [
+        {
+          id: "017B7B1AEB6F0974",
+          type: "item",
+          item: {
+            id: "scc:processing_calculator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5B4486C7108656D9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "72BCA64D1C99FBB4",
+      ],
+      size: 1.0,
+      id: "43A2D0F79191EF8E",
+      tasks: [
+        {
+          id: "5EA56097454B580A",
+          type: "item",
+          item: {
+            id: "scc:processing_calculator_red_dwarf",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "549649C2B7E79D2A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "43A2D0F79191EF8E",
+      ],
+      size: 1.25,
+      id: "545258578EAF39BB",
+      tasks: [
+        {
+          id: "41CFBCEA6B1FFE29",
+          type: "item",
+          item: {
+            id: "scc:job_accelerator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1084382164589544",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "1D433A07C11C06D8",
+      tasks: [
+        {
+          id: "6184703E2CB15C40",
+          type: "item",
+          item: {
+            id: "scc_machinery:machine_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4403C7D07985B9EC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "1D433A07C11C06D8",
+      ],
+      size: 1.0,
+      id: "300CD0479F3A8CFC",
+      tasks: [
+        {
+          id: "4A1EA3A7F189A50B",
+          type: "item",
+          item: {
+            id: "scc_machinery:smelting_calculator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "35F8D7E07D5398EA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "300CD0479F3A8CFC",
+      ],
+      size: 1.0,
+      id: "2CF319312E5904A3",
+      tasks: [
+        {
+          id: "5D8F0930CE23D296",
+          type: "item",
+          item: {
+            id: "scc_machinery:crushing_calculator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "43BACBCD1FF494F2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2CF319312E5904A3",
+      ],
+      size: 1.0,
+      id: "34B7DF3DD9A9132A",
+      tasks: [
+        {
+          id: "1146505022B8C413",
+          type: "item",
+          item: {
+            id: "scc_machinery:pressing_calculator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "755E896BAFB455AA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "34B7DF3DD9A9132A",
+      ],
+      size: 1.25,
+      id: "020838E31E40DEA7",
+      tasks: [
+        {
+          id: "03A5490AD192A1FB",
+          type: "item",
+          item: {
+            id: "scc_machinery:alloying_calculator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1861E1AA99C60FED",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "2CF319312E5904A3",
+      ],
+      size: 1.0,
+      id: "4889F6A5A2605707",
+      tasks: [
+        {
+          id: "50BC2B2F0CCB68C7",
+          type: "item",
+          item: {
+            id: "scc_machinery:star_collector",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1D051CC5FA214C5B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "4889F6A5A2605707",
+      ],
+      size: 1.25,
+      id: "5470C2B476056FFF",
+      tasks: [
+        {
+          id: "28EF1C6C05FA3D83",
+          type: "item",
+          item: {
+            id: "scc_machinery:dyson_capacitor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "106BC7E7571BDA73",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 3.75,
+      shape: "square",
+      size: 1.0,
+      id: "7E0148A0FB78C8AD",
+      tasks: [
+        {
+          id: "104C5163625E8599",
+          type: "item",
+          item: {
+            id: "scc_defense:bastion_calculator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0B140A094E15712B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "7E0148A0FB78C8AD",
+      ],
+      size: 1.0,
+      id: "1FCC451DEFC83F8A",
+      tasks: [
+        {
+          id: "617E2B319B6FDF67",
+          type: "item",
+          item: {
+            id: "scc_defense:star_tower",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3FE6D24561E5D09E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "1FCC451DEFC83F8A",
+      ],
+      size: 1.0,
+      id: "32F19EBF567175B6",
+      tasks: [
+        {
+          id: "4F01FDC00133A716",
+          type: "item",
+          item: {
+            id: "scc_defense:star_shield",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0CE321767E99DE6B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 4.5,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "665F7939B8A78190",
+      tasks: [
+        {
+          id: "6A26E889755DA11A",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

@@ -1,0 +1,634 @@
+{
+  id: "1BD44FECF19384B1",
+  group: "0DFDE9082B56AC3C",
+  order_index: 1,
+  icon: {
+    id: "sfm:manager",
+    count: 1,
+  },
+  filename: "automation_logic",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "68237959306D5075",
+  quests: [
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "68237959306D5075",
+      tasks: [
+        {
+          id: "067824D8C0BF2E67",
+          type: "item",
+          item: {
+            id: "sfm:cable",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0D464A9D7FC291EA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "68237959306D5075",
+      ],
+      size: 1.0,
+      id: "0C21ED86231A4091",
+      tasks: [
+        {
+          id: "07923D82A77BED2B",
+          type: "item",
+          item: {
+            id: "sfm:manager",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7857AA5940EBDCE7",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "0C21ED86231A4091",
+      ],
+      size: 1.0,
+      id: "2F5D1D7952F61AA4",
+      tasks: [
+        {
+          id: "5863DFCC261390FF",
+          type: "item",
+          item: {
+            id: "sfm:disk",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "50926957F4075362",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "2F5D1D7952F61AA4",
+      ],
+      size: 1.0,
+      id: "22B7B38E72D2BBFF",
+      tasks: [
+        {
+          id: "373B6A18D2286168",
+          type: "item",
+          item: {
+            id: "sfm:labelgun",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "79245A66CF6ED762",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "22B7B38E72D2BBFF",
+      ],
+      size: 1.25,
+      id: "7585BC531464A84A",
+      tasks: [
+        {
+          id: "1FE3FCC94E8AECD5",
+          type: "item",
+          item: {
+            id: "sfm:printing_press",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "237DCB9057AB8277",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "588B9352E136615F",
+      tasks: [
+        {
+          id: "7B0563A5746F56D3",
+          type: "item",
+          item: {
+            id: "modularrouters:modular_router",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6E78DDE189CDBF75",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "588B9352E136615F",
+      ],
+      size: 1.0,
+      id: "720F90725749A687",
+      tasks: [
+        {
+          id: "0B35E0B9CA9E8FB4",
+          type: "item",
+          item: {
+            id: "modularrouters:sender_module_1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "584C5E2E12141959",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "720F90725749A687",
+      ],
+      size: 1.0,
+      id: "0C61905435AC3027",
+      tasks: [
+        {
+          id: "770612FF6C9DBA2F",
+          type: "item",
+          item: {
+            id: "modularrouters:puller_module_1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4555ABD67A89110C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "0C61905435AC3027",
+      ],
+      size: 1.25,
+      id: "12D3A32A84CB2EA5",
+      tasks: [
+        {
+          id: "5C12DE6A48804216",
+          type: "item",
+          item: {
+            id: "modularrouters:speed_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "66CE4CCD2BC6A007",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "016007C5CD07B2BE",
+      tasks: [
+        {
+          id: "69D1C3FD2FDBC05D",
+          type: "item",
+          item: {
+            id: "routers:router_manager",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "55A7057B2527E629",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "016007C5CD07B2BE",
+      ],
+      size: 1.0,
+      id: "23A680D16E906F79",
+      tasks: [
+        {
+          id: "497BC1A64A870AC4",
+          type: "item",
+          item: {
+            id: "routers:importer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6BD259701EDD2EC9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "23A680D16E906F79",
+      ],
+      size: 1.0,
+      id: "1011529FF3FD88A5",
+      tasks: [
+        {
+          id: "32F80576ABE05015",
+          type: "item",
+          item: {
+            id: "routers:exporter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "771710ED7BF2934C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "1011529FF3FD88A5",
+      ],
+      size: 1.25,
+      id: "5DE49339905AEDE6",
+      tasks: [
+        {
+          id: "0D7A0841D9DB1099",
+          type: "item",
+          item: {
+            id: "routers:distributor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "13F656E81C73D28E",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "21157951F9E64474",
+      tasks: [
+        {
+          id: "24D1C4EAF6491064",
+          type: "item",
+          item: {
+            id: "morered:red_alloy_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "761924E5D5F04058",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "21157951F9E64474",
+      ],
+      size: 1.0,
+      id: "65187AEBE2EC5F05",
+      tasks: [
+        {
+          id: "0FAC9D2614FFBDA0",
+          type: "item",
+          item: {
+            id: "morered:soldering_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0C4FF3B4DAA297F9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "0B5EC1B512C4039C",
+      tasks: [
+        {
+          id: "1DD5AF05ED7E6260",
+          type: "item",
+          item: {
+            id: "integrateddynamics:menril_sapling",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6ECBEFE922AB9FA7",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "0B5EC1B512C4039C",
+      ],
+      size: 1.0,
+      id: "65974F6A65B0F084",
+      tasks: [
+        {
+          id: "49F74E311FEDE6A1",
+          type: "item",
+          item: {
+            id: "integrateddynamics:drying_basin",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "17F15B54ADFBB254",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "65974F6A65B0F084",
+      ],
+      size: 1.0,
+      id: "5F87672C8EB6E94B",
+      tasks: [
+        {
+          id: "46522B678DD4324C",
+          type: "item",
+          item: {
+            id: "integrateddynamics:squeezer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2C37B3D4C41F47C2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5F87672C8EB6E94B",
+      ],
+      size: 1.0,
+      id: "3A17463E920D7C57",
+      tasks: [
+        {
+          id: "62A0CA727B87A652",
+          type: "item",
+          item: {
+            id: "integrateddynamics:cable",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "77539CD777E131AB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "3A17463E920D7C57",
+      ],
+      size: 1.0,
+      id: "3CF0CC0301FC91AA",
+      tasks: [
+        {
+          id: "2B84B01C5A00F8EF",
+          type: "item",
+          item: {
+            id: "integrateddynamics:variable",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5F1D0A36E34F732F",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "3CF0CC0301FC91AA",
+      ],
+      size: 1.25,
+      id: "10D9CC41AC592788",
+      tasks: [
+        {
+          id: "0BC9624BF6AB73EB",
+          type: "item",
+          item: {
+            id: "integrateddynamics:logic_programmer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7C6AAD2784EE68EA",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "3A17463E920D7C57",
+      ],
+      size: 1.25,
+      id: "1BAF3F7BC9542A67",
+      tasks: [
+        {
+          id: "71D16A292F6E439F",
+          type: "item",
+          item: {
+            id: "integratedterminals:terminal_storage_portable",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "187FFC295C90F7A0",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 6.75,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "7F91196B69B02D99",
+      tasks: [
+        {
+          id: "30A40C306FC82A34",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

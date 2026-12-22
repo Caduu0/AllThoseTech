@@ -1,0 +1,556 @@
+{
+  id: "3782C405D6CE70A5",
+  group: "3286D3D256B0DCB8",
+  order_index: 1,
+  icon: {
+    id: "productivebees:centrifuge",
+    count: 1,
+  },
+  filename: "bees_crops",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "59962095DEB32830",
+  quests: [
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "59962095DEB32830",
+      tasks: [
+        {
+          id: "5022F9ECDAD4F116",
+          type: "item",
+          item: {
+            id: "productivebees:bee_cage",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "16C266CD5782E6F6",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "59962095DEB32830",
+      ],
+      size: 1.0,
+      id: "77E911B6BB505F34",
+      tasks: [
+        {
+          id: "069BC47D82C4E70A",
+          type: "item",
+          item: {
+            id: "productivebees:oak_wood_nest",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "348229FB7880BB71",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "77E911B6BB505F34",
+      ],
+      size: 1.0,
+      id: "34BF31266105052E",
+      tasks: [
+        {
+          id: "2E799F9BA3F0605D",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_oak_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "65085E662CFEDA20",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "34BF31266105052E",
+      ],
+      size: 1.0,
+      id: "6D7398991F5A8D97",
+      tasks: [
+        {
+          id: "2876BEFC9787B3D7",
+          type: "item",
+          item: {
+            id: "productivebees:centrifuge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3327166FB35C484C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "6D7398991F5A8D97",
+      ],
+      size: 1.0,
+      id: "69DA72995A580DD4",
+      tasks: [
+        {
+          id: "02E3B21D827FD9C2",
+          type: "item",
+          item: {
+            id: "productivebees:powered_centrifuge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7F775BBC2349B6CD",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "69DA72995A580DD4",
+      ],
+      size: 1.25,
+      id: "5DBB61A5B9D16CCD",
+      tasks: [
+        {
+          id: "13AD265DF0F338C6",
+          type: "item",
+          item: {
+            id: "productivebees:heated_centrifuge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "092D2E2C055A6B38",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "2F8188C4DDBB5534",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "34BF31266105052E",
+      ],
+      size: 1.25,
+      id: "68C0EF7D8DDD0AB6",
+      tasks: [
+        {
+          id: "60082C09BF539396",
+          type: "item",
+          item: {
+            id: "productivebees:expansion_box_oak",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2A72FE82AF8876B7",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "7EA61D2C42FAFB09",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "59962095DEB32830",
+      ],
+      size: 1.0,
+      id: "3C98A3A90175FF3A",
+      tasks: [
+        {
+          id: "5AF19462B0D4ACE0",
+          type: "item",
+          item: {
+            id: "productivebees:breeding_chamber",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5AB26D4EE7025109",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "3C98A3A90175FF3A",
+      ],
+      size: 1.0,
+      id: "38C99FEC937AE07C",
+      tasks: [
+        {
+          id: "1F72E63C53A194CE",
+          type: "item",
+          item: {
+            id: "productivebees:incubator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "607E34977698081E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "38C99FEC937AE07C",
+      ],
+      size: 1.25,
+      id: "1ADDF5155C619FA2",
+      tasks: [
+        {
+          id: "650983D75234A89A",
+          type: "item",
+          item: {
+            id: "productivebees:gene_indexer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6E0C97117A61D4C9",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "64A5B48BB117A068",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "31A9D0D3520C3691",
+      tasks: [
+        {
+          id: "199BDE9D02E4B5B6",
+          type: "item",
+          item: {
+            id: "agritechevolved:basic_planter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "76260DF2817A20A4",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "31A9D0D3520C3691",
+      ],
+      size: 1.0,
+      id: "317BC966D5674592",
+      tasks: [
+        {
+          id: "28082D6D1B18E031",
+          type: "item",
+          item: {
+            id: "agritechevolved:composter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1C556ED16B8F8D19",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "317BC966D5674592",
+      ],
+      size: 1.0,
+      id: "6863FAFD3CF5D071",
+      tasks: [
+        {
+          id: "57C8616079224A22",
+          type: "item",
+          item: {
+            id: "agritechevolved:biomass_burner",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "54B59F9531B69EC6",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "6863FAFD3CF5D071",
+      ],
+      size: 1.0,
+      id: "313F8D5C55A7D0E8",
+      tasks: [
+        {
+          id: "1708B1569CFDCD8F",
+          type: "item",
+          item: {
+            id: "agritechevolved:advanced_planter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "033AAAAF860B4806",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "313F8D5C55A7D0E8",
+      ],
+      size: 1.25,
+      id: "0BCBC6DD5BDE8585",
+      tasks: [
+        {
+          id: "1CB67873602B4D08",
+          type: "item",
+          item: {
+            id: "agritechevolved:sm_mk3",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "149CF9932CE6C11F",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "08E3A372D0D7F908",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "1533A0BFCA3D880E",
+      tasks: [
+        {
+          id: "17AF86F0C654EF42",
+          type: "item",
+          item: {
+            id: "croptopia:cooking_pot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "35579630CDE2C0CD",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "1533A0BFCA3D880E",
+      ],
+      size: 1.0,
+      id: "38D3A7B69308EA17",
+      tasks: [
+        {
+          id: "36D413063205D940",
+          type: "item",
+          item: {
+            id: "croptopia:frying_pan",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0267544A57EB87AA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "38D3A7B69308EA17",
+      ],
+      size: 1.0,
+      id: "742254C04FCF7054",
+      tasks: [
+        {
+          id: "61641FFD0254D3FD",
+          type: "item",
+          item: {
+            id: "croptopia:food_press",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "16F832BECFB3852B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 6.0,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "53B00F9DCCBC809B",
+      tasks: [
+        {
+          id: "130201E00749EF3A",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

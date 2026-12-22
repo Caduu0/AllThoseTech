@@ -1,0 +1,144 @@
+{
+  "quest.07A1EFA30D3BA914.quest_desc": [
+    "A moldura de segundo nível.",
+    "Bancada: 2x Engrenagem de Ferro, 2x Barra de Aço, 2x Haste de Ferro, 2x Silício, Estrutura de Máquina Básica.",
+  ],
+  "quest.41914A434D169860.quest_desc": [
+    "A moldura de topo.",
+    "Bancada: 4x Energized Alloy Ingot, 2x Silício, 2x Crystallized Lapis Lazuli, Estrutura de Máquina Avançada Reforçada.",
+  ],
+  "quest.3A2A6C7421B1A713.title": "Orbe Energizante",
+  "quest.332555550E8B7BD9.title": "Reator (Inicial)",
+  "quest.05A3E538FD5D09D7.quest_desc": [
+    "Uma bateria de nível médio.",
+    "Bancada: 4x Aço Energizado, 2x Capacitor Endurecido, 2x Célula de Energia (Básico), Invólucro Dielétrico.",
+  ],
+  "quest.1D9FBDD2434DD20D.quest_desc": [
+    "A base de toda mochila a jato.",
+    "Bancada: 3x Couro, 2x Pepita de Ferro.",
+  ],
+  "quest.1841513418D6EE80.quest_desc": [
+    "A moldura das máquinas do Energized Power.",
+    "Bancada: 4x Lingote de Cobre, 4x Lingote de Ferro, Silicon Block.",
+  ],
+  "quest.7A0CBE361E6CA52A.quest_desc": [
+    "Fundição muito mais rápida.",
+    "Bancada: 6x Diamante, 2x Colorless Glass, Gold Furnaces.",
+  ],
+  "quest.08024BC893187FC3.title": "Célula de Energia (Nitro)",
+  "quest.77E6D51413E44D21.quest_desc": [
+    "Uma bateria enorme.",
+    "Bancada: 4x Cristal Vibrante, 2x Capacitor Vibrante, 2x Célula de Energia (Niótico), Invólucro Dielétrico.",
+  ],
+  "quest.79B63B70153283EE.title": "Célula de Energia (Niótico)",
+  "quest.332555550E8B7BD9.quest_desc": [
+    "Um reator de uraninita para muita energia.",
+    "Bancada: 4x Uraninita, 4x Capacitor Básico (Pequeno), Invólucro Dielétrico.",
+  ],
+  "quest.559CAA2E088307AD.quest_desc": [
+    "Uma bateria maior.",
+    "Bancada: 4x Lingote de Ferro, 4x Capacitor Básico, Invólucro Dielétrico.",
+  ],
+  "quest.1841513418D6EE80.title": "Estrutura de Máquina Básica",
+  "quest.31FFD94889BCB3B0.title": "Magmador (Inicial)",
+  "quest.79B63B70153283EE.quest_desc": [
+    "Uma bateria muito grande.",
+    "Bancada: 4x Cristal Niótico, 2x Capacitor Niótico, 2x Célula de Energia (Flamejante), Invólucro Dielétrico.",
+  ],
+  "quest.7312CE25056C5EA5.title": "Motor a Carvão",
+  "quest.7337C1181C751A45.title": "Haste Energizante (Inicial)",
+  "quest.5B4600DE393337A2.title": "Célula de Energia (Flamejante)",
+  "quest.31FFD94889BCB3B0.quest_desc": [
+    "Gera energia com lava.",
+    "Bancada: 5x Pasta Dielétrica, 2x Capacitor Básico (Pequeno), Invólucro Dielétrico, Balde.",
+  ],
+  "quest.50EF07BE0E0BA2F7.title": "Pasta Dielétrica",
+  "quest.59BA59090A0414C3.quest_desc": [
+    "Energia grátis de dia.",
+    "Bancada: 3x Painel Fotoelétrico, 3x Pasta Dielétrica, 2x Capacitor Básico (Pequeno), Invólucro Dielétrico.",
+  ],
+  "quest.0A9F4CE5B574C187.quest_desc": [
+    "Um gerador que você carrega.",
+    "Mesa de Ferraria: Bloco de Blazegold, Gerador Portátil, Molde: Blazegold.",
+  ],
+  "quest.3A2A6C7421B1A713.quest_desc": [
+    "Energiza materiais com energia das hastes.",
+    "Bancada: 5x Vidro, 3x Haste Dielétrica (Horizontal), Invólucro Dielétrico.",
+  ],
+  "quest.389E89CB5CCE79E2.quest_desc": [
+    "Uma bateria pequena.",
+    "Bancada: 4x Lingote de Ferro, 4x Capacitor Básico (Pequeno), Invólucro Dielétrico.",
+  ],
+  "quest.4AF975EC6A80A58E.title": "Fornador (Inicial)",
+  "quest.5762EEF1CC341B79.title": "Bobina Básica",
+  "quest.56376F59895266A6.quest_desc": [
+    "A moldura de terceiro nível.",
+    "Bancada: 4x Lingote de Cobre Energizado, 2x Silício, 2x Lingote de Liga Avançada, Estrutura de Máquina Endurecida.",
+  ],
+  "quest.05A3E538FD5D09D7.title": "Célula de Energia (Endurecido)",
+  "quest.4AEE9339C0207D20.quest_desc": [
+    "Ainda mais rápida.",
+    "Bancada: 7x Lingote de Ouro, Iron Furnaces, Gold Block.",
+  ],
+  "quest.498700DFFDACE8F2.quest_desc": [
+    "Usa calor embaixo e refrigerante.",
+    "Bancada: 3x Pasta Dielétrica, 3x Placa Térmica, 2x Capacitor Básico (Pequeno), Invólucro Dielétrico.",
+  ],
+  "quest.5762EEF1CC341B79.quest_desc": [
+    "Necessário para células e propulsores de jetpack.",
+    "Bancada: 4x Lingote de Ferro, 2x Pó de Redstone, Vareta de Madeira.",
+  ],
+  "quest.7312CE25056C5EA5.quest_desc": [
+    "Queima carvão e gera energia.",
+    "Bancada: 4x Chapa de Ferro, 2x Chapa de Cobre, Silício, Estrutura de Máquina Básica, Fornalha.",
+  ],
+  "quest.7337C1181C751A45.quest_desc": [
+    "Envia energia ao Orbe Energizador.",
+    "Bancada: 2x Capacitor Básico (Pequeno), Quartzo, Invólucro Dielétrico, Haste Dielétrica.",
+  ],
+  "quest.56B2C76795E2F146.quest_desc": [
+    "Uma fornalha mais rápida.",
+    "Bancada: 8x Lingote de Ferro, Fornalha.",
+  ],
+  "quest.07A1EFA30D3BA914.title": "Estrutura de Máquina Endurecida",
+  "quest.5B4600DE393337A2.quest_desc": [
+    "Uma bateria grande.",
+    "Bancada: 4x Cristal Flamejante, 2x Capacitor Flamejante, 2x Célula de Energia (Endurecido), Invólucro Dielétrico.",
+  ],
+  "quest.08024BC893187FC3.quest_desc": [
+    "A maior bateria, necessária para itens criativos.",
+    "Bancada: 4x Cristal de Nitro, 2x Capacitor Nitro, 2x Célula de Energia (Vibrante), Invólucro Dielétrico.",
+  ],
+  "quest.461F4C952C1A86ED.quest_desc": [
+    "Um gerador de bolso mais forte.",
+    "Mesa de Ferraria: Bloco de Celestigem, Pocket Blazegold Generator, Molde: Celestigem.",
+  ],
+  "quest.4AF975EC6A80A58E.quest_desc": [
+    "Queima combustível de fornalha e gera energia.",
+    "Bancada: 5x Pasta Dielétrica, 2x Capacitor Básico (Pequeno), Invólucro Dielétrico, Fornalha.",
+  ],
+  "quest.498700DFFDACE8F2.title": "Gerador Térmico(Inicial)",
+  "quest.56376F59895266A6.title": "Estrutura de Máquina Avançada",
+  "quest.77E6D51413E44D21.title": "Célula de Energia (Vibrante)",
+  "quest.50EF07BE0E0BA2F7.quest_desc": [
+    "O ingrediente base das máquinas do Powah.",
+    "Bancada: 3x Coals, 2x Bola de Argila, Lava Bucket.",
+  ],
+  "quest.5BC60BE41DF68D02.title": "&4&n&oDireitos Autorais",
+  "quest.59BA59090A0414C3.title": "Painel Solar (Inicial)",
+  "quest.559CAA2E088307AD.title": "Célula de Energia (Básico)",
+  "quest.670021D9851B3517.quest_desc": [
+    "O melhor gerador de bolso.",
+    "Mesa de Ferraria: Bloco de Liga Eclipse, Pocket Celestigem Generator, Molde: Liga Eclipse.",
+  ],
+  "quest.389E89CB5CCE79E2.title": "Célula de Energia (Inicial)",
+  "quest.0EDDDC14B2EAD148.quest_desc": [
+    "A fornalha suprema, necessária para o Focinho Piggy.",
+    "Bancada: 8x Rainbow Plating, Rainbow Core.",
+  ],
+  "quest.1D9FBDD2434DD20D.title": "Tira de Couro",
+  "quest.2BE3F9F6F7E0FA9D.quest_desc": [
+    "Uma fornalha muito rápida.",
+    "Bancada: 8x Esmeralda, Diamond Furnaces.",
+  ],
+}

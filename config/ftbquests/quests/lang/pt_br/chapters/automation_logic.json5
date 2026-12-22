@@ -1,0 +1,106 @@
+{
+  "quest.1BAF3F7BC9542A67.title": "Terminal de Armazenamento Portátil",
+  "quest.5DE49339905AEDE6.quest_desc": [
+    "Divide itens entre vários destinos.",
+    "Bancada: 4x Lingote de Ouro, 4x Troncos, Importador.",
+  ],
+  "quest.0B5EC1B512C4039C.quest_desc": [
+    "Árvores Menril dão os materiais do Integrated Dynamics.",
+    "Bancada: 2x Menril Essence, Nature Essence.",
+  ],
+  "quest.7585BC531464A84A.title": "Prensa de Impressão",
+  "quest.10D9CC41AC592788.quest_desc": [
+    "Escreve suas variáveis.",
+    "Bancada: Programador Lógico Portátil.",
+  ],
+  "quest.588B9352E136615F.quest_desc": [
+    "Um bloco que move itens usando módulos.",
+    "Bancada: 4x Bloco de Ferro, 4x Grades de Ferro, Blank Module.",
+  ],
+  "quest.65974F6A65B0F084.quest_desc": [
+    "Seca o Menril em recursos.",
+    "Bancada: 4x Troncos, 2x Black Dye, 2x Lingote de Ferro.",
+  ],
+  "quest.5F87672C8EB6E94B.quest_desc": [
+    "Espreme o Menril em resina.",
+    "Bancada: 4x Graveto, 2x Tábuas, Bloco de Ferro, Lingote de Ferro.",
+  ],
+  "quest.7F91196B69B02D99.title": "&4&n&oDireitos Autorais",
+  "quest.0B5EC1B512C4039C.title": "Muda de Menril",
+  "quest.0C61905435AC3027.quest_desc": [
+    "Puxa itens de um inventário.",
+    "Bancada: Blank Module, Sticky Piston.",
+  ],
+  "quest.1011529FF3FD88A5.title": "Exportador",
+  "quest.68237959306D5075.title": "Cabo de Inventário",
+  "quest.7585BC531464A84A.quest_desc": [
+    "Copia programas para outros discos.",
+    "Bancada: 2x Light Weighted Pressure Plate, 2x Pedra, 2x Grades de Ferro, Black Dye, Anvil, mais.",
+  ],
+  "quest.22B7B38E72D2BBFF.quest_desc": [
+    "Dá nome aos blocos que seu programa usa.",
+    "Bancada: 2x Vareta de Madeira, Blue Dye, Signs, Black Dye.",
+  ],
+  "quest.12D3A32A84CB2EA5.title": "Melhoria de Velocidade",
+  "quest.12D3A32A84CB2EA5.quest_desc": [
+    "Faz o roteador trabalhar mais rápido.",
+    "Bancada: 2x Pó de Redstone, 2x Pepita de Ouro, 2x Pólvora, Lingote de Ouro, Blank Upgrade, mais.",
+  ],
+  "quest.23A680D16E906F79.title": "Importador",
+  "quest.65187AEBE2EC5F05.quest_desc": [
+    "Constrói portas lógicas.",
+    "Bancada: 4x Red Nether Bricks, 3x Smooth Stone Quarter Slabs, 2x Vara de Blaze.",
+  ],
+  "quest.3A17463E920D7C57.title": "Cabo Lógico",
+  "quest.3CF0CC0301FC91AA.title": "Cartão de Variável",
+  "quest.5F87672C8EB6E94B.title": "Espremedor",
+  "quest.0C21ED86231A4091.title": "Gerenciador de Fábrica",
+  "quest.10D9CC41AC592788.title": "Programador Lógico",
+  "quest.22B7B38E72D2BBFF.title": "Pistola de Rótulos",
+  "quest.3CF0CC0301FC91AA.quest_desc": [
+    "Guarda um valor ou uma operação.",
+    "Bancada: 8x Pedaço de Menril Cristalizado, Papel.",
+  ],
+  "quest.0C21ED86231A4091.quest_desc": [
+    "Executa seus programas de automação.",
+    "Bancada: 4x Baú, 4x Cabo de Inventário, Repeater.",
+  ],
+  "quest.720F90725749A687.quest_desc": [
+    "Envia itens para um inventário próximo.",
+    "Bancada: Blank Module, Pistão.",
+  ],
+  "quest.2F5D1D7952F61AA4.quest_desc": [
+    "Guarda um programa.",
+    "Bancada: 2x Papel, 2x Redstone, Green Dye, Corante Vermelho, Bloco de Redstone, mais.",
+  ],
+  "quest.65974F6A65B0F084.title": "Bacia de Secagem",
+  "quest.1BAF3F7BC9542A67.quest_desc": [
+    "Uma visão portátil do armazenamento da rede.",
+    "Bancada: 2x Pedaço de Menril Cristalizado, Part Terminal Storage.",
+  ],
+  "quest.21157951F9E64474.quest_desc": [
+    "A base da fiação do More Red.",
+    "Bancada: 4x Pó de Redstone, Red Alloyable Ingots.",
+  ],
+  "quest.3A17463E920D7C57.quest_desc": [
+    "O cabo da rede lógica.",
+    "Bancada: 6x Pedaço de Menril Cristalizado, 2x Graveto, Pó de Redstone.",
+  ],
+  "quest.2F5D1D7952F61AA4.title": "Disco de Programa do Gerenciador de Fábrica",
+  "quest.1011529FF3FD88A5.quest_desc": [
+    "Coloca itens em um inventário.",
+    "Bancada: 4x Lingote de Ferro, 4x Troncos, Baú de Madeira.",
+  ],
+  "quest.23A680D16E906F79.quest_desc": [
+    "Tira itens de um inventário.",
+    "Bancada: 4x Lingote de Ferro, 4x Troncos, Funil.",
+  ],
+  "quest.68237959306D5075.quest_desc": [
+    "O cabo do Super Factory Manager.",
+    "Bancada: Cabo de Inventário Decorativo.",
+  ],
+  "quest.016007C5CD07B2BE.quest_desc": [
+    "Gerencia seus aparelhos do Routers.",
+    "Bancada: 6x Lingote de Ferro, Exportador, Importador, Importer Exporter (BETA).",
+  ],
+}

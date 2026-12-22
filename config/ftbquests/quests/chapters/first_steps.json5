@@ -1,0 +1,395 @@
+{
+  id: "1221C62FC2F05F87",
+  group: "484B0B6832B7B122",
+  order_index: 0,
+  icon: {
+    id: "waystones:warp_stone",
+    count: 1,
+  },
+  filename: "first_steps",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "149A885F9C43A5EC",
+  quests: [
+    {
+      icon: {
+        id: "minecraft:writable_book",
+        count: 1,
+      },
+      x: 0.0,
+      y: 0.0,
+      shape: "hexagon",
+      size: 1.5,
+      id: "149A885F9C43A5EC",
+      tasks: [
+        {
+          id: "3A55D829254B4DD1",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "5EFF42DA9F4CF530",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "39D4C29B4663E245",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 1234064663422651404,
+        },
+      ],
+    },
+    {
+      x: -2.02,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "149A885F9C43A5EC",
+      ],
+      size: 1.0,
+      id: "2905D2DF45C6A8F6",
+      tasks: [
+        {
+          id: "36D53D6E11CA480B",
+          type: "item",
+          item: {
+            id: "waystones:warp_stone",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3CB4692B91F2DE76",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: -3.53,
+      y: -1.3,
+      shape: "square",
+      dependencies: [
+        "2905D2DF45C6A8F6",
+      ],
+      size: 1.0,
+      id: "77F0D713F04C4EBD",
+      tasks: [
+        {
+          id: "1B99BDE71B48889E",
+          type: "item",
+          item: {
+            id: "waystones:warp_scroll",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "14918C9826E33B26",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: -3.53,
+      y: 1.3,
+      shape: "square",
+      dependencies: [
+        "2905D2DF45C6A8F6",
+      ],
+      size: 1.0,
+      id: "5A60E826AEF28CCD",
+      tasks: [
+        {
+          id: "5E998FB290DF4F47",
+          type: "item",
+          item: {
+            id: "waystones:purpur_waystone",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "29CEA186D7E9B5AC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: -5.04,
+      y: 0.32,
+      shape: "hexagon",
+      dependencies: [
+        "5A60E826AEF28CCD",
+      ],
+      size: 1.5,
+      id: "648E91E688DB30E2",
+      tasks: [
+        {
+          id: "3038EB6F0DAFFF88",
+          type: "item",
+          item: {
+            id: "waystones:gold_sharestone",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0DADE42A002236AB",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "489A0A233F5B3B42",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 1234064663422651404,
+        },
+      ],
+    },
+    {
+      x: -5.04,
+      y: 2.3,
+      shape: "hexagon",
+      dependencies: [
+        "5A60E826AEF28CCD",
+      ],
+      size: 1.5,
+      id: "0D050C71DE537DF7",
+      tasks: [
+        {
+          id: "2EC9021D9075E5C0",
+          type: "item",
+          item: {
+            id: "waystones:portstone",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "751AD49DFC1635C9",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "77DFAD05F00F9DC1",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 1234064663422651404,
+        },
+      ],
+    },
+    {
+      x: 2.23,
+      y: -0.97,
+      shape: "square",
+      dependencies: [
+        "46F1ECA18C372B9C",
+      ],
+      size: 1.0,
+      id: "794C0101EFD0EBBB",
+      tasks: [
+        {
+          id: "4F8910A17A56A499",
+          type: "item",
+          item: {
+            id: "explorerscompass:explorerscompass",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2D9DF9D8F566D827",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 2.23,
+      y: 0.97,
+      shape: "square",
+      dependencies: [
+        "149A885F9C43A5EC",
+        "01F4E14BDA8A5EAA",
+      ],
+      size: 1.0,
+      id: "46F1ECA18C372B9C",
+      tasks: [
+        {
+          id: "57BCF2C06C92BE8C",
+          type: "item",
+          item: {
+            id: "naturescompass:naturescompass",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7B2DC23472AE59B6",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: -1.73,
+      shape: "square",
+      dependencies: [
+        "149A885F9C43A5EC",
+      ],
+      size: 1.0,
+      id: "7E069FEB9AE5A37B",
+      tasks: [
+        {
+          id: "032CCFEF0B551D61",
+          type: "item",
+          item: {
+            id: "toolbelt:belt",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1F8A645CE0573C0B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.51,
+      y: -2.59,
+      shape: "square",
+      dependencies: [
+        "7E069FEB9AE5A37B",
+      ],
+      size: 1.0,
+      id: "1CCC199DEF1F09EE",
+      tasks: [
+        {
+          id: "3FE619853A3A767F",
+          type: "item",
+          item: {
+            id: "toolbelt:pouch",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2F2E5A4FBF00E9B4",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: -0.94,
+      y: 1.87,
+      shape: "square",
+      dependencies: [
+        "149A885F9C43A5EC",
+      ],
+      size: 1.0,
+      id: "0C3024BA878FD930",
+      tasks: [
+        {
+          id: "04255AAB3DAB667D",
+          type: "item",
+          item: {
+            id: "comforts:sleeping_bag_red",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "717D01CEBE0D6CDC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.94,
+      y: 1.87,
+      shape: "square",
+      dependencies: [
+        "149A885F9C43A5EC",
+      ],
+      size: 1.0,
+      id: "3A0281B8F0D12E76",
+      tasks: [
+        {
+          id: "2E29A55F11F9763E",
+          type: "item",
+          item: {
+            id: "comforts:hammock_red",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "26B297268D524EA6",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: -1.4,
+      y: -4.59,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "397B38B192BF54B2",
+      tasks: [
+        {
+          id: "032707251B17D821",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

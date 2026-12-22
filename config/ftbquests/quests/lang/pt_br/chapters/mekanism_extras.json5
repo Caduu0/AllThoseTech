@@ -1,0 +1,138 @@
+{
+  "quest.6BEBD7A7B63DAE9F.title": "Liga Radiância",
+  "quest.7FA9A3329636827C.quest_desc": [
+    "Naquadah, um raro material de energia.",
+    "Câmara de Enriquecimento: Naquadah Dirty Dusts.",
+  ],
+  "quest.70B0FB49DF0FBB3A.title": "Disco OIQ Buraco Negro",
+  "quest.79C571F31155AB8D.quest_desc": [
+    "O segundo nível extra.",
+    "Bancada: 2x Liga Termonuclear, Absolute Circuit.",
+  ],
+  "quest.36BECDEEA2CB56D1.title": "Circuito de Controle Cósmica",
+  "quest.4D51D97CB9B7E341.title": "Liga Espectro",
+  "quest.7E1DCC1700EE875E.quest_desc": [
+    "Cristais de Naquadah refinados.",
+    "Cristalização: Clean Naquadah.",
+  ],
+  "quest.1D2238AFAF4067F9.quest_desc": [
+    "O primeiro circuito além dos níveis do Mekanism.",
+    "Bancada: 2x Liga Radiância, Ultimate Circuit.",
+  ],
+  "quest.7B41209A18DCED6F.quest_desc": [
+    "O circuito final, usado pelos itens Piggy.",
+    "Bancada: 2x Liga Espectro, Cosmic Circuit.",
+  ],
+  "quest.63DFAD96F5E2263E.quest_desc": [
+    "Melhora máquinas para o nível Infinito.",
+    "Bancada: 4x Liga Espectro, 2x Infinite Circuit, Plutonium Pellets, Tábuas, Polonium Pellets.",
+  ],
+  "quest.353EE988E71A7027.quest_desc": [
+    "Uma liga ainda mais forte.",
+    "Infusor Metalúrgico: Shining, Liga Termonuclear.",
+  ],
+  "quest.260E8F8F587EB068.title": "Reciclador",
+  "quest.056628845F230FAD.quest_desc": [
+    "Cultiva plantas dentro de uma máquina.",
+    "Bancada: 4x Liga Reforçada, 2x Elite Circuit, 2x Biocombustível, Revestimento de aço.",
+  ],
+  "quest.5BB3047B38B3F4C8.quest_desc": [
+    "Mais capacidade QIO.",
+    "Bancada: 4x Barra de Chumbo, 4x Disco OIQ Collapse, Antimatter Pellets.",
+  ],
+  "quest.7B41209A18DCED6F.title": "Circuito de Controle Infinita",
+  "quest.353EE988E71A7027.title": "Liga Brilhante",
+  "quest.533A93E86F3B6FBA.quest_desc": [
+    "Matéria universal usada para replicar recursos.",
+    "Nucleossintetizador: 64x Cristal Vazio, 2x Antimatter.",
+  ],
+  "quest.3A14F747916ED2EA.quest_desc": [
+    "Transforma materiais em varetas.",
+    "Bancada: 4x Basic Alloy, 2x Circuito Básico, 2x Robit, Revestimento de aço.",
+  ],
+  "quest.42340D6A423F5106.quest_desc": [
+    "Naquadah pronto para uso.",
+    "Bancada: Bloco de Naquada.",
+  ],
+  "quest.04CAAC9704198208.quest_desc": [
+    "Melhora máquinas para o nível Absoluto.",
+    "Bancada: 4x Liga Radiância, 2x Absolute Circuit, 2x Esmeralda, Tábuas.",
+  ],
+  "quest.5C1020577BAFD4BA.quest_desc": [
+    "Um hohlraum mais forte para seu reator.",
+    "Infusor Metalúrgico: 10x Lead, 4x Pó de Naquada.",
+  ],
+  "quest.0FA1401F8679C043.quest_desc": [
+    "Uma liga mais forte.",
+    "Infusor Metalúrgico: Thermonuclear, Liga Radiância.",
+  ],
+  "quest.533A93E86F3B6FBA.title": "Matéria-UU",
+  "quest.097934D5C8558579.title": "&4&n&oDireitos Autorais",
+  "quest.056628845F230FAD.title": "Estação de Plantio",
+  "quest.360A1320C4077F11.title": "Disco OIQ Collapse",
+  "quest.260E8F8F587EB068.quest_desc": [
+    "Recicla itens em Sucata.",
+    "Bancada: 4x Advanced Alloy, 2x Circuito Avançado, 2x Barra de Ósmio, Triturador.",
+  ],
+  "quest.42340D6A423F5106.title": "Lingote de Naquada",
+  "quest.69C15C6729FD129B.title": "Sucata",
+  "quest.36BECDEEA2CB56D1.quest_desc": [
+    "O terceiro nível extra.",
+    "Bancada: 2x Liga Brilhante, Supreme Circuit.",
+  ],
+  "quest.273538FF8E8D42D1.quest_desc": [
+    "O maior drive QIO.",
+    "Bancada: 4x Barra de Chumbo, 4x Disco OIQ Buraco Negro, Antimatter Pellets.",
+  ],
+  "quest.273538FF8E8D42D1.title": "Disco OIQ Singularidade",
+  "quest.7FA9A3329636827C.title": "Pó de Naquada",
+  "quest.7499A5DBC4DCB0E3.title": "Instalador de Nível Suprema",
+  "quest.3A14F747916ED2EA.title": "Torno CNC",
+  "quest.04CAAC9704198208.title": "Instalador de Nível Absoluta",
+  "quest.5BB3047B38B3F4C8.title": "Disco OIQ Gamma",
+  "quest.7499A5DBC4DCB0E3.quest_desc": [
+    "Melhora máquinas para o nível Supremo.",
+    "Bancada: 4x Liga Termonuclear, 2x Supreme Circuit, 2x Lingote de Netherite, Tábuas.",
+  ],
+  "quest.785CFDA35A27E738.quest_desc": [
+    "Melhora máquinas para o nível Cósmico.",
+    "Bancada: 4x Liga Brilhante, 2x Cosmic Circuit, 2x Lingote de Obsidiana Refinada, Tábuas.",
+  ],
+  "quest.63DFAD96F5E2263E.title": "Instalador de Nível Infinita",
+  "quest.1A68C16527132CCD.title": "Caixa de Sucata",
+  "quest.0FA1401F8679C043.title": "Liga Termonuclear",
+  "quest.6BEBD7A7B63DAE9F.quest_desc": [
+    "Uma liga de alto nível para receitas extras.",
+    "Infusor Metalúrgico: 40x Radiance, Liga Atômica.",
+  ],
+  "quest.7E1DCC1700EE875E.title": "Cristal de Naquada",
+  "quest.5C1020577BAFD4BA.title": "Hohlraum de Naquada",
+  "quest.4D51D97CB9B7E341.quest_desc": [
+    "A liga suprema.",
+    "Infusor Metalúrgico: Spectrum, Liga Brilhante.",
+  ],
+  "quest.0592C143712C74DE.title": "Estampador CNC",
+  "quest.1A68C16527132CCD.quest_desc": [
+    "Sucata empacotada, com uma recompensa aleatória.",
+    "Compressor: 64x Sucata, Osmium.",
+  ],
+  "quest.70B0FB49DF0FBB3A.quest_desc": [
+    "Um drive QIO enorme.",
+    "Bancada: 4x Barra de Chumbo, 4x Disco OIQ Gamma, Antimatter Pellets.",
+  ],
+  "quest.785CFDA35A27E738.title": "Instalador de Nível Cósmica",
+  "quest.360A1320C4077F11.quest_desc": [
+    "Um drive QIO maior.",
+    "Bancada: 4x Barra de Chumbo, 4x Disco OIQ Supermassivo, Antimatter Pellets.",
+  ],
+  "quest.0592C143712C74DE.quest_desc": [
+    "Estampa materiais em peças.",
+    "Bancada: 4x Basic Alloy, 2x Circuito Básico, 2x Pistão, Revestimento de aço.",
+  ],
+  "quest.69C15C6729FD129B.quest_desc": [
+    "O resultado bruto da reciclagem.",
+    "Reciclador: Pedra.",
+  ],
+  "quest.79C571F31155AB8D.title": "Circuito de Controle Suprema",
+  "quest.1D2238AFAF4067F9.title": "Circuito de Controle Absoluta",
+}

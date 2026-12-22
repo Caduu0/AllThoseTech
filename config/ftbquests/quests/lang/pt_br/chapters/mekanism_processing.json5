@@ -1,0 +1,113 @@
+{
+  "quest.785C59FAA99E2C28.quest_desc": [
+    "Consegue mais tábuas e serragem da madeira.",
+    "Bancada: 4x Lingote de Ferro, 2x Circuito Básico, 2x Liga Infundida, Revestimento de aço.",
+  ],
+  "quest.2F84C357184D5E5A.title": "Fundição Energizada",
+  "quest.7AE98A6183C2F62B.quest_desc": [
+    "Usa oxigênio para triplicar seus minérios.",
+    "Bancada: 4x Liga Infundida, 2x Circuito Avançado, 2x Barra de Ósmio, Câmara de Enriquecimento.",
+  ],
+  "quest.796315389FBF2475.quest_desc": [
+    "A moldura da maioria das máquinas do Mekanism.",
+    "Bancada: 4x Barra de Aço, 4x Cheap Glass, Barra de Ósmio.",
+  ],
+  "quest.02AE7FE9FF41533A.title": "&4&n&oDireitos Autorais",
+  "quest.3FB080B9E47F5445.quest_desc": [
+    "Dobra seus minérios em pó.",
+    "Bancada: 4x Basic Alloy, 2x Circuito Básico, 2x Lingote de Ferro, Revestimento de aço.",
+  ],
+  "quest.4069F297D15800CF.title": "Circuito de Controle Avançado",
+  "quest.27ABA71F3BBB0793.title": "Compressor de Ósmio",
+  "quest.2F84C357184D5E5A.quest_desc": [
+    "Uma fornalha elétrica.",
+    "Bancada: 4x Basic Alloy, 2x Circuito Básico, 2x Cheap Glass, Revestimento de aço.",
+  ],
+  "quest.3FB080B9E47F5445.title": "Câmara de Enriquecimento",
+  "quest.5DA51CFB928207EC.title": "Câmara de Injeção Química",
+  "quest.3DBD406388F2CE2F.quest_desc": [
+    "Tritura lingotes e blocos em pó.",
+    "Bancada: 4x Pó de Redstone, 2x Circuito Básico, 2x Lava Bucket, Revestimento de aço.",
+  ],
+  "quest.785C59FAA99E2C28.title": "Serraria de Precisão",
+  "quest.60F1BF88331F8F00.quest_desc": [
+    "Transforma pó de volta em minério bruto.",
+    "Bancada: 4x Liga Reforçada, 2x Elite Circuit, 2x Stone Crafting Materials, Revestimento de aço.",
+  ],
+  "quest.30CF776D705FA014.title": "Fábrica de Fundição Básica",
+  "quest.56AF5E5AE5E43D6E.quest_desc": [
+    "Transforma sólidos em químicos.",
+    "Bancada: 4x Liga Infundida, 2x Circuito Básico, Personal Storage, Tanque Dinâmico, Tanque Químico Básico.",
+  ],
+  "quest.791A54E7D087CB2D.title": "Câmara de Dissolução Química",
+  "quest.5EF815496D72E19B.quest_desc": [
+    "Limpa a lama suja com água.",
+    "Bancada: 4x Lingote de Obsidiana Refinada, 2x Ultimate Circuit, Tanque de Fluidos Básico, Revestimento de aço, Tanque Químico Básico.",
+  ],
+  "quest.45CF5F21E1FF1830.title": "Separador Eletrolítico",
+  "quest.796315389FBF2475.title": "Revestimento de aço",
+  "quest.30CF776D705FA014.quest_desc": [
+    "Funde várias pilhas ao mesmo tempo.",
+    "Bancada: 4x Basic Alloy, 2x Circuito Básico, 2x Lingote de Ferro, Fundição Energizada.",
+  ],
+  "quest.0B73F88664E14F22.title": "Instalador de Nível Básico",
+  "quest.0B73F88664E14F22.quest_desc": [
+    "Transforma a máquina em fábrica no próprio lugar.",
+    "Bancada: 4x Basic Alloy, 2x Circuito Básico, 2x Lingote de Ferro, Tábuas.",
+  ],
+  "quest.2051AF9A90229856.title": "Configurador",
+  "quest.3DBD406388F2CE2F.title": "Triturador",
+  "quest.0476C87A9EDF813D.title": "Circuito de Controle Ultimate",
+  "quest.4069F297D15800CF.quest_desc": [
+    "Necessário para máquinas avançadas.",
+    "Bancada: 2x Liga Infundida, Circuito Básico.",
+  ],
+  "quest.214A52C46BA0CEA8.title": "Circuito de Controle Elite",
+  "quest.60F1BF88331F8F00.title": "Combinador",
+  "quest.5DA51CFB928207EC.quest_desc": [
+    "Usa químicos para quadruplicar minérios.",
+    "Bancada: 4x Liga Reforçada, 2x Elite Circuit, 2x Lingote de Ouro, Câmara de Purificação.",
+  ],
+  "quest.27ABA71F3BBB0793.quest_desc": [
+    "Comprime materiais com ósmio.",
+    "Bancada: 4x Liga Infundida, 2x Circuito Avançado, 2x Balde, Revestimento de aço.",
+  ],
+  "quest.5EF815496D72E19B.title": "Lavadora Química",
+  "quest.56BFA252085B732F.title": "Infusor Metalúrgico",
+  "quest.5D9DB5FC6C4FD671.title": "Circuito de Controle Básico",
+  "quest.2051AF9A90229856.quest_desc": [
+    "Configura lados das máquinas e gira blocos.",
+    "Bancada: 2x Lingote de Ferro, Barra de Ósmio, Barra de Aço.",
+  ],
+  "quest.791A54E7D087CB2D.quest_desc": [
+    "Dissolve minérios em lama, primeiro passo do processamento 5x.",
+    "Bancada: 4x Lingote de Obsidiana Refinada, 2x Tanque Químico Básico, 2x Ultimate Circuit, Revestimento de aço.",
+  ],
+  "quest.45CF5F21E1FF1830.quest_desc": [
+    "Separa água em hidrogênio e oxigênio.",
+    "Bancada: 4x Lingote de Ferro, 2x Pó de Redstone, 2x Liga Infundida, Núcleo Eletrolítico.",
+  ],
+  "quest.56AF5E5AE5E43D6E.title": "Oxidador Químico",
+  "quest.253BE3883745616F.quest_desc": [
+    "Transforma lama limpa em cristais: cinco vezes seus minérios.",
+    "Bancada: 4x Lingote de Obsidiana Refinada, 2x Fluorita, 2x Ultimate Circuit, Revestimento de aço.",
+  ],
+  "quest.253BE3883745616F.title": "Cristalizador Químico",
+  "quest.5D9DB5FC6C4FD671.quest_desc": [
+    "O cérebro básico de máquinas e melhorias.",
+    "Infusor Metalúrgico: 20x Redstone, Barra de Ósmio.",
+  ],
+  "quest.7AE98A6183C2F62B.title": "Câmara de Purificação",
+  "quest.56BFA252085B732F.quest_desc": [
+    "Sua primeira máquina do Mekanism: faz ligas e circuitos.",
+    "Bancada: 4x Lingote de Ferro, 2x Fornalha, 2x Pó de Redstone, Barra de Ósmio.",
+  ],
+  "quest.214A52C46BA0CEA8.quest_desc": [
+    "Necessário para peças de nível elite.",
+    "Bancada: 2x Liga Reforçada, Circuito Avançado.",
+  ],
+  "quest.0476C87A9EDF813D.quest_desc": [
+    "O melhor circuito base.",
+    "Bancada: 2x Liga Atômica, Elite Circuit.",
+  ],
+}

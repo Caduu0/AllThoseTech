@@ -1,0 +1,728 @@
+{
+  id: "62E330226270E52E",
+  group: "7DEB7CA039001820",
+  order_index: 2,
+  icon: {
+    id: "mekanismgenerators:gas_burning_generator",
+    count: 1,
+  },
+  filename: "mekanism_power",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "0A2ADE2EFED0CE74",
+  quests: [
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "0A2ADE2EFED0CE74",
+      tasks: [
+        {
+          id: "0A3E501F09383990",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:heat_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "008A4D903510EDC4",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "0A2ADE2EFED0CE74",
+      ],
+      size: 1.0,
+      id: "365D0F3166102C88",
+      tasks: [
+        {
+          id: "4E837B68D1D8D7EB",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:solar_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "580439B25085DB5E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "365D0F3166102C88",
+      ],
+      size: 1.0,
+      id: "0C0217AAD9FFCDBA",
+      tasks: [
+        {
+          id: "4BE38B29D9BD66C6",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:advanced_solar_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4E327EDD0454CB47",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "0C0217AAD9FFCDBA",
+      ],
+      size: 1.0,
+      id: "264DA83370B092C3",
+      tasks: [
+        {
+          id: "1F85D637FB310B29",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:wind_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "532634AC6E600E92",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "264DA83370B092C3",
+        "796315389FBF2475",
+      ],
+      size: 1.0,
+      id: "023FFEDEFD9E9D4E",
+      tasks: [
+        {
+          id: "1143541A0AA844C0",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:gas_burning_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "49B00CEBC926CE73",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "023FFEDEFD9E9D4E",
+      ],
+      size: 1.25,
+      id: "5C68166FF80AA71B",
+      tasks: [
+        {
+          id: "0F00EAF8B453E2E8",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:bio_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "212FB8E45B20CD27",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "112B2BD42BA2F01F",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "023FFEDEFD9E9D4E",
+      ],
+      size: 1.0,
+      id: "4A84B965D291A3DD",
+      tasks: [
+        {
+          id: "1DFCA8814D44FF90",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:turbine_casing",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "50475FDB95920A7C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "4A84B965D291A3DD",
+      ],
+      size: 1.0,
+      id: "7A23109ADD7D0035",
+      tasks: [
+        {
+          id: "2F62F0EADF04666A",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:turbine_valve",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1C31017E15576671",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "7A23109ADD7D0035",
+      ],
+      size: 1.0,
+      id: "4F0E921F763F03EB",
+      tasks: [
+        {
+          id: "52E21E61B0FC8659",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:turbine_rotor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "525B1EA2A960A45F",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "4F0E921F763F03EB",
+      ],
+      size: 1.0,
+      id: "764B7E8BC893C18C",
+      tasks: [
+        {
+          id: "428FD346EF5875BF",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:turbine_blade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "16B7ACF8F2FC1FF7",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "764B7E8BC893C18C",
+      ],
+      size: 1.0,
+      id: "604CBC4E8E8B4761",
+      tasks: [
+        {
+          id: "26494F0F5C9F7C97",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:rotational_complex",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "74266A4514D39F61",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 15.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "604CBC4E8E8B4761",
+      ],
+      size: 1.25,
+      id: "2F38C2CAED66F49C",
+      tasks: [
+        {
+          id: "4C3CDE8A3F9CD7EB",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:electromagnetic_coil",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "430DD5BC94F27730",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "2DB96450312A92FF",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "4A84B965D291A3DD",
+      ],
+      size: 1.0,
+      id: "615CA0B28F232D78",
+      tasks: [
+        {
+          id: "46B8484721E48D23",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:fission_reactor_casing",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "22B4B12554E901EF",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "615CA0B28F232D78",
+      ],
+      size: 1.0,
+      id: "1D650630F085E083",
+      tasks: [
+        {
+          id: "5B35B9A3DF568F00",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:fission_fuel_assembly",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "66B78676688D48C7",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "1D650630F085E083",
+      ],
+      size: 1.0,
+      id: "4D4EE0B7066EEFD1",
+      tasks: [
+        {
+          id: "4515D321250A9F22",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:control_rod_assembly",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2A1A8E60DFD84E1E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "4D4EE0B7066EEFD1",
+      ],
+      size: 1.25,
+      id: "5C4FF6FD441A9F6E",
+      tasks: [
+        {
+          id: "45A61EEDA003C6DF",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:fission_reactor_port",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "30CB7725D6019F61",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "7E6C876E138A8132",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "615CA0B28F232D78",
+      ],
+      size: 1.0,
+      id: "2B1792E6150DF8CE",
+      tasks: [
+        {
+          id: "16F9AD4BE154D8B0",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:fusion_reactor_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "17DE1A680FA0C0E1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "2B1792E6150DF8CE",
+      ],
+      size: 1.0,
+      id: "0133FAE7395C48E4",
+      tasks: [
+        {
+          id: "0AB112987FCF86E6",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:fusion_reactor_controller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "487284477C752317",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "0133FAE7395C48E4",
+      ],
+      size: 1.0,
+      id: "78815E465FF7BC9F",
+      tasks: [
+        {
+          id: "2DD356C3D39DA47E",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:laser_focus_matrix",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6D657A692173E5FE",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 15.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "78815E465FF7BC9F",
+      ],
+      size: 1.25,
+      id: "7B8F3BE6E43C556E",
+      tasks: [
+        {
+          id: "6DD8C6EE32BCC054",
+          type: "item",
+          item: {
+            id: "mekanismgenerators:hohlraum",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7AA8DB47BB55ECA9",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "3EF663F8EE7BAE46",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "50FCCDA2708F01D2",
+      tasks: [
+        {
+          id: "13A4B923AC0FED1A",
+          type: "item",
+          item: {
+            id: "mekanism:induction_casing",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4984A417F7600AC3",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "50FCCDA2708F01D2",
+      ],
+      size: 1.0,
+      id: "03E49DF418D64654",
+      tasks: [
+        {
+          id: "3800A3C0F58D6BAD",
+          type: "item",
+          item: {
+            id: "mekanism:induction_port",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "16670F73290617F1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "03E49DF418D64654",
+      ],
+      size: 1.0,
+      id: "17105680A67B4BC7",
+      tasks: [
+        {
+          id: "3FE4E7B3CA8514CB",
+          type: "item",
+          item: {
+            id: "mekanism:basic_induction_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3FA44ECF85F2F188",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "17105680A67B4BC7",
+      ],
+      size: 1.25,
+      id: "09E000C2DD1CEFBF",
+      tasks: [
+        {
+          id: "43E7D37CF071013B",
+          type: "item",
+          item: {
+            id: "mekanism:ultimate_induction_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6664E8DBEB23C9F0",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "137F8D9BF60B7A97",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 7.5,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "098CFF185832AF5E",
+      tasks: [
+        {
+          id: "074ACF69C59E7D68",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

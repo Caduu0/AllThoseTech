@@ -1,0 +1,652 @@
+{
+  id: "2D6A58CCBB947D98",
+  group: "084888D56687E3B4",
+  order_index: 1,
+  icon: {
+    id: "oritech:machine_core_7",
+    count: 1,
+  },
+  filename: "oritech_advanced",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "3E3FCBF41F859823",
+  quests: [
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "3E3FCBF41F859823",
+      tasks: [
+        {
+          id: "5284972771A8065E",
+          type: "item",
+          item: {
+            id: "oritech:machine_core_4",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "144BC5E7B0DA4EBB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "3E3FCBF41F859823",
+      ],
+      size: 1.0,
+      id: "22115A82AD9AF0C7",
+      tasks: [
+        {
+          id: "22798EA261A22040",
+          type: "item",
+          item: {
+            id: "oritech:machine_core_5",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "019BE575F9E789B4",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "22115A82AD9AF0C7",
+      ],
+      size: 1.0,
+      id: "2F22E7C6784095A5",
+      tasks: [
+        {
+          id: "34BBA8D12C561598",
+          type: "item",
+          item: {
+            id: "oritech:machine_core_6",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "24D14A1A6276BA98",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "2F22E7C6784095A5",
+        "741D031A9669FDE1",
+      ],
+      size: 1.25,
+      id: "657935DA7B21EEC6",
+      tasks: [
+        {
+          id: "12A623FE6FB1DBCD",
+          type: "item",
+          item: {
+            id: "oritech:machine_core_7",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "54F82BF11DB82705",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "3E3FCBF41F859823",
+      ],
+      size: 1.0,
+      id: "0CE94DA1B7678E10",
+      tasks: [
+        {
+          id: "3B0648D885722476",
+          type: "item",
+          item: {
+            id: "oritech:atomic_forge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0639CF62C6282CAD",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "0CE94DA1B7678E10",
+      ],
+      size: 1.0,
+      id: "08641B62958AE74B",
+      tasks: [
+        {
+          id: "4AD208411E56B51B",
+          type: "item",
+          item: {
+            id: "oritech:enderic_laser",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "751092359E990A50",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 5.0,
+      shape: "hexagon",
+      dependencies: [
+        "08641B62958AE74B",
+      ],
+      size: 1.25,
+      id: "62D6FA36C8BD8629",
+      tasks: [
+        {
+          id: "755CF5B25E3EDE91",
+          type: "item",
+          item: {
+            id: "oritech:bedrock_extractor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "570CA1032BC11D04",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 6.25,
+      shape: "square",
+      dependencies: [
+        "0CE94DA1B7678E10",
+      ],
+      size: 1.0,
+      id: "5A1CF0A9128700C1",
+      tasks: [
+        {
+          id: "354E8479325A441E",
+          type: "item",
+          item: {
+            id: "oritech:industrial_chiller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6F8D70FD8B03B2CE",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 6.25,
+      shape: "hexagon",
+      dependencies: [
+        "5A1CF0A9128700C1",
+        "741D031A9669FDE1",
+      ],
+      size: 1.25,
+      id: "0AE4FE76342F31CA",
+      tasks: [
+        {
+          id: "1F95D7F333F198CB",
+          type: "item",
+          item: {
+            id: "oritech:tachyon_absorber",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0897A33E37FE1A36",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "08641B62958AE74B",
+      ],
+      size: 1.0,
+      id: "741D031A9669FDE1",
+      tasks: [
+        {
+          id: "095F7362350140E0",
+          type: "item",
+          item: {
+            id: "oritech:superconductor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "57D49C3A6C1DBEBD",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "741D031A9669FDE1",
+      ],
+      size: 1.25,
+      id: "0EE8F854DD484402",
+      tasks: [
+        {
+          id: "3CA84B32764AD90F",
+          type: "item",
+          item: {
+            id: "oritech:manhattan_module",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2E0BAFEB563B6BBB",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "3E3FCBF41F859823",
+      ],
+      size: 1.0,
+      id: "213367C75B448D59",
+      tasks: [
+        {
+          id: "25D86C2B4D3EF2CA",
+          type: "item",
+          item: {
+            id: "oritech:machine_yield_addon",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "72635EAEF5FE939C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "213367C75B448D59",
+      ],
+      size: 1.0,
+      id: "5C4893CCADB7B81E",
+      tasks: [
+        {
+          id: "67A97C7D526AA635",
+          type: "item",
+          item: {
+            id: "oritech:machine_silk_touch_addon",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5734E07F74D484A1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "5C4893CCADB7B81E",
+      ],
+      size: 1.0,
+      id: "04FD3601CECB9E9E",
+      tasks: [
+        {
+          id: "14201AB4583C559F",
+          type: "item",
+          item: {
+            id: "oritech:quarry_addon",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "427E6634EF399457",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "04FD3601CECB9E9E",
+      ],
+      size: 1.25,
+      id: "796A069F05C27AD3",
+      tasks: [
+        {
+          id: "2BED29E9C8F107B6",
+          type: "item",
+          item: {
+            id: "oritech:machine_hunter_addon",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "576A4F1E7179F823",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "22115A82AD9AF0C7",
+        "741D031A9669FDE1",
+      ],
+      size: 1.0,
+      id: "3964DB85EA8B0EEA",
+      tasks: [
+        {
+          id: "5296D1BC35A31B9A",
+          type: "item",
+          item: {
+            id: "oritech:drone_port",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4BDEB47C5194A102",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "3964DB85EA8B0EEA",
+        "73AF6A519663F4DD",
+      ],
+      size: 1.0,
+      id: "56C68314350BEA85",
+      tasks: [
+        {
+          id: "5E64914A1FCDCAFA",
+          type: "item",
+          item: {
+            id: "oritech:equipment_charger",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "041D15348F74FCB9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "56C68314350BEA85",
+      ],
+      size: 1.25,
+      id: "6CD6D39E0AE29FFA",
+      tasks: [
+        {
+          id: "6DC30ECA082A14BB",
+          type: "item",
+          item: {
+            id: "oritech:large_storage",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2116A3FCDF28189F",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5BF061FA6730636E",
+      ],
+      size: 1.0,
+      id: "265248CBC589E143",
+      tasks: [
+        {
+          id: "430739DEBD66588D",
+          type: "item",
+          item: {
+            id: "oritechthings:addon_block_speed_tier_2",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "31BE761A4B6AECC4",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "265248CBC589E143",
+      ],
+      size: 1.0,
+      id: "7D72DADB3272101C",
+      tasks: [
+        {
+          id: "442F75477C1FEF63",
+          type: "item",
+          item: {
+            id: "oritechthings:addon_block_processing_tier_2",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "190D7E4E0E289F89",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "3FE7B9E09AB2D2C3",
+      ],
+      size: 1.0,
+      id: "03B0FE6A0B69D39F",
+      tasks: [
+        {
+          id: "0F4098D7AD733196",
+          type: "item",
+          item: {
+            id: "oritechthings:addon_block_efficiency_tier_2",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "30E364AA09668EAA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "03B0FE6A0B69D39F",
+        "15E8824EDFC93201",
+        "73AF6A519663F4DD",
+      ],
+      size: 1.0,
+      id: "641EAF49D81A38AC",
+      tasks: [
+        {
+          id: "72C6C1C79888886C",
+          type: "item",
+          item: {
+            id: "oritechthings:addon_block_capacitor_tier_2",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "61AF950F544CAE7D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 5.25,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "52AAA122319BEA21",
+      tasks: [
+        {
+          id: "33B8FB52D608B135",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

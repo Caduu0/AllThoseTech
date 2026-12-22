@@ -1,0 +1,850 @@
+{
+  id: "35840BB74A936434",
+  group: "084888D56687E3B4",
+  order_index: 4,
+  icon: {
+    id: "powah:reactor_starter",
+    count: 1,
+  },
+  filename: "power",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "50EF07BE0E0BA2F7",
+  quests: [
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "50EF07BE0E0BA2F7",
+      tasks: [
+        {
+          id: "28832E90A3A6C1E5",
+          type: "item",
+          item: {
+            id: "powah:dielectric_paste",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1760603B81186B7D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "50EF07BE0E0BA2F7",
+      ],
+      size: 1.0,
+      id: "3A2A6C7421B1A713",
+      tasks: [
+        {
+          id: "01ABD771611FC0D2",
+          type: "item",
+          item: {
+            id: "powah:energizing_orb",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3AE4A0E15B5C0663",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "3A2A6C7421B1A713",
+      ],
+      size: 1.0,
+      id: "7337C1181C751A45",
+      tasks: [
+        {
+          id: "4606097FB07F1FAD",
+          type: "item",
+          item: {
+            id: "powah:energizing_rod_starter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1F2D95647D48D103",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "7337C1181C751A45",
+      ],
+      size: 1.0,
+      id: "389E89CB5CCE79E2",
+      tasks: [
+        {
+          id: "65938D94AFEEFCF0",
+          type: "item",
+          item: {
+            id: "powah:energy_cell_starter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "22CF5DDE26A2BAB3",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "389E89CB5CCE79E2",
+      ],
+      size: 1.0,
+      id: "559CAA2E088307AD",
+      tasks: [
+        {
+          id: "6D3BE7E54F771192",
+          type: "item",
+          item: {
+            id: "powah:energy_cell_basic",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5097369911B52F1A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "559CAA2E088307AD",
+      ],
+      size: 1.0,
+      id: "05A3E538FD5D09D7",
+      tasks: [
+        {
+          id: "599BB5012AC8A15F",
+          type: "item",
+          item: {
+            id: "powah:energy_cell_hardened",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5B26F1F0B348685F",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "05A3E538FD5D09D7",
+      ],
+      size: 1.0,
+      id: "5B4600DE393337A2",
+      tasks: [
+        {
+          id: "793FFF8DA6BD0CCE",
+          type: "item",
+          item: {
+            id: "powah:energy_cell_blazing",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0BC568B8CD573E46",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5B4600DE393337A2",
+      ],
+      size: 1.0,
+      id: "79B63B70153283EE",
+      tasks: [
+        {
+          id: "64BBBAB634E24365",
+          type: "item",
+          item: {
+            id: "powah:energy_cell_niotic",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5BA33C443428DCA5",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "79B63B70153283EE",
+      ],
+      size: 1.0,
+      id: "77E6D51413E44D21",
+      tasks: [
+        {
+          id: "2A08B9477727B43B",
+          type: "item",
+          item: {
+            id: "powah:energy_cell_spirited",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2479DA45607053D5",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "77E6D51413E44D21",
+      ],
+      size: 1.25,
+      id: "08024BC893187FC3",
+      tasks: [
+        {
+          id: "7C8CFAFE92FA05E5",
+          type: "item",
+          item: {
+            id: "powah:energy_cell_nitro",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5E304377E7B7634F",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "3A2A6C7421B1A713",
+      ],
+      size: 1.0,
+      id: "4AF975EC6A80A58E",
+      tasks: [
+        {
+          id: "1742D44B610DAE89",
+          type: "item",
+          item: {
+            id: "powah:furnator_starter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7BDD0A8BC0811EF0",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "4AF975EC6A80A58E",
+      ],
+      size: 1.0,
+      id: "31FFD94889BCB3B0",
+      tasks: [
+        {
+          id: "70EC16961A91F716",
+          type: "item",
+          item: {
+            id: "powah:magmator_starter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0EBB79D89576F522",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "31FFD94889BCB3B0",
+      ],
+      size: 1.0,
+      id: "498700DFFDACE8F2",
+      tasks: [
+        {
+          id: "4F59B9CCF050C073",
+          type: "item",
+          item: {
+            id: "powah:thermo_generator_starter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2A3B1B81B882EA74",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "498700DFFDACE8F2",
+      ],
+      size: 1.0,
+      id: "59BA59090A0414C3",
+      tasks: [
+        {
+          id: "43D03B3E2CE9FD5F",
+          type: "item",
+          item: {
+            id: "powah:solar_panel_starter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "364E3CFD19884ABB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "59BA59090A0414C3",
+      ],
+      size: 1.25,
+      id: "332555550E8B7BD9",
+      tasks: [
+        {
+          id: "4C2486A1C84D85E6",
+          type: "item",
+          item: {
+            id: "powah:reactor_starter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3C226879E8F710C0",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "7312CE25056C5EA5",
+      tasks: [
+        {
+          id: "3BC4A5B2F30D7338",
+          type: "item",
+          item: {
+            id: "energizedpower:coal_engine",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5622DC92DA84DF65",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "7312CE25056C5EA5",
+      ],
+      size: 1.0,
+      id: "1841513418D6EE80",
+      tasks: [
+        {
+          id: "2CF291FC2DBD0C76",
+          type: "item",
+          item: {
+            id: "energizedpower:basic_machine_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1EE4045BEC659E3C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "1841513418D6EE80",
+      ],
+      size: 1.0,
+      id: "07A1EFA30D3BA914",
+      tasks: [
+        {
+          id: "4AC2CB3AB9466B4B",
+          type: "item",
+          item: {
+            id: "energizedpower:hardened_machine_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "20BB2551869E2B7A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "07A1EFA30D3BA914",
+      ],
+      size: 1.0,
+      id: "56376F59895266A6",
+      tasks: [
+        {
+          id: "10336A2CF220DAD2",
+          type: "item",
+          item: {
+            id: "energizedpower:advanced_machine_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "23296BDCB6955080",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "56376F59895266A6",
+      ],
+      size: 1.25,
+      id: "41914A434D169860",
+      tasks: [
+        {
+          id: "492B5ECDF83D1E69",
+          type: "item",
+          item: {
+            id: "energizedpower:elite_machine_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1D6F1822D9006202",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "56B2C76795E2F146",
+      tasks: [
+        {
+          id: "0E8E82DC18D00100",
+          type: "item",
+          item: {
+            id: "ironfurnaces:iron_furnace",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "43F94A4D0A998429",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "56B2C76795E2F146",
+      ],
+      size: 1.0,
+      id: "4AEE9339C0207D20",
+      tasks: [
+        {
+          id: "36316F6D88935D96",
+          type: "item",
+          item: {
+            id: "ironfurnaces:gold_furnace",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4BAD36668875816A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "4AEE9339C0207D20",
+      ],
+      size: 1.0,
+      id: "7A0CBE361E6CA52A",
+      tasks: [
+        {
+          id: "03F8A50067381FB0",
+          type: "item",
+          item: {
+            id: "ironfurnaces:diamond_furnace",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "75BD0A8446EA0D3B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 15.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "7A0CBE361E6CA52A",
+      ],
+      size: 1.0,
+      id: "2BE3F9F6F7E0FA9D",
+      tasks: [
+        {
+          id: "0141789F5B79A814",
+          type: "item",
+          item: {
+            id: "ironfurnaces:emerald_furnace",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "474F7311165FDC31",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 16.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "2BE3F9F6F7E0FA9D",
+      ],
+      size: 1.25,
+      id: "0EDDDC14B2EAD148",
+      tasks: [
+        {
+          id: "78A70AF89ED74FF7",
+          type: "item",
+          item: {
+            id: "ironfurnaces:million_furnace",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5B1548C16CE88D4D",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "0A9F4CE5B574C187",
+      tasks: [
+        {
+          id: "26E7BDBD712D6454",
+          type: "item",
+          item: {
+            id: "justtieredgens:pocket_blazegold_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1DA3CD4E587E8B46",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "0A9F4CE5B574C187",
+      ],
+      size: 1.0,
+      id: "461F4C952C1A86ED",
+      tasks: [
+        {
+          id: "6CFDD20763B5D39D",
+          type: "item",
+          item: {
+            id: "justtieredgens:pocket_celestigem_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "09320D16A8D79FA0",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "461F4C952C1A86ED",
+      ],
+      size: 1.0,
+      id: "670021D9851B3517",
+      tasks: [
+        {
+          id: "1DF7448E3A4DAA0E",
+          type: "item",
+          item: {
+            id: "justtieredgens:pocket_eclipse_alloy_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2BBAC29EAB2A30A7",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 15.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "1D9FBDD2434DD20D",
+      tasks: [
+        {
+          id: "50702DB546E0980F",
+          type: "item",
+          item: {
+            id: "ironjetpacks:strap",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1557F9AE61E615FC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 16.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "1D9FBDD2434DD20D",
+      ],
+      size: 1.0,
+      id: "5762EEF1CC341B79",
+      tasks: [
+        {
+          id: "04050B8CD075EC9E",
+          type: "item",
+          item: {
+            id: "ironjetpacks:basic_coil",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "29240DDDDBCDA038",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 8.25,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "5BC60BE41DF68D02",
+      tasks: [
+        {
+          id: "2227EFD780165B0B",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

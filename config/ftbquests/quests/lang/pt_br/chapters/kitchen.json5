@@ -1,0 +1,87 @@
+{
+  "quest.4F82E1DED9EE0D89.quest_desc": [
+    "Alimenta seus animais automaticamente.",
+    "Bancada: 4x Tábuas, Golden Carrot, Hay Block.",
+  ],
+  "quest.16F4C2CB3C08476F.quest_desc": [
+    "Segura utensílios de cozinha.",
+    "Bancada: 3x Wooden Slabs, 2x Pepita de Ferro.",
+  ],
+  "quest.2E4761F0C9733B0D.quest_desc": [
+    "Melhora a terra arada.",
+    "Bancada: 3x Corante Vermelho, 3x Bone Meal, 2x Pepita de Ouro, Wheat Seeds.",
+  ],
+  "quest.3184226ACC44190D.quest_desc": [
+    "Cozinha comida na sua cozinha. Pinte da cor que quiser.",
+    "Bancada: 5x Lingote de Ferro, 3x Black Stained Glass, Fornalha.",
+  ],
+  "quest.52C1A7F138BE88CC.quest_desc": [
+    "Guarda temperos.",
+    "Bancada: 2x Wooden Slabs.",
+  ],
+  "quest.2CEFFDBEC7A55017.quest_desc": [
+    "Coma comidas variadas para ganhar corações.",
+    "Bancada: Livro, Carrot.",
+  ],
+  "quest.753E09AE18AF6DAC.quest_desc": [
+    "Fornece água para as receitas.",
+    "Bancada: 5x Terracotta, 3x Lingote de Ferro, Balde de Água.",
+  ],
+  "quest.5756D17357F1FA07.quest_desc": [
+    "Coleta ovos.",
+    "Bancada: 2x Tábuas, Hay Block.",
+  ],
+  "quest.3184226ACC44190D.title": "Forno",
+  "quest.52C1A7F138BE88CC.title": "Prateleira de Temperos",
+  "quest.5461AAE6BD1F0E8F.quest_desc": [
+    "Faz as receitas direto do livro.",
+    "Bancada: 2x Diamante, 2x Crafting Table, Culinária para Quadradões I.",
+  ],
+  "quest.4ABA9E6B0156D85A.quest_desc": [
+    "Guarda ingredientes para a mesa. Pinte da cor que quiser.",
+    "Bancada: Baú de Madeira, Iron Door.",
+  ],
+  "quest.5461AAE6BD1F0E8F.title": "Culinária para Quadradões II",
+  "quest.3F111054439F84F9.title": "Culinária para Quadradões I",
+  "quest.0342EDF8DB6AF012.quest_desc": [
+    "Compra sementes e mudas com esmeraldas.",
+    "Bancada: 5x Troncos, 2x Tábuas, Lã Vermelha.",
+  ],
+  "quest.0342EDF8DB6AF012.title": "Mercado",
+  "quest.7F0CD50E78743A9C.quest_desc": [
+    "Armazenamento e um lugar para trabalhar.",
+    "Bancada: 5x Terracotta, 3x Pedra, Baú de Madeira.",
+  ],
+  "quest.753E09AE18AF6DAC.title": "Pia",
+  "quest.553542F0D57E37E0.quest_desc": [
+    "Guarda leite para as receitas.",
+    "Bancada: 7x Vidro, Tábuas, Milk Bucket.",
+  ],
+  "quest.7189472918786CA7.quest_desc": [
+    "Armazenamento de parede.",
+    "Bancada: 5x Terracotta, Baú de Madeira.",
+  ],
+  "quest.3F111054439F84F9.quest_desc": [
+    "Mostra o que dá para cozinhar com seus ingredientes.",
+    "Fornalha: Livro.",
+  ],
+  "quest.40A037AD816E8B1D.title": "&4&n&oDireitos Autorais",
+  "quest.2E4761F0C9733B0D.title": "Fertilizante Vermelho",
+  "quest.553542F0D57E37E0.title": "Jarra de Leite",
+  "quest.7F0CD50E78743A9C.title": "Balcão de Cozinha",
+  "quest.47C71879046FB3F1.title": "Torradeira",
+  "quest.4F82E1DED9EE0D89.title": "Comedouro",
+  "quest.4ABA9E6B0156D85A.title": "Geladeira",
+  "quest.00F7BF6F9D09AA70.title": "Mesa de Cozinha",
+  "quest.5756D17357F1FA07.title": "Ninho de Galinha",
+  "quest.47C71879046FB3F1.quest_desc": [
+    "Faz torradas.",
+    "Bancada: 4x Lingote de Ferro, Botão de Pedra, Iron Trapdoor, Lava Bucket.",
+  ],
+  "quest.16F4C2CB3C08476F.title": "Prateleira de Utensílios",
+  "quest.00F7BF6F9D09AA70.quest_desc": [
+    "O centro da sua cozinha.",
+    "Bancada: 5x Terracotta, 3x Pedra, Culinária para Quadradões II.",
+  ],
+  "quest.7189472918786CA7.title": "Armário de Cozinha",
+}

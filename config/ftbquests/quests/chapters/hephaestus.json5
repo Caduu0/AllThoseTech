@@ -1,0 +1,566 @@
+{
+  id: "5A37BEA9FDED32F1",
+  group: "1C2727B309BB712A",
+  order_index: 2,
+  icon: {
+    id: "hephaestus:smeltery_controller",
+    count: 1,
+  },
+  filename: "hephaestus",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "4CCC037397066E5E",
+  quests: [
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "4CCC037397066E5E",
+      tasks: [
+        {
+          id: "487EAEF43086600E",
+          type: "item",
+          item: {
+            id: "hephaestus:seared_stone",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "485CAA6D4935D0FC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "4CCC037397066E5E",
+      ],
+      size: 1.0,
+      id: "4AE887AE88B88A57",
+      tasks: [
+        {
+          id: "0F790C75BA7BFC33",
+          type: "item",
+          item: {
+            id: "hephaestus:seared_melter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "55D1FCC1AE196F3C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "4AE887AE88B88A57",
+      ],
+      size: 1.0,
+      id: "1052D76A27E47A7E",
+      tasks: [
+        {
+          id: "7A8163DDC63BA9A7",
+          type: "item",
+          item: {
+            id: "hephaestus:seared_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1A9DA758133B8C7C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "1052D76A27E47A7E",
+      ],
+      size: 1.0,
+      id: "3B9E00D337BEC9D6",
+      tasks: [
+        {
+          id: "4CDDD61858EF14A4",
+          type: "item",
+          item: {
+            id: "hephaestus:seared_basin",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "183F8D3F76236913",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "3B9E00D337BEC9D6",
+      ],
+      size: 1.25,
+      id: "679E5FAF75FB5990",
+      tasks: [
+        {
+          id: "09596808DCB923EF",
+          type: "item",
+          item: {
+            id: "hephaestus:seared_faucet",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4931E9B42F432623",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "4AE887AE88B88A57",
+      ],
+      size: 1.0,
+      id: "70E73509CC1943F0",
+      tasks: [
+        {
+          id: "0C38037054044D49",
+          type: "item",
+          item: {
+            id: "hephaestus:smeltery_controller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "24E3F050C21D33E3",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "70E73509CC1943F0",
+      ],
+      size: 1.0,
+      id: "021016EAB8D61968",
+      tasks: [
+        {
+          id: "06CF0D99FDAABADF",
+          type: "item",
+          item: {
+            id: "hephaestus:seared_drain",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0AD6ADE5A7D9F13A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "021016EAB8D61968",
+      ],
+      size: 1.0,
+      id: "0195396CB19371DC",
+      tasks: [
+        {
+          id: "42D2143D9A465032",
+          type: "item",
+          item: {
+            id: "hephaestus:seared_fuel_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1D2717A59DCECB6D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "0195396CB19371DC",
+      ],
+      size: 1.0,
+      id: "5787AA5CF4C3C8FD",
+      tasks: [
+        {
+          id: "26B4069C39FF4C08",
+          type: "item",
+          item: {
+            id: "hephaestus:seared_glass",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "11D9F1F502228EE4",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "5787AA5CF4C3C8FD",
+      ],
+      size: 1.0,
+      id: "71D479BA65593D81",
+      tasks: [
+        {
+          id: "2590D6EC2B4B5120",
+          type: "item",
+          item: {
+            id: "hephaestus:seared_chute",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "665EEF748AFD995B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "71D479BA65593D81",
+      ],
+      size: 1.25,
+      id: "3F10936D182AC6C1",
+      tasks: [
+        {
+          id: "735C05DF326B7C94",
+          type: "item",
+          item: {
+            id: "hephaestus:seared_ingot_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "49567EEC359D858B",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "1052D76A27E47A7E",
+      ],
+      size: 1.0,
+      id: "36707DA74164F1EC",
+      tasks: [
+        {
+          id: "0B05E543D7CD659F",
+          type: "item",
+          item: {
+            id: "hephaestus:nugget_cast",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6B71569376B7AE44",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "36707DA74164F1EC",
+      ],
+      size: 1.0,
+      id: "2FF09131CEAD203A",
+      tasks: [
+        {
+          id: "1D0AABAFF47A3569",
+          type: "item",
+          item: {
+            id: "hephaestus:ingot_cast",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "05400D8E9AE33073",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2FF09131CEAD203A",
+      ],
+      size: 1.0,
+      id: "0E37EB77DC16317C",
+      tasks: [
+        {
+          id: "1613A6CE6E021B23",
+          type: "item",
+          item: {
+            id: "hephaestus:gem_cast",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1B3DD89AA237F132",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "0E37EB77DC16317C",
+      ],
+      size: 1.0,
+      id: "2B3A07F6CD9A9F78",
+      tasks: [
+        {
+          id: "0F93EF4487643AD1",
+          type: "item",
+          item: {
+            id: "hephaestus:plate_cast",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "15EB9C3341772597",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2B3A07F6CD9A9F78",
+      ],
+      size: 1.0,
+      id: "02C8D294D97146D4",
+      tasks: [
+        {
+          id: "05852BEF370E50F4",
+          type: "item",
+          item: {
+            id: "hephaestus:rod_cast",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0404C8708B547BB9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "02C8D294D97146D4",
+      ],
+      size: 1.25,
+      id: "4A1D2B548720DDD3",
+      tasks: [
+        {
+          id: "3A88B983A749AAE2",
+          type: "item",
+          item: {
+            id: "hephaestus:gear_cast",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1AACA364E0449BEE",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "70E73509CC1943F0",
+        "2FF09131CEAD203A",
+      ],
+      size: 1.0,
+      id: "3963E54F968E96D8",
+      tasks: [
+        {
+          id: "13B6911F81453DAD",
+          type: "item",
+          item: {
+            id: "hephaestus:cobalt_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3E9139AA8BE0C740",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "3963E54F968E96D8",
+      ],
+      size: 1.25,
+      id: "39515A43C54BCDB0",
+      tasks: [
+        {
+          id: "1C273C97B42B5FAE",
+          type: "item",
+          item: {
+            id: "hephaestus:steel_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1597E63767F3048B",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 6.0,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "4A67CE97075ECD1F",
+      tasks: [
+        {
+          id: "027637AD43086727",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

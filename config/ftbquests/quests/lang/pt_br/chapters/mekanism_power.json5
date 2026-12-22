@@ -1,0 +1,122 @@
+{
+  "quest.50FCCDA2708F01D2.quest_desc": [
+    "Paredes da Matriz de Indução, uma bateria gigante.",
+    "Bancada: 4x Barra de Aço, Tablete de Energia.",
+  ],
+  "quest.615CA0B28F232D78.title": "Revestimento do Reator de Fissão",
+  "quest.264DA83370B092C3.quest_desc": [
+    "Quanto mais alto, mais energia gera.",
+    "Bancada: 3x Barra de Ósmio, 2x Tablete de Energia, Liga Infundida, Circuito Básico.",
+  ],
+  "quest.4A84B965D291A3DD.title": "Revestimentos de Turbina",
+  "quest.17105680A67B4BC7.quest_desc": [
+    "Aumenta a capacidade da matriz.",
+    "Bancada: 4x Pó de Lítio, 4x Tablete de Energia, Cubo de Energia Básico.",
+  ],
+  "quest.4F0E921F763F03EB.quest_desc": [
+    "O eixo no meio da turbina.",
+    "Bancada: 6x Barra de Aço, 3x Liga Infundida.",
+  ],
+  "quest.2B1792E6150DF8CE.title": "Armação do Reator de Fusão",
+  "quest.1D650630F085E083.quest_desc": [
+    "Segura o combustível físsil dentro do reator.",
+    "Bancada: 6x Barra de Chumbo, 2x Barra de Aço, Tanque Químico Básico.",
+  ],
+  "quest.17105680A67B4BC7.title": "Célula de Indução Básica",
+  "quest.764B7E8BC893C18C.quest_desc": [
+    "Pás que transformam vapor em movimento.",
+    "Bancada: 4x Barra de Aço, Liga Infundida.",
+  ],
+  "quest.0A2ADE2EFED0CE74.quest_desc": [
+    "Queima combustível ou usa calor de lava para sua primeira energia.",
+    "Bancada: 3x Lingote de Ferro, 2x Tábuas, 2x Lingote de Cobre, Barra de Ósmio, Fornalha.",
+  ],
+  "quest.0133FAE7395C48E4.quest_desc": [
+    "Controla a multiestrutura de fusão.",
+    "Bancada: 5x Armação do Reator de Fusão, 2x Ultimate Circuit, Painel de Vidro, Tanque Químico Básico.",
+  ],
+  "quest.023FFEDEFD9E9D4E.title": "Gerador a Queima de Gás",
+  "quest.264DA83370B092C3.title": "Gerador Eólico",
+  "quest.0C0217AAD9FFCDBA.title": "Gerador Solar Avançado",
+  "quest.2F38C2CAED66F49C.quest_desc": [
+    "Transforma rotação em energia.",
+    "Bancada: 4x Barra de Aço, 4x Lingote de Ouro, Tablete de Energia.",
+  ],
+  "quest.0133FAE7395C48E4.title": "Controlador do Reator de Fusão",
+  "quest.604CBC4E8E8B4761.quest_desc": [
+    "Fica no topo do rotor e o liga às bobinas.",
+    "Bancada: 4x Barra de Aço, 3x Liga Infundida, 2x Circuito Avançado.",
+  ],
+  "quest.365D0F3166102C88.quest_desc": [
+    "Energia grátis durante o dia.",
+    "Bancada: 3x Painel Solar, 2x Liga Infundida, 2x Barra de Ósmio, Lingote de Ferro, Tablete de Energia.",
+  ],
+  "quest.2F38C2CAED66F49C.title": "Bobina Eletromagnética",
+  "quest.5C68166FF80AA71B.quest_desc": [
+    "Funciona com biocombustível das suas lavouras.",
+    "Bancada: 2x Pó de Redstone, 2x Liga Infundida, 2x Bio Fuels, 2x Lingote de Ferro, Circuito Básico.",
+  ],
+  "quest.0A2ADE2EFED0CE74.title": "Gerador de Calor",
+  "quest.365D0F3166102C88.title": "Gerador Solar",
+  "quest.4D4EE0B7066EEFD1.title": "Montagem de Hastes de Controle",
+  "quest.5C4FF6FD441A9F6E.quest_desc": [
+    "Move combustível, refrigerante e resíduo. Mantenha o reator refrigerado.",
+    "Bancada: 4x Revestimento do Reator de Fissão, Elite Circuit.",
+  ],
+  "quest.4D4EE0B7066EEFD1.quest_desc": [
+    "Tampa cada coluna de combustível.",
+    "Bancada: 4x Barra de Chumbo, 4x Barra de Aço, Elite Circuit.",
+  ],
+  "quest.78815E465FF7BC9F.title": "Matriz Focal do Laser",
+  "quest.764B7E8BC893C18C.title": "Hélice de Turbina",
+  "quest.09E000C2DD1CEFBF.quest_desc": [
+    "A célula de maior capacidade.",
+    "Bancada: 4x Tablete de Energia, 4x Célula de Indução Elite, Cubo de Energia Ultimate.",
+  ],
+  "quest.1D650630F085E083.title": "Montagem de Combustível de Fissão",
+  "quest.09E000C2DD1CEFBF.title": "Célula de Indução Ultimate",
+  "quest.03E49DF418D64654.quest_desc": [
+    "Move energia para dentro e fora da matriz.",
+    "Bancada: 4x Revestimento de Indução, Elite Circuit.",
+  ],
+  "quest.5C4FF6FD441A9F6E.title": "Porta do Reator de Fissão",
+  "quest.2B1792E6150DF8CE.quest_desc": [
+    "A estrutura do Reator de Fusão.",
+    "Bancada: 4x Ultimate Alloy, 4x Polonium Pellets, Revestimento de aço.",
+  ],
+  "quest.7A23109ADD7D0035.title": "Válvula da Turbina",
+  "quest.0C0217AAD9FFCDBA.quest_desc": [
+    "Um painel solar muito mais forte.",
+    "Bancada: 4x Gerador Solar, 3x Lingote de Ferro, 2x Liga Infundida.",
+  ],
+  "quest.5C68166FF80AA71B.title": "Biogerador",
+  "quest.7A23109ADD7D0035.quest_desc": [
+    "Leva vapor para dentro e energia para fora da turbina.",
+    "Bancada: 4x Revestimentos de Turbina, Circuito Avançado.",
+  ],
+  "quest.023FFEDEFD9E9D4E.quest_desc": [
+    "Queima hidrogênio ou etileno para muita energia.",
+    "Bancada: 4x Barra de Ósmio, 2x Liga Infundida, 2x Revestimento de aço, Núcleo Eletrolítico.",
+  ],
+  "quest.78815E465FF7BC9F.quest_desc": [
+    "Recebe o laser que inicia o reator.",
+    "Bancada: 4x Vidro do Reator, Bloco de Redstone.",
+  ],
+  "quest.4A84B965D291A3DD.quest_desc": [
+    "Paredes da multiestrutura da Turbina Industrial.",
+    "Bancada: 4x Barra de Aço, Barra de Ósmio.",
+  ],
+  "quest.098CFF185832AF5E.title": "&4&n&oDireitos Autorais",
+  "quest.03E49DF418D64654.title": "Porta de Indução",
+  "quest.604CBC4E8E8B4761.title": "Complexo Rotacional",
+  "quest.50FCCDA2708F01D2.title": "Revestimento de Indução",
+  "quest.4F0E921F763F03EB.title": "Rotor da Turbina",
+  "quest.615CA0B28F232D78.quest_desc": [
+    "Paredes do Reator de Fissão.",
+    "Bancada: 4x Barra de Chumbo, Revestimento de aço.",
+  ],
+  "quest.7B8F3BE6E43C556E.quest_desc": [
+    "Guarda o combustível para iniciar a fusão.",
+    "Infusor Metalúrgico: 10x Carbon, 4x Pó de Ouro.",
+  ],
+}

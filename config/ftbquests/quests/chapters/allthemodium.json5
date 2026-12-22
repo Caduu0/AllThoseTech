@@ -1,0 +1,483 @@
+{
+  id: "1FE3F1C2D313E840",
+  group: "1C2727B309BB712A",
+  order_index: 0,
+  icon: {
+    id: "allthemodium:unobtainium_ingot",
+    count: 1,
+  },
+  filename: "allthemodium",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "2AB04F162BF17F63",
+  quests: [
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "2AB04F162BF17F63",
+      tasks: [
+        {
+          id: "269305C2610F0A72",
+          type: "item",
+          item: {
+            id: "allthemodium:allthemodium_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5A35F149FC3919F9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "2AB04F162BF17F63",
+      ],
+      size: 1.0,
+      id: "63F97E4546624EDF",
+      tasks: [
+        {
+          id: "6345CFF8CD3CC08A",
+          type: "item",
+          item: {
+            id: "allthemodium:allthemodium_pickaxe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4544E5CA6307A8DD",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "63F97E4546624EDF",
+      ],
+      size: 1.0,
+      id: "32CA59E5F793135B",
+      tasks: [
+        {
+          id: "0E3A080E8CFAF5F4",
+          type: "item",
+          item: {
+            id: "allthemodium:vibranium_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6771D94BBBB688FF",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "32CA59E5F793135B",
+      ],
+      size: 1.0,
+      id: "3671CAC571DEEE80",
+      tasks: [
+        {
+          id: "518519AB76E5B239",
+          type: "item",
+          item: {
+            id: "allthemodium:vibranium_pickaxe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5CD11B34B32677BA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "3671CAC571DEEE80",
+      ],
+      size: 1.0,
+      id: "376FEDBA6565E105",
+      tasks: [
+        {
+          id: "0CDC3414565AEBB9",
+          type: "item",
+          item: {
+            id: "allthemodium:unobtainium_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2BBAC67EFD0C3F4B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "376FEDBA6565E105",
+      ],
+      size: 1.25,
+      id: "0B118F39D4892C49",
+      tasks: [
+        {
+          id: "711D0787B83E8C64",
+          type: "item",
+          item: {
+            id: "allthemodium:unobtainium_pickaxe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "192EA586B7FF2187",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "2AB04F162BF17F63",
+      ],
+      size: 1.0,
+      id: "5796E2EB41926DE4",
+      tasks: [
+        {
+          id: "43946ACBCBAEEC6F",
+          type: "item",
+          item: {
+            id: "allthemodium:teleport_pad",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "53E8FD5E1EBA1B37",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2AB04F162BF17F63",
+      ],
+      size: 1.0,
+      id: "2FBFD1DF027CEE2B",
+      tasks: [
+        {
+          id: "31D940A11F9656A6",
+          type: "item",
+          item: {
+            id: "allthemodium:allthemodium_apple",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "747B671C8732CE14",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "32CA59E5F793135B",
+        "7CCADADE45DBEFC9",
+      ],
+      size: 1.25,
+      id: "508BA47F83ED916B",
+      tasks: [
+        {
+          id: "75B7FBD761254B12",
+          type: "item",
+          item: {
+            id: "allthemodium:vibranium_allthemodium_alloy_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2847E2B04C72B528",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "376FEDBA6565E105",
+        "7CCADADE45DBEFC9",
+      ],
+      size: 1.0,
+      id: "68FB5E78FA60ADCD",
+      tasks: [
+        {
+          id: "45863C54CF0E0FC6",
+          type: "item",
+          item: {
+            id: "allthemodium:unobtainium_allthemodium_alloy_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "01EBA83C6956120C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "68FB5E78FA60ADCD",
+      ],
+      size: 1.25,
+      id: "2CA756E45D8609CC",
+      tasks: [
+        {
+          id: "1852A114EDACB98D",
+          type: "item",
+          item: {
+            id: "allthemodium:unobtainium_vibranium_alloy_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "54FBFBD6C5EC6A3D",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "7CCADADE45DBEFC9",
+      tasks: [
+        {
+          id: "744555F41D922E91",
+          type: "item",
+          item: {
+            id: "allthemodium:piglich_heart",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5B31D82FCE3153B8",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "376FEDBA6565E105",
+      ],
+      size: 1.0,
+      id: "61A9A3797025D02D",
+      tasks: [
+        {
+          id: "3BE72FCFFA2BE7A8",
+          type: "item",
+          item: {
+            id: "allthemodium:unobtainium_helmet",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1B7800F5CDD227D6",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "61A9A3797025D02D",
+      ],
+      size: 1.0,
+      id: "3333AF9146DD3297",
+      tasks: [
+        {
+          id: "61507B1C253008FC",
+          type: "item",
+          item: {
+            id: "allthemodium:unobtainium_chestplate",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "201E2CBB5BA6CA52",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "3333AF9146DD3297",
+      ],
+      size: 1.0,
+      id: "6A5A99532436617B",
+      tasks: [
+        {
+          id: "5EC8F4AC90E2BC2B",
+          type: "item",
+          item: {
+            id: "allthemodium:unobtainium_leggings",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1F7CF94AB945F0A6",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "6A5A99532436617B",
+      ],
+      size: 1.25,
+      id: "4C1C8AA53D479D40",
+      tasks: [
+        {
+          id: "26E18C40A5140C8A",
+          type: "item",
+          item: {
+            id: "allthemodium:unobtainium_boots",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "49218BCD8E855D9C",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 6.0,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "19A0E7F310D357F1",
+      tasks: [
+        {
+          id: "1448DFBD3773EA4E",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

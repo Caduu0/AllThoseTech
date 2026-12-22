@@ -1,0 +1,103 @@
+{
+  "quest.028F5BB0DEE5AD10.quest_desc": [
+    "Molda blocos.",
+    "Bancada: 7x Tijolo Refratário.",
+  ],
+  "quest.03DC57C0093596CB.quest_desc": [
+    "Molda cabeças de picareta do Silent Gear.",
+    "Fundição de Item: Cabeça de Picareta.",
+  ],
+  "quest.6FE3925C1AC124A3.title": "Bobina de Aquecimento Energizada",
+  "quest.1051F6A014C6102A.quest_desc": [
+    "Usado para fazer todo projeto.",
+    "Bancada: 4x Papel, Blue Dye.",
+  ],
+  "quest.0978E08CE58E7DE6.quest_desc": [
+    "Uma peça feita do material que você quiser.",
+    "Fundição do Silent Gear: Molde de Picareta.",
+  ],
+  "quest.310AF107C958C729.title": "Argila Refratária",
+  "quest.03DC57C0093596CB.title": "Molde de Picareta",
+  "quest.7F1D0228092444C9.quest_desc": [
+    "Um metal do Nether.",
+    "Fundição de Item: Molde de Lingote.",
+  ],
+  "quest.639F5DE86AF25CCC.quest_desc": [
+    "Um metal do End.",
+    "Fundição de Item: Molde de Lingote.",
+  ],
+  "quest.37370643605B241A.title": "Picareta",
+  "quest.6857F8CA2A5E56DE.title": "&4&n&oDireitos Autorais",
+  "quest.2B323AD062E5ADE4.title": "Mesa de Moldagem",
+  "quest.5F1C33AE4BF7D0EB.quest_desc": [
+    "Mistura materiais em novas ligas.",
+    "Bancada: 4x Lingote de Aço Carmesim, 3x Blackstone, Bloco de Ferro.",
+  ],
+  "quest.5F1C33AE4BF7D0EB.title": "Forja de Liga",
+  "quest.7F1D0228092444C9.title": "Lingote de Ferro Carmesim",
+  "quest.29AAF7EAE2900BF7.title": "Torneira da Fundição",
+  "quest.2089CDAB0EE5A47E.quest_desc": [
+    "Avalia materiais para melhorar os atributos.",
+    "Bancada: 3x Lingote de Ferro, 3x Lingote de Ouro de Blaze, 2x Quartzo, Base de Melhoria Avançada.",
+  ],
+  "quest.37370643605B241A.quest_desc": [
+    "Cabeça mais vareta: sua própria picareta.",
+    "Bancada: 2x Netherwood Rod.",
+  ],
+  "quest.2089CDAB0EE5A47E.title": "Classificador de Materiais",
+  "quest.028F5BB0DEE5AD10.title": "Bacia de Moldagem",
+  "quest.046A75519A7E1E92.quest_desc": [
+    "Um metal carmesim mais forte.",
+    "Bancada: 4x Lingote de Ferro Carmesim, 2x Vara de Blaze, Magma Cream.",
+  ],
+  "quest.635A6A0E76B1B1AA.quest_desc": [
+    "Ouro infundido com blaze.",
+    "Bancada: 4x Blaze Powder, Lingote de Ouro.",
+  ],
+  "quest.1051F6A014C6102A.title": "Papel de Projeto",
+  "quest.453D39968016750E.quest_desc": [
+    "O metal de topo do Silent Gear.",
+    "Fundição de Item: Molde de Lingote.",
+  ],
+  "quest.434D6D82ACCCEF6C.title": "Prensa de Metal",
+  "quest.6FE3925C1AC124A3.quest_desc": [
+    "Aquece a fundição com energia.",
+    "Bancada: 5x Lingote de Cobre, 3x Tijolo Refratário, Amethyst Block.",
+  ],
+  "quest.434D6D82ACCCEF6C.quest_desc": [
+    "Prensa materiais em peças.",
+    "Bancada: 4x Obsidiana, 2x Lingote de Aço Tyriano, 2x Haste de Ferro.",
+  ],
+  "quest.310AF107C958C729.quest_desc": [
+    "A base da fundição.",
+    "Bancada: 5x Bola de Argila, 4x Sands.",
+  ],
+  "quest.635A6A0E76B1B1AA.title": "Lingote de Ouro de Blaze",
+  "quest.5102497AD60EE86C.quest_desc": [
+    "Uma liga azure.",
+    "Bancada: 4x Lingote de Prata Azure, 2x Lingote de Ouro, Pérola do Ender.",
+  ],
+  "quest.2B323AD062E5ADE4.quest_desc": [
+    "Molda itens a partir de metal derretido.",
+    "Bancada: 7x Tijolo Refratário.",
+  ],
+  "quest.205E702FA538C522.quest_desc": [
+    "Monte e repare seus equipamentos.",
+    "Bancada: 3x Pedregulho, Terra.",
+  ],
+  "quest.5F0FF6B848DD4048.quest_desc": [
+    "Guarda seus projetos juntos.",
+    "Bancada: 3x Template Boards, Livro, Lã, Lingote de Ouro.",
+  ],
+  "quest.29AAF7EAE2900BF7.quest_desc": [
+    "Despeja metal derretido.",
+    "Bancada: 3x Tijolo Refratário.",
+  ],
+  "quest.0978E08CE58E7DE6.title": "Cabeça de Picareta",
+  "quest.046A75519A7E1E92.title": "Lingote de Aço Carmesim",
+  "quest.639F5DE86AF25CCC.title": "Lingote de Prata Azure",
+  "quest.453D39968016750E.title": "Lingote de Aço Tyriano",
+  "quest.205E702FA538C522.title": "Bigorna de Pedra",
+  "quest.5F0FF6B848DD4048.title": "Livro de Projetos",
+  "quest.5102497AD60EE86C.title": "Lingote de Eletro Azure",
+}

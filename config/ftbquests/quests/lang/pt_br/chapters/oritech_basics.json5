@@ -1,0 +1,113 @@
+{
+  "quest.26DD7258C1C3E073.quest_desc": [
+    "Melhor processamento de minério com fragmentos.",
+    "Bancada: 2x Plastic Plate, Portão de Fluxo, Motor, Plating.",
+  ],
+  "quest.5389BEBBAB91818E.title": "Núcleo de Máquina Básico",
+  "quest.15E8824EDFC93201.title": "Complemento de Capacitor",
+  "quest.0457365EB46A292D.title": "Centrífuga",
+  "quest.3FE7B9E09AB2D2C3.quest_desc": [
+    "Faz a máquina gastar menos energia.",
+    "Bancada: 5x Plastic Plate, 2x Carbon Fibre, Barra de Electro, Plating.",
+  ],
+  "quest.65F8825DF44BDCBF.quest_desc": [
+    "Transforma minérios em pó em dobro.",
+    "Bancada: 2x Lingote de Ferro, Barra de Níquel, Copper Block, Motor.",
+  ],
+  "quest.1C9A7A4A8BEE5B3B.title": "Tubo de Fluido",
+  "quest.15E8824EDFC93201.quest_desc": [
+    "Dá mais armazenamento de energia à máquina.",
+    "Bancada: 5x Plastic Plate, 2x Lingote de Energita, Bobina Magnética, Plating.",
+  ],
+  "quest.429220D3C67081FE.title": "Motor a Vapor",
+  "quest.73AF6A519663F4DD.title": "Tubo de Energia",
+  "quest.344A6B390FEE0863.quest_desc": [
+    "Queima biocombustível.",
+    "Bancada: 5x Lingote de Bioaço, 2x Bobina Magnética, Portão de Fluxo, Gerador Básico.",
+  ],
+  "quest.51787908F95248D3.title": "Fundição",
+  "quest.215F683B4CD015FA.quest_desc": [
+    "Gera energia com lava.",
+    "Bancada: 5x Barra de Electro, 2x Plating, Bobina Magnética, Gerador Básico.",
+  ],
+  "quest.12736255162B5587.quest_desc": [
+    "Um núcleo de terceiro nível.",
+    "Bancada: 8x Carbon Fibre, Pó de Redstone.",
+  ],
+  "quest.728B7AA74D6862C2.title": "&4&n&oDireitos Autorais",
+  "quest.12736255162B5587.title": "Núcleo de Máquina Melhorado",
+  "quest.5EB040458083A319.quest_desc": [
+    "Adiciona saídas à Refinaria.",
+    "Bancada: 5x Lingote de Cobre, 2x Slime Ball, Viga de Suporte Industrial, Tanque Portátil.",
+  ],
+  "quest.429220D3C67081FE.quest_desc": [
+    "Transforma vapor de caldeiras em energia extra.",
+    "Bancada: 5x Barra de Electro, 2x Lingote de Cobre, Bobina Magnética, Gerador Básico.",
+  ],
+  "quest.344FA57C62ADAFA6.quest_desc": [
+    "Queima combustíveis líquidos.",
+    "Bancada: 5x Barra de Aço, 2x Gerador Básico, Lente Endérica, Plating.",
+  ],
+  "quest.5389BEBBAB91818E.quest_desc": [
+    "Um núcleo de segundo nível.",
+    "Bancada: 8x Lingote de Cobre, Lapis.",
+  ],
+  "quest.5BF061FA6730636E.quest_desc": [
+    "Faz a máquina trabalhar mais rápido.",
+    "Bancada: 5x Plastic Plate, 2x Bobina Magnética, Barra de Aço, Plating.",
+  ],
+  "quest.2657D8B0B06F1554.quest_desc": [
+    "Um núcleo para construir máquinas multibloco.",
+    "Bancada: 8x Tábuas, Crafting Table.",
+  ],
+  "quest.5BF061FA6730636E.title": "Complemento de Velocidade",
+  "quest.2657D8B0B06F1554.title": "Núcleo de Máquina Primitivo",
+  "quest.2B04574E74807A48.title": "Tubo de Item Opaco",
+  "quest.25B5B6BD0DF97C8C.title": "Fornalha Alimentada",
+  "quest.5EB040458083A319.title": "Módulo de Câmara da Refinaria",
+  "quest.2B04574E74807A48.quest_desc": [
+    "Transporta itens.",
+    "Bancada: Duto de Tubo de Item.",
+  ],
+  "quest.51787908F95248D3.quest_desc": [
+    "Faz ligas com dois materiais.",
+    "Bancada: 2x Lingote de Cobre, Cauldron, Motor, Barra de Electro.",
+  ],
+  "quest.2003D3CF10B9FA8D.quest_desc": [
+    "Sua primeira fonte de energia do Oritech.",
+    "Bancada: 2x Barra de Níquel, Bobina Magnética, Furnaces Player Workstations, Lingote de Cobre.",
+  ],
+  "quest.344FA57C62ADAFA6.title": "Gerador a Combustível",
+  "quest.541621FF175126CE.quest_desc": [
+    "Refina petróleo em fluidos úteis.",
+    "Bancada: 3x Módulo de Câmara da Refinaria, 2x Barra de Aço, Motor, Cauldron.",
+  ],
+  "quest.2003D3CF10B9FA8D.title": "Gerador Básico",
+  "quest.1C9A7A4A8BEE5B3B.quest_desc": [
+    "Transporta fluidos.",
+    "Bancada: Duto de Tubo de Fluido.",
+  ],
+  "quest.3FE7B9E09AB2D2C3.title": "Complemento de Eficiência",
+  "quest.65F8825DF44BDCBF.title": "Pulverizador",
+  "quest.7D29A364722C7DEB.quest_desc": [
+    "Constrói os componentes do mod.",
+    "Bancada: 2x Lingote de Cobre, Fabricador, Alto-forno, Lingote de Adamante, Motor.",
+  ],
+  "quest.541621FF175126CE.title": "Refinaria",
+  "quest.344A6B390FEE0863.title": "Gerador Biológico",
+  "quest.73AF6A519663F4DD.quest_desc": [
+    "Leva energia entre máquinas.",
+    "Bancada: 3x Barra de Electro.",
+  ],
+  "quest.25B5B6BD0DF97C8C.quest_desc": [
+    "Uma fornalha elétrica.",
+    "Bancada: 2x Lingote de Cobre, Bobina Magnética, Silício, Furnaces Player Workstations, Barra de Electro.",
+  ],
+  "quest.0457365EB46A292D.quest_desc": [
+    "Lava e separa materiais.",
+    "Bancada: 3x Glass Bottle, 2x Lingote de Cobre, 2x Motor, 2x Bloco de Ferro.",
+  ],
+  "quest.215F683B4CD015FA.title": "Gerador a Lava",
+  "quest.26DD7258C1C3E073.title": "Forja de Fragmentos",
+  "quest.7D29A364722C7DEB.title": "Montadora",
+}

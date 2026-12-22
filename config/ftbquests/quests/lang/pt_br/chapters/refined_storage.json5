@@ -1,0 +1,168 @@
+{
+  "quest.2FD55BA1C0B84543.title": "Controladora",
+  "quest.0561314BE952254D.title": "Armazenamento Externo",
+  "quest.2C5C03E07693F44A.quest_desc": [
+    "Necessário para fazer todo processador.",
+    "Fornalha: Quartzo.",
+  ],
+  "quest.61FB707DE0B6ED16.title": "Gerenciador de Segurança",
+  "quest.2EA4B410D369B969.title": "Painel",
+  "quest.007DC3A62E11F036.title": "Processador básico",
+  "quest.2C5C03E07693F44A.title": "Silício",
+  "quest.3D8ADA6866C619A3.quest_desc": [
+    "Um disco grande para armazenar em massa.",
+    "Bancada: Estrutura de Armazenamento, Parte de Armazenamento 64k.",
+  ],
+  "quest.50642FFA48EC351D.title": "Núcleo de Destruição",
+  "quest.7DEB80A57821F936.quest_desc": [
+    "Puxa itens de máquinas para a rede.",
+    "Bancada: Cabo, Núcleo de Destruição, Processador aprimorado.",
+  ],
+  "quest.15331B3D2CF2F61E.title": "Ferro enriquecido em quartzo",
+  "quest.035CBB716413C717.title": "Núcleo de construção",
+  "quest.5871096EFCA3B6B0.title": "Revestimento de Máquina",
+  "quest.0A8E37A4864E97AB.title": "Construtor",
+  "quest.76E9D8128B09AEAB.quest_desc": [
+    "A outra ponta do Transmissor de Rede.",
+    "Bancada: 3x Pérola do Ender, 2x Processador avançado, Lingote de Netherite, Núcleo de construção, Revestimento de Máquina, mais.",
+  ],
+  "quest.5B2B1722E6DB49C9.title": "&4&n&oDireitos Autorais",
+  "quest.5BEBC46415172299.title": "Destruidor",
+  "quest.021092605E4516C2.quest_desc": [
+    "Quatro vezes o espaço de um disco de 1k.",
+    "Bancada: Estrutura de Armazenamento, Parte de Armazenamento 4k.",
+  ],
+  "quest.5BEBC46415172299.quest_desc": [
+    "Quebra blocos e os coleta para a rede.",
+    "Bancada: 4x Ferro enriquecido em quartzo, 2x Diamante, Núcleo de Destruição, Cabo, Processador aprimorado.",
+  ],
+  "quest.3D8ADA6866C619A3.title": "Disco de Armazenamento 64k",
+  "quest.45ECB53C8D4E59F4.quest_desc": [
+    "Envia itens escolhidos da rede para máquinas.",
+    "Bancada: Cabo, Núcleo de construção, Processador aprimorado.",
+  ],
+  "quest.6A11B6E0CBF10D40.title": "Transmissor de Rede",
+  "quest.316445DDD2CB5B46.quest_desc": [
+    "Bastante espaço para uma base média.",
+    "Bancada: Estrutura de Armazenamento, Parte de Armazenamento 16k.",
+  ],
+  "quest.316445DDD2CB5B46.title": "Disco de Armazenamento 16k",
+  "quest.5871096EFCA3B6B0.quest_desc": [
+    "A carcaça de todos os aparelhos da rede.",
+    "Bancada: 8x Ferro enriquecido em quartzo, Pedra.",
+  ],
+  "quest.05F15B4E9DDB5B31.quest_desc": [
+    "Guarda discos, onde seus itens ficam.",
+    "Bancada: 6x Ferro enriquecido em quartzo, Baú, Revestimento de Máquina, Processador avançado.",
+  ],
+  "quest.277FB3CC66EC6A73.title": "Grade Portátil",
+  "quest.0561314BE952254D.quest_desc": [
+    "Deixa a rede ver baús e gavetas.",
+    "Bancada: 3x Ferro enriquecido em quartzo, 2x Baú, Núcleo de construção, Núcleo de Destruição, Cabo, mais.",
+  ],
+  "quest.50642FFA48EC351D.quest_desc": [
+    "Uma peça para aparelhos que quebram blocos.",
+    "Bancada: Processador básico, Quartzo.",
+  ],
+  "quest.45ECB53C8D4E59F4.title": "Exportador",
+  "quest.639E007B699F85A5.quest_desc": [
+    "Seu primeiro disco, colocado no Drive de Discos.",
+    "Bancada: Estrutura de Armazenamento, Parte de Armazenamento 1k.",
+  ],
+  "quest.0A5B030526249E5C.quest_desc": [
+    "Gerencie os padrões de todos os autocrafters em uma tela.",
+    "Bancada: 3x Vidro, 2x Processador avançado, 2x Autocrafters, Ferro enriquecido em quartzo, Revestimento de Máquina.",
+  ],
+  "quest.21FB5BA73BEA15B9.title": "Retransmissor",
+  "quest.0A5B030526249E5C.title": "Gerenciador de Auto-fabricação",
+  "quest.639E007B699F85A5.title": "Disco de Armazenamento 1k",
+  "quest.66B8F54B4BB30E21.title": "Grade de Fabricação",
+  "quest.0E21E8C5DF8047C8.quest_desc": [
+    "Sua janela para os itens guardados.",
+    "Bancada: 3x Vidro, 2x Processador aprimorado, Núcleo de construção, Ferro enriquecido em quartzo, Revestimento de Máquina, mais.",
+  ],
+  "quest.60104A134D9CEC5D.quest_desc": [
+    "Dá aos itens sem fio acesso à rede.",
+    "Bancada: 6x Ferro enriquecido em quartzo, Pérola do Ender, Revestimento de Máquina, Processador avançado.",
+  ],
+  "quest.4AD99D4FB314DA17.quest_desc": [
+    "Circuito de segundo nível para aparelhos mais fortes.",
+    "Fornalha: Processador aprimorado bruto.",
+  ],
+  "quest.7DEB80A57821F936.title": "Importador",
+  "quest.68FDA946E6376979.title": "Disco de Armazenamento de Fluido 64B",
+  "quest.15331B3D2CF2F61E.quest_desc": [
+    "O material base de toda máquina do Refined Storage.",
+    "Bancada: 3x Lingote de Ferro, Quartzo.",
+  ],
+  "quest.645422A75011479A.quest_desc": [
+    "Codifica receitas em padrões para autocrafting.",
+    "Bancada: Grade, Processador avançado, Modelo.",
+  ],
+  "quest.007DC3A62E11F036.quest_desc": [
+    "Circuito de primeiro nível, usado em discos e aparelhos.",
+    "Fornalha: Processador básico bruto.",
+  ],
+  "quest.21FB5BA73BEA15B9.quest_desc": [
+    "Separa partes da rede que podem ser desligadas.",
+    "Bancada: Revestimento de Máquina, Cabo, Processador avançado, Tocha de Redstone.",
+  ],
+  "quest.6D6DE4360A1D0FBA.title": "Monitor de Auto-fabricação",
+  "quest.2392528C5A47CAED.title": "Processador avançado",
+  "quest.66B8F54B4BB30E21.quest_desc": [
+    "Uma grade com bancada que puxa do armazenamento.",
+    "Bancada: Grade, Processador avançado, Crafting Tables Player Workstations.",
+  ],
+  "quest.2EA4B410D369B969.quest_desc": [
+    "Mantém itens em estoque e recebe itens de canos.",
+    "Bancada: 4x Ferro enriquecido em quartzo, 2x Pó de Redstone, Importador, Revestimento de Máquina, Exportador.",
+  ],
+  "quest.6D6DE4360A1D0FBA.quest_desc": [
+    "Acompanhe e cancele tarefas de criação.",
+    "Bancada: 3x Vidro, 2x Processador aprimorado, 2x Modelo, Ferro enriquecido em quartzo, Revestimento de Máquina.",
+  ],
+  "quest.61FB707DE0B6ED16.quest_desc": [
+    "Controla quem pode usar sua rede.",
+    "Bancada: 4x Ferro enriquecido em quartzo, 2x Cartão de segurança, Baú, Revestimento de Máquina, Cartão de Segurança Fallback.",
+  ],
+  "quest.03C30FE1FD304F26.quest_desc": [
+    "Executa os padrões e alimenta máquinas.",
+    "Bancada: 4x Ferro enriquecido em quartzo, 2x Processador avançado, Núcleo de construção, Revestimento de Máquina, Núcleo de Destruição.",
+  ],
+  "quest.6A11B6E0CBF10D40.quest_desc": [
+    "Manda a rede para longe sem cabos.",
+    "Bancada: 3x Pérola do Ender, 2x Processador avançado, Núcleo de construção, Revestimento de Máquina, Núcleo de Destruição, mais.",
+  ],
+  "quest.05F15B4E9DDB5B31.title": "Disco rígido",
+  "quest.03C30FE1FD304F26.title": "Fabricador Automático",
+  "quest.2FD55BA1C0B84543.quest_desc": [
+    "O coração da rede: recebe energia e faz tudo funcionar.",
+    "Bancada: 4x Ferro enriquecido em quartzo, 3x Silício, Processador avançado, Revestimento de Máquina.",
+  ],
+  "quest.0A8E37A4864E97AB.quest_desc": [
+    "Coloca blocos ou solta itens da rede.",
+    "Bancada: 4x Ferro enriquecido em quartzo, 2x Diamante, Núcleo de construção, Cabo, Processador aprimorado.",
+  ],
+  "quest.60104A134D9CEC5D.title": "Transmissor sem fio",
+  "quest.2392528C5A47CAED.quest_desc": [
+    "Circuito de topo para os melhores aparelhos.",
+    "Fornalha: Processador avançado bruto.",
+  ],
+  "quest.021092605E4516C2.title": "Disco de Armazenamento 4k",
+  "quest.645422A75011479A.title": "Grade de Modelos",
+  "quest.4AD99D4FB314DA17.title": "Processador aprimorado",
+  "quest.0E21E8C5DF8047C8.title": "Grade",
+  "quest.76E9D8128B09AEAB.title": "Receptor de Rede",
+  "quest.277FB3CC66EC6A73.quest_desc": [
+    "Seu armazenamento no bolso.",
+    "Bancada: 6x Ferro enriquecido em quartzo, 2x Grids, Controllers.",
+  ],
+  "quest.035CBB716413C717.quest_desc": [
+    "Uma peça para aparelhos que colocam blocos.",
+    "Bancada: Processador básico, Pó de Glowstone.",
+  ],
+  "quest.68FDA946E6376979.quest_desc": [
+    "Guarda fluidos na rede.",
+    "Bancada: Estrutura de Armazenamento, Parte de Armazenamento de Fluido 64B.",
+  ],
+}

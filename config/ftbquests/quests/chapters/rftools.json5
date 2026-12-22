@@ -1,0 +1,511 @@
+{
+  id: "2744C0A21A3099DC",
+  group: "0DFDE9082B56AC3C",
+  order_index: 3,
+  icon: {
+    id: "rftoolsbase:machine_frame",
+    count: 1,
+  },
+  filename: "rftools",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "3AD426C665F17E84",
+  quests: [
+    {
+      x: 0.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "3AD426C665F17E84",
+      tasks: [
+        {
+          id: "4A0470F9B23DF557",
+          type: "item",
+          item: {
+            id: "rftoolsbase:dimensionalshard",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "155C80E19B32D606",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "3AD426C665F17E84",
+      ],
+      size: 1.0,
+      id: "76BCDCB04A68A6BB",
+      tasks: [
+        {
+          id: "5F616E2668DF210B",
+          type: "item",
+          item: {
+            id: "rftoolsbase:machine_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "15B9EEDB4B7CA0E2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "76BCDCB04A68A6BB",
+      ],
+      size: 1.0,
+      id: "7C7FF0AE17C67A36",
+      tasks: [
+        {
+          id: "0BC3AFDD0502F5EB",
+          type: "item",
+          item: {
+            id: "rftoolspower:coalgenerator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6F15643B1DBD8774",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "7C7FF0AE17C67A36",
+      ],
+      size: 1.0,
+      id: "7C376D74D36DABBE",
+      tasks: [
+        {
+          id: "0C84C09F1EA8F402",
+          type: "item",
+          item: {
+            id: "rftoolspower:cell1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1607D286E982A439",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "7C376D74D36DABBE",
+      ],
+      size: 1.0,
+      id: "1BEBDDC2558FA377",
+      tasks: [
+        {
+          id: "117ABF6941684976",
+          type: "item",
+          item: {
+            id: "rftoolspower:cell2",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1FB772B713EEC123",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "1BEBDDC2558FA377",
+      ],
+      size: 1.25,
+      id: "36814D3A9275FA68",
+      tasks: [
+        {
+          id: "4EAA3FD47C768268",
+          type: "item",
+          item: {
+            id: "rftoolspower:cell3",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2DD5B69C0BEA7B86",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "76BCDCB04A68A6BB",
+      ],
+      size: 1.0,
+      id: "5287C4C602396852",
+      tasks: [
+        {
+          id: "44181C3BF3CCAF17",
+          type: "item",
+          item: {
+            id: "rftoolsutility:crafter1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "726A005162B05D38",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5287C4C602396852",
+      ],
+      size: 1.0,
+      id: "06D720880A09373B",
+      tasks: [
+        {
+          id: "20D2F63F7340EBC9",
+          type: "item",
+          item: {
+            id: "rftoolsutility:crafter2",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5A5170F019FA5CFB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "06D720880A09373B",
+      ],
+      size: 1.25,
+      id: "5C713D72E31C642D",
+      tasks: [
+        {
+          id: "380CE6D750D87664",
+          type: "item",
+          item: {
+            id: "rftoolsutility:crafter3",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "58AF565BB991CE15",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "76BCDCB04A68A6BB",
+      ],
+      size: 1.0,
+      id: "38D96F00E31296DC",
+      tasks: [
+        {
+          id: "08577189239781A9",
+          type: "item",
+          item: {
+            id: "rftoolsutility:matter_transmitter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0EC5365D17A3DAD9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "38D96F00E31296DC",
+      ],
+      size: 1.0,
+      id: "3A08C96A90ECC4E9",
+      tasks: [
+        {
+          id: "105839BEB9C7310F",
+          type: "item",
+          item: {
+            id: "rftoolsutility:matter_receiver",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "727D5DF5C6AC9D28",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "3A08C96A90ECC4E9",
+      ],
+      size: 1.25,
+      id: "4D55AB8372A2CCB3",
+      tasks: [
+        {
+          id: "537E0DE8D253667B",
+          type: "item",
+          item: {
+            id: "rftoolsutility:dialing_device",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "02B45C3044829215",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "76BCDCB04A68A6BB",
+      ],
+      size: 1.0,
+      id: "67383784FC3EDD2F",
+      tasks: [
+        {
+          id: "349DA5B423CBDD0E",
+          type: "item",
+          item: {
+            id: "rftoolsbuilder:builder",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3E419E853496F7AB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "67383784FC3EDD2F",
+      ],
+      size: 1.0,
+      id: "19F0F2CA80782AFD",
+      tasks: [
+        {
+          id: "2A55C55B1889661B",
+          type: "item",
+          item: {
+            id: "rftoolsbuilder:shape_card_def",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2439EA5B9AEF4FAB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "19F0F2CA80782AFD",
+      ],
+      size: 1.25,
+      id: "249C0862B254C026",
+      tasks: [
+        {
+          id: "11F4AF41D0112F61",
+          type: "item",
+          item: {
+            id: "rftoolsbuilder:shape_card_quarry",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "29D7E9E1219F12F7",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "76BCDCB04A68A6BB",
+      ],
+      size: 1.0,
+      id: "0C420E7BF1F49C35",
+      tasks: [
+        {
+          id: "3BD6543CAC4892BF",
+          type: "item",
+          item: {
+            id: "rftoolsutility:screen",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2A73734A0EB721EB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 5.0,
+      shape: "hexagon",
+      dependencies: [
+        "0C420E7BF1F49C35",
+      ],
+      size: 1.25,
+      id: "609946CC3B1E9C00",
+      tasks: [
+        {
+          id: "0B1608459B8EFA72",
+          type: "item",
+          item: {
+            id: "rftoolsutility:environmental_controller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5107A2E404852399",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 3.75,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "26C9266C4EDD425B",
+      tasks: [
+        {
+          id: "60A8ACD0CF8233D6",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

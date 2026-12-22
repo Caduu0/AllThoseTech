@@ -1,0 +1,811 @@
+{
+  id: "32E1F6F5E860AFF9",
+  group: "7DEB7CA039001820",
+  order_index: 3,
+  icon: {
+    id: "mekanism_extras:infinite_control_circuit",
+    count: 1,
+  },
+  filename: "mekanism_extras",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "1D2238AFAF4067F9",
+  quests: [
+    {
+      x: 0.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "1D2238AFAF4067F9",
+      tasks: [
+        {
+          id: "01D1883036E411A4",
+          type: "item",
+          item: {
+            id: "mekanism_extras:absolute_control_circuit",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3586E2648CF25220",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "1D2238AFAF4067F9",
+      ],
+      size: 1.0,
+      id: "79C571F31155AB8D",
+      tasks: [
+        {
+          id: "4A566180D30203BA",
+          type: "item",
+          item: {
+            id: "mekanism_extras:supreme_control_circuit",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "46F41EB86A7029BA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "79C571F31155AB8D",
+      ],
+      size: 1.0,
+      id: "36BECDEEA2CB56D1",
+      tasks: [
+        {
+          id: "577B925B54F95CD0",
+          type: "item",
+          item: {
+            id: "mekanism_extras:cosmic_control_circuit",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3709274EBB9F4542",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "36BECDEEA2CB56D1",
+      ],
+      size: 1.25,
+      id: "7B41209A18DCED6F",
+      tasks: [
+        {
+          id: "181B402182AE7F83",
+          type: "item",
+          item: {
+            id: "mekanism_extras:infinite_control_circuit",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "03614EC5BF5FFF3E",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "2D53ABE1327AC040",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "1D2238AFAF4067F9",
+      ],
+      size: 1.0,
+      id: "04CAAC9704198208",
+      tasks: [
+        {
+          id: "1028276754A8FBA2",
+          type: "item",
+          item: {
+            id: "mekanism_extras:absolute_tier_installer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4BB7F5134DD6758E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "04CAAC9704198208",
+      ],
+      size: 1.0,
+      id: "7499A5DBC4DCB0E3",
+      tasks: [
+        {
+          id: "246B79FE6C1FB3B4",
+          type: "item",
+          item: {
+            id: "mekanism_extras:supreme_tier_installer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0E0646B7CAD9DD86",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "7499A5DBC4DCB0E3",
+      ],
+      size: 1.0,
+      id: "785CFDA35A27E738",
+      tasks: [
+        {
+          id: "0B90D30FB740D599",
+          type: "item",
+          item: {
+            id: "mekanism_extras:cosmic_tier_installer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "003EF8BF833A821D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "785CFDA35A27E738",
+      ],
+      size: 1.25,
+      id: "63DFAD96F5E2263E",
+      tasks: [
+        {
+          id: "71E56B1305D7BDCF",
+          type: "item",
+          item: {
+            id: "mekanism_extras:infinite_tier_installer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "480306CF5CCA26D5",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "1ED2B68225A2D4A8",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "6BEBD7A7B63DAE9F",
+      tasks: [
+        {
+          id: "5AFAC8970981CFD3",
+          type: "item",
+          item: {
+            id: "mekanism_extras:alloy_radiance",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4B25D654D399DBF3",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "6BEBD7A7B63DAE9F",
+      ],
+      size: 1.0,
+      id: "0FA1401F8679C043",
+      tasks: [
+        {
+          id: "503F31AA4DA6226C",
+          type: "item",
+          item: {
+            id: "mekanism_extras:alloy_thermonuclear",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4E740EF9DC359026",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "0FA1401F8679C043",
+      ],
+      size: 1.0,
+      id: "353EE988E71A7027",
+      tasks: [
+        {
+          id: "7F12F623A557F25D",
+          type: "item",
+          item: {
+            id: "mekanism_extras:alloy_shining",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "211CEA8D5E50852E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "353EE988E71A7027",
+      ],
+      size: 1.25,
+      id: "4D51D97CB9B7E341",
+      tasks: [
+        {
+          id: "3065E107FC63E001",
+          type: "item",
+          item: {
+            id: "mekanism_extras:alloy_spectrum",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "17D75EB4846C4904",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "448380708591413E",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "7FA9A3329636827C",
+      tasks: [
+        {
+          id: "6912DB03F7C0B0B1",
+          type: "item",
+          item: {
+            id: "mekanism_extras:dust_naquadah",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5AF5130CC3B3C717",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "7FA9A3329636827C",
+      ],
+      size: 1.0,
+      id: "7E1DCC1700EE875E",
+      tasks: [
+        {
+          id: "514D56E3B0B9AA17",
+          type: "item",
+          item: {
+            id: "mekanism_extras:crystal_naquadah",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5AC7EDC37E96FF69",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "7E1DCC1700EE875E",
+      ],
+      size: 1.0,
+      id: "42340D6A423F5106",
+      tasks: [
+        {
+          id: "36E20CDEABA541B6",
+          type: "item",
+          item: {
+            id: "mekanism_extras:ingot_naquadah",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "355C12E02823F1B1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "42340D6A423F5106",
+      ],
+      size: 1.25,
+      id: "5C1020577BAFD4BA",
+      tasks: [
+        {
+          id: "6D4C85B6DDE5A13D",
+          type: "item",
+          item: {
+            id: "mekanism_extras:naquadah_hohlraum",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3D1851B2447F7295",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "2CB6C99238E06101",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "1D2238AFAF4067F9",
+      ],
+      size: 1.0,
+      id: "360A1320C4077F11",
+      tasks: [
+        {
+          id: "1BC86252B6FBAD1B",
+          type: "item",
+          item: {
+            id: "mekanism_extras:qio_drive_collapse",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "728E4F8766FA59D2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "360A1320C4077F11",
+      ],
+      size: 1.0,
+      id: "5BB3047B38B3F4C8",
+      tasks: [
+        {
+          id: "07AE7368E2C3550A",
+          type: "item",
+          item: {
+            id: "mekanism_extras:qio_drive_gamma",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4BA98CD1D6DB9300",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "5BB3047B38B3F4C8",
+      ],
+      size: 1.0,
+      id: "70B0FB49DF0FBB3A",
+      tasks: [
+        {
+          id: "2CDB8E90CDDC2F08",
+          type: "item",
+          item: {
+            id: "mekanism_extras:qio_drive_black_hole",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "29DD6E5C680B3217",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "70B0FB49DF0FBB3A",
+      ],
+      size: 1.25,
+      id: "273538FF8E8D42D1",
+      tasks: [
+        {
+          id: "3F282C3C166F0497",
+          type: "item",
+          item: {
+            id: "mekanism_extras:qio_drive_singularity",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "57B8D6B61C3359A3",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "30C0BBAB3731D41C",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "3DBD406388F2CE2F",
+      ],
+      size: 1.0,
+      id: "260E8F8F587EB068",
+      tasks: [
+        {
+          id: "072E62ADA6F999CE",
+          type: "item",
+          item: {
+            id: "mekmm:recycler",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "46614DBC96161685",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "260E8F8F587EB068",
+      ],
+      size: 1.0,
+      id: "69C15C6729FD129B",
+      tasks: [
+        {
+          id: "6358DF196E79CD72",
+          type: "item",
+          item: {
+            id: "mekmm:scrap",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "01F6F14F6FF59903",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "69C15C6729FD129B",
+      ],
+      size: 1.0,
+      id: "1A68C16527132CCD",
+      tasks: [
+        {
+          id: "658FA46D0EE60218",
+          type: "item",
+          item: {
+            id: "mekmm:scrap_box",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "069B6AA0CDC208F9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "1A68C16527132CCD",
+      ],
+      size: 1.25,
+      id: "533A93E86F3B6FBA",
+      tasks: [
+        {
+          id: "3AB5A336334BA232",
+          type: "item",
+          item: {
+            id: "mekmm:uu_matter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "03999AAC5BC24051",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "1344B51C9E3DE72A",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "796315389FBF2475",
+      ],
+      size: 1.0,
+      id: "056628845F230FAD",
+      tasks: [
+        {
+          id: "0CAF33FA8AEFCD43",
+          type: "item",
+          item: {
+            id: "mekmm:planting_station",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6D2CBE4EA271F8E2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "056628845F230FAD",
+      ],
+      size: 1.0,
+      id: "0592C143712C74DE",
+      tasks: [
+        {
+          id: "4B6C63745024B442",
+          type: "item",
+          item: {
+            id: "mekmm:cnc_stamper",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "585277DEC92CB73C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "0592C143712C74DE",
+      ],
+      size: 1.0,
+      id: "3A14F747916ED2EA",
+      tasks: [
+        {
+          id: "0B2430D54525C7BC",
+          type: "item",
+          item: {
+            id: "mekmm:cnc_lathe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6CFB00654B94C132",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 5.25,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "097934D5C8558579",
+      tasks: [
+        {
+          id: "3320BAD6759CBDAE",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

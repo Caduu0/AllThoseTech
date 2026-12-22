@@ -1,0 +1,137 @@
+{
+  "quest.5970B9C841222909.title": "Gerador de Blocos de Netherita",
+  "quest.6EC6E19937C27C17.title": "Gerador de Blocos de Pedra",
+  "quest.68720D9841385F7A.title": "Atualização: Eficiência, nível 1",
+  "quest.15FD5EDE7D7F8DEF.quest_desc": [
+    "Coloca blocos automaticamente.",
+    "Bancada: 3x Mossy Cobblestone, 2x Lingote de Ouro, Dispenser, Pó de Redstone, Lingote de Ferro, mais.",
+  ],
+  "quest.0D358EF73821CA89.title": "Martelo de Diamante",
+  "quest.38E75F9E78818564.quest_desc": [
+    "O melhor martelo.",
+    "Bancada: 3x Lingote de Netherite, 3x Graveto.",
+  ],
+  "quest.0BC0EDDBB8064916.quest_desc": [
+    "Resultados mais raros.",
+    "Bancada: 4x Diamante, Gold Mesh.",
+  ],
+  "quest.0BFDA1E0884C5E14.title": "Fragmento de Diamante GeOre",
+  "quest.23241C4CAC8DB9E0.title": "Gerador de Blocos de Diamante",
+  "quest.77A91D79EEEBE18C.quest_desc": [
+    "Escolhe quais blocos guardar.",
+    "Bancada: 2x Livro, 2x Enchanted Book, 2x Writable Book, 2x Written Book, Pérola do Ender, mais.",
+  ],
+  "quest.70EDB971B270D33F.quest_desc": [
+    "Uma pedreira mais rápida e com mais opções.",
+    "Bancada: 2x Diamond Block, 2x Quarry Plus, 2x Emerald Block, Dragon Head, Nether Stars, mais.",
+  ],
+  "quest.2D6EDE45A1FA6F74.quest_desc": [
+    "Sua primeira malha.",
+    "Bancada: 4x Flint, Wooden Mesh.",
+  ],
+  "quest.60A303FC8D3CCF7A.quest_desc": [
+    "A base das melhorias do gadget.",
+    "Bancada: 4x Pó de Redstone, 2x Lapis, 2x Diamante, Painel de Vidro.",
+  ],
+  "quest.3FE7809F8C44CFFA.quest_desc": [
+    "Os melhores resultados.",
+    "Bancada: 4x Lingote de Netherite, Emerald Mesh.",
+  ],
+  "quest.68720D9841385F7A.quest_desc": [
+    "Minera mais rápido.",
+    "Bancada: 8x Pó de Redstone, Módulo de atualização em branco.",
+  ],
+  "quest.348747773E22119B.quest_desc": [
+    "Minera 3x3.",
+    "Bancada: 3x Pedra, 3x Graveto.",
+  ],
+  "quest.2687A8C6BEA16572.title": "Atualização: Eficiência, nível 3",
+  "quest.7ABD029030933249.quest_desc": [
+    "Minera toda a área marcada.",
+    "Bancada: 3x Lingote de Ferro, 2x Picareta de Diamante, Obsidiana, Liberador, Bloco de Redstone, mais.",
+  ],
+  "quest.77A78E7B4428CA17.title": "Atualização: Alcance, nível 1",
+  "quest.4F5814CB8270594A.quest_desc": [
+    "Permite que a pedreira remova fluidos.",
+    "Bancada: 3x Vidro, 2x Green Dye, Lava Bucket, Pó de Redstone, Gold Block, mais.",
+  ],
+  "quest.262C397D7632F36C.quest_desc": [
+    "Peneira blocos embaixo d'água e dá loot.",
+    "Bancada: 6x Troncos, Wooden Mesh.",
+  ],
+  "quest.60A303FC8D3CCF7A.title": "Módulo de atualização em branco",
+  "quest.38E75F9E78818564.title": "Martelo de Netherita",
+  "quest.15FD5EDE7D7F8DEF.title": "Colocador Plus",
+  "quest.77A91D79EEEBE18C.title": "Módulo de Vazio",
+  "quest.555ADD90A8230CAF.quest_desc": [
+    "Resultados melhores.",
+    "Bancada: 4x Lingote de Ferro, Copper Mesh.",
+  ],
+  "quest.348747773E22119B.title": "Martelo de Pedra",
+  "quest.5970B9C841222909.quest_desc": [
+    "O gerador mais rápido.",
+    "Bancada: 6x Netherite Block, 2x Vidro, Gerador de Blocos de Diamante.",
+  ],
+  "quest.25CB3BE6AEE0468E.quest_desc": [
+    "Um martelo mais resistente.",
+    "Bancada: 3x Lingote de Ferro, 3x Graveto.",
+  ],
+  "quest.3A3AE762ED562A1F.title": "Módulo de Coleta de XP do Quarry",
+  "quest.51572C945520308E.title": "Dispositivo de mineração MK1",
+  "quest.14AA5C3A05BB4BB8.title": "Gerador de Blocos de Ferro",
+  "quest.36508234760A4007.title": "Fragmento de Ferro GeOre",
+  "quest.77A78E7B4428CA17.quest_desc": [
+    "Minera uma área maior.",
+    "Bancada: 4x Lapis Lazuli, 2x Vidro, 2x Diamante, Módulo de atualização em branco.",
+  ],
+  "quest.2454C362AAFAFA3D.title": "Fragmento de Ouro GeOre",
+  "quest.1D04E006AA1D4969.title": "Marcador Plus",
+  "quest.1D04E006AA1D4969.quest_desc": [
+    "Marca os cantos da área da pedreira.",
+    "Bancada: 4x Lapis, 3x Pó de Glowstone, Tocha de Redstone.",
+  ],
+  "quest.2687A8C6BEA16572.quest_desc": [
+    "Minera muito mais rápido.",
+    "Bancada: 4x Pó de Redstone, 4x Bloco de Redstone, Upgrade: Efficiency, Tier 2.",
+  ],
+  "quest.2454C362AAFAFA3D.quest_desc": [
+    "Ouro dos geodos.",
+    "Não se fabrica: encontre, cultive ou obtenha no mundo.",
+  ],
+  "quest.5A61A7FE93A69243.title": "&4&n&oDireitos Autorais",
+  "quest.0D358EF73821CA89.quest_desc": [
+    "Um martelo rápido e durável.",
+    "Bancada: 3x Diamante, 3x Graveto.",
+  ],
+  "quest.6EC6E19937C27C17.quest_desc": [
+    "Gera pedra para sempre.",
+    "Bancada: 6x Pedra, 2x Vidro, Lava Drop.",
+  ],
+  "quest.70EDB971B270D33F.title": "Destruidor de Chunks",
+  "quest.4F5814CB8270594A.title": "Módulo de Bombeamento do Quarry",
+  "quest.51572C945520308E.quest_desc": [
+    "Um laser de mineração portátil.",
+    "Bancada: 3x Diamante, 3x Lingote de Ferro, Lingote de Ouro, Módulo de atualização em branco, Pó de Redstone.",
+  ],
+  "quest.3A3AE762ED562A1F.quest_desc": [
+    "Coleta experiência da mineração.",
+    "Bancada: 2x Pérola do Ender, 2x Potion, 2x Hay Block, 2x Gold Block, Markers.",
+  ],
+  "quest.14AA5C3A05BB4BB8.quest_desc": [
+    "Gera mais rápido.",
+    "Bancada: 6x Bloco de Ferro, 2x Vidro, Gerador de Blocos de Cobre.",
+  ],
+  "quest.0BFDA1E0884C5E14.quest_desc": [
+    "Diamantes dos geodos.",
+    "Não se fabrica: encontre, cultive ou obtenha no mundo.",
+  ],
+  "quest.23241C4CAC8DB9E0.quest_desc": [
+    "Um gerador muito rápido.",
+    "Bancada: 6x Diamond Block, 2x Vidro, Gerador de Blocos de Esmeralda.",
+  ],
+  "quest.36508234760A4007.quest_desc": [
+    "Cultivado em geodos GeOre do subsolo.",
+    "Não se fabrica: encontre, cultive ou obtenha no mundo.",
+  ],
+  "quest.25CB3BE6AEE0468E.title": "Martelo de Ferro",
+}

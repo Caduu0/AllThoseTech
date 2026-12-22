@@ -1,0 +1,671 @@
+{
+  id: "244F76A52EF7F4CC",
+  group: "7DEB7CA039001820",
+  order_index: 1,
+  icon: {
+    id: "mekanism:metallurgic_infuser",
+    count: 1,
+  },
+  filename: "mekanism_processing",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "56BFA252085B732F",
+  quests: [
+    {
+      x: 0.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "56BFA252085B732F",
+      tasks: [
+        {
+          id: "4D16BCBCBD8D457C",
+          type: "item",
+          item: {
+            id: "mekanism:metallurgic_infuser",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3C618F8078D3D857",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "56BFA252085B732F",
+      ],
+      size: 1.0,
+      id: "796315389FBF2475",
+      tasks: [
+        {
+          id: "60CB01715962E00E",
+          type: "item",
+          item: {
+            id: "mekanism:steel_casing",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "50409430CCEC0E3B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "796315389FBF2475",
+      ],
+      size: 1.0,
+      id: "3FB080B9E47F5445",
+      tasks: [
+        {
+          id: "55C2C46C45A89058",
+          type: "item",
+          item: {
+            id: "mekanism:enrichment_chamber",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5A7750CDA715B93A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "3FB080B9E47F5445",
+      ],
+      size: 1.0,
+      id: "3DBD406388F2CE2F",
+      tasks: [
+        {
+          id: "1B5B2F92763347D2",
+          type: "item",
+          item: {
+            id: "mekanism:crusher",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "72B48034715D15EE",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "3DBD406388F2CE2F",
+      ],
+      size: 1.0,
+      id: "2F84C357184D5E5A",
+      tasks: [
+        {
+          id: "4EC1D9215AEEBD26",
+          type: "item",
+          item: {
+            id: "mekanism:energized_smelter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "459555C3A3806806",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "2F84C357184D5E5A",
+      ],
+      size: 1.25,
+      id: "27ABA71F3BBB0793",
+      tasks: [
+        {
+          id: "62D689B43B1986EB",
+          type: "item",
+          item: {
+            id: "mekanism:osmium_compressor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2FA714ADEE26AC20",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "03971152E1D3CDC8",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "796315389FBF2475",
+      ],
+      size: 1.0,
+      id: "785C59FAA99E2C28",
+      tasks: [
+        {
+          id: "349B1324B15932B9",
+          type: "item",
+          item: {
+            id: "mekanism:precision_sawmill",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "172E3DB707E6658C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "796315389FBF2475",
+      ],
+      size: 1.0,
+      id: "60F1BF88331F8F00",
+      tasks: [
+        {
+          id: "1FF9F5D724B7E6BC",
+          type: "item",
+          item: {
+            id: "mekanism:combiner",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "79532D0AE4F5B3BC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "3FB080B9E47F5445",
+      ],
+      size: 1.0,
+      id: "7AE98A6183C2F62B",
+      tasks: [
+        {
+          id: "2009155AC6313B66",
+          type: "item",
+          item: {
+            id: "mekanism:purification_chamber",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "77152554C8DF3124",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "7AE98A6183C2F62B",
+      ],
+      size: 1.0,
+      id: "45CF5F21E1FF1830",
+      tasks: [
+        {
+          id: "6B493BCBE27964CD",
+          type: "item",
+          item: {
+            id: "mekanism:electrolytic_separator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1D721B9D885241CD",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "45CF5F21E1FF1830",
+      ],
+      size: 1.0,
+      id: "5DA51CFB928207EC",
+      tasks: [
+        {
+          id: "6A633B3CCBADFEC5",
+          type: "item",
+          item: {
+            id: "mekanism:chemical_injection_chamber",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3061440CE4996BBC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "5DA51CFB928207EC",
+      ],
+      size: 1.0,
+      id: "56AF5E5AE5E43D6E",
+      tasks: [
+        {
+          id: "214F43366AED95A6",
+          type: "item",
+          item: {
+            id: "mekanism:chemical_oxidizer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "06AE8FC0548EE621",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "56AF5E5AE5E43D6E",
+      ],
+      size: 1.0,
+      id: "791A54E7D087CB2D",
+      tasks: [
+        {
+          id: "74293786E3BA21F5",
+          type: "item",
+          item: {
+            id: "mekanism:chemical_dissolution_chamber",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3F00D5CF84A634CF",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "791A54E7D087CB2D",
+      ],
+      size: 1.0,
+      id: "5EF815496D72E19B",
+      tasks: [
+        {
+          id: "2964365BB35C65C5",
+          type: "item",
+          item: {
+            id: "mekanism:chemical_washer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1522C07173F6C479",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "5EF815496D72E19B",
+      ],
+      size: 1.25,
+      id: "253BE3883745616F",
+      tasks: [
+        {
+          id: "471BCBAFF025BEB5",
+          type: "item",
+          item: {
+            id: "mekanism:chemical_crystallizer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2624171B88F9F616",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "4E0AF5AB5F10CFC2",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "56BFA252085B732F",
+      ],
+      size: 1.0,
+      id: "5D9DB5FC6C4FD671",
+      tasks: [
+        {
+          id: "3C8187B240982FD0",
+          type: "item",
+          item: {
+            id: "mekanism:basic_control_circuit",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "34142782141DC66B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "5D9DB5FC6C4FD671",
+      ],
+      size: 1.0,
+      id: "4069F297D15800CF",
+      tasks: [
+        {
+          id: "30F8EF8E62A69C8A",
+          type: "item",
+          item: {
+            id: "mekanism:advanced_control_circuit",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "75C74D15DF75B184",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "4069F297D15800CF",
+      ],
+      size: 1.0,
+      id: "214A52C46BA0CEA8",
+      tasks: [
+        {
+          id: "2961E511AF2F2978",
+          type: "item",
+          item: {
+            id: "mekanism:elite_control_circuit",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3074B3D1C8B98438",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "214A52C46BA0CEA8",
+      ],
+      size: 1.25,
+      id: "0476C87A9EDF813D",
+      tasks: [
+        {
+          id: "0FBB99C16F64C4D7",
+          type: "item",
+          item: {
+            id: "mekanism:ultimate_control_circuit",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "11601633A3C7A5CB",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "0300B7AF26994271",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5D9DB5FC6C4FD671",
+      ],
+      size: 1.0,
+      id: "0B73F88664E14F22",
+      tasks: [
+        {
+          id: "01EDD61652A4F3B3",
+          type: "item",
+          item: {
+            id: "mekanism:basic_tier_installer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7B90A4A98E814B79",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "0B73F88664E14F22",
+        "2F84C357184D5E5A",
+      ],
+      size: 1.25,
+      id: "30CF776D705FA014",
+      tasks: [
+        {
+          id: "3C5B0C7A8CECB3C4",
+          type: "item",
+          item: {
+            id: "mekanism:basic_smelting_factory",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "06B7B3DD396536DE",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "1B6B4B51A2388A04",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "5D9DB5FC6C4FD671",
+      ],
+      size: 1.0,
+      id: "2051AF9A90229856",
+      tasks: [
+        {
+          id: "3A7D49E3E1BE9329",
+          type: "item",
+          item: {
+            id: "mekanism:configurator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "530818F0ACA0B6E8",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 6.75,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "02AE7FE9FF41533A",
+      tasks: [
+        {
+          id: "77B60D0950C9D618",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

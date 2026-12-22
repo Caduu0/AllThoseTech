@@ -1,0 +1,448 @@
+{
+  id: "0CFC5CDDD216A2E3",
+  group: "2D94C833B9097DA3",
+  order_index: 3,
+  icon: {
+    id: "chisel:iron_chisel_4",
+    count: 1,
+  },
+  filename: "building",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "5C328F19E83AFBBF",
+  quests: [
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "5C328F19E83AFBBF",
+      tasks: [
+        {
+          id: "3CCD2F0D5575D267",
+          type: "item",
+          item: {
+            id: "chisel:chisel_iron",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7F26F88C976F5D87",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5C328F19E83AFBBF",
+      ],
+      size: 1.0,
+      id: "784D3544D308B96C",
+      tasks: [
+        {
+          id: "72B7928BDD3BA45F",
+          type: "item",
+          item: {
+            id: "chisel:chisel_diamond",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "60EF0A5D04A257C3",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "784D3544D308B96C",
+      ],
+      size: 1.0,
+      id: "69346BD10D82819D",
+      tasks: [
+        {
+          id: "270743D5DA988E9F",
+          type: "item",
+          item: {
+            id: "chisel:auto_chisel",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "17BB6E94F61452E0",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "5C328F19E83AFBBF",
+      ],
+      size: 1.0,
+      id: "076C489CA9E0D9EF",
+      tasks: [
+        {
+          id: "6B1D9ACFBA9011C2",
+          type: "item",
+          item: {
+            id: "framedblocks:framing_saw",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "04CA5116310275FC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "076C489CA9E0D9EF",
+      ],
+      size: 1.0,
+      id: "13187F15BBAE6AAF",
+      tasks: [
+        {
+          id: "19E1B9959142B32C",
+          type: "item",
+          item: {
+            id: "framedblocks:powered_framing_saw",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3F2A0DDD86C8586A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "51DEF2C9CC97A606",
+      tasks: [
+        {
+          id: "5B969AB8FB1BF539",
+          type: "item",
+          item: {
+            id: "mcwfurnitures:oak_wardrobe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "068557B42B82F6A5",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "51DEF2C9CC97A606",
+      ],
+      size: 1.0,
+      id: "430A4B3472F4218E",
+      tasks: [
+        {
+          id: "7AD5DD7F6A2A4E94",
+          type: "item",
+          item: {
+            id: "mcwroofs:oak_roof",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2A263F258A2023AE",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "430A4B3472F4218E",
+      ],
+      size: 1.0,
+      id: "15DA2341D8681690",
+      tasks: [
+        {
+          id: "4076AC004009EB33",
+          type: "item",
+          item: {
+            id: "mcwwindows:oak_window",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "510969E9EC942622",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "15DA2341D8681690",
+      ],
+      size: 1.0,
+      id: "71C6A6F96E076565",
+      tasks: [
+        {
+          id: "4F11CCEE5941FA8D",
+          type: "item",
+          item: {
+            id: "mcwdoors:oak_japanese_door",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5035CCCC590BB306",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "71C6A6F96E076565",
+      ],
+      size: 1.25,
+      id: "70F6BD38CB7FA50F",
+      tasks: [
+        {
+          id: "2C2FAB81CE732308",
+          type: "item",
+          item: {
+            id: "mcwbridges:oak_log_bridge_middle",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4DA64866E59C465F",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "0EAEBBACA53A0AA7",
+      tasks: [
+        {
+          id: "7280D3751A198234",
+          type: "item",
+          item: {
+            id: "mcwlights:tavern_lantern",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "79036BA170D75526",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "0EAEBBACA53A0AA7",
+      ],
+      size: 1.0,
+      id: "0CFD0F09F40B7A50",
+      tasks: [
+        {
+          id: "35EDDB7A7BE9FAA2",
+          type: "item",
+          item: {
+            id: "mcwpaths:stone_running_bond",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "623E52C38A56B1C9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "0CFD0F09F40B7A50",
+      ],
+      size: 1.0,
+      id: "401D618F7EC8EA80",
+      tasks: [
+        {
+          id: "0154C5BC46EB4D2E",
+          type: "item",
+          item: {
+            id: "mcwfences:oak_picket_fence",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "31FFBB4A42247B8C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "401D618F7EC8EA80",
+      ],
+      size: 1.25,
+      id: "059FB0F604C51476",
+      tasks: [
+        {
+          id: "1C56C7BB94E5185B",
+          type: "item",
+          item: {
+            id: "mcwstairs:oak_compact_stairs",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7115E843806506A2",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "1FC4D821890C5A95",
+      tasks: [
+        {
+          id: "70C2C685DAA5F948",
+          type: "item",
+          item: {
+            id: "refurbished_furniture:workbench",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2175B767C07523C0",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 5.25,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "74C66C05FC61ABD0",
+      tasks: [
+        {
+          id: "37446290347FC30D",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

@@ -1,0 +1,113 @@
+{
+  "quest.20197077A14CF733.title": "Triturador SAG",
+  "quest.16D2908F07169641.title": "Capacitor de Camada Dupla",
+  "quest.5E1944773FA4B5D0.quest_desc": [
+    "Queima combustível sólido e gera energia.",
+    "Bancada: 2x Engrenagem de Ferro, 2x Lingote de Ferro, 2x Obsidiana, Fornalha, Chassis do Vazio, mais.",
+  ],
+  "quest.1841784756EC4A2C.quest_desc": [
+    "Gera energia a partir de almas capturadas.",
+    "Bancada: 4x Lingote de Almário, 2x Balde, Fused Quartz Glass, Chassis de Almas, Eletrodo Zumbi.",
+  ],
+  "quest.28E41614BEC45705.quest_desc": [
+    "Uma liga para peças de redstone.",
+    "Bancada: 9x Pepita de Liga de Redstone.",
+  ],
+  "quest.4D80F99B79C7F4DB.quest_desc": [
+    "Uma liga para peças de energia.",
+    "Bancada: 9x Pepita de Liga Energética.",
+  ],
+  "quest.1827E082741CAB27.title": "Fundição de Ligas",
+  "quest.1BF7E60B2B6593F9.title": "Encantador",
+  "quest.5F1EAB26E9186F17.quest_desc": [
+    "Monta peças complexas.",
+    "Bancada: 4x Lingote de Almário, 2x Energized Gear, Skulls, Chassis de Almas, Grades de Ferro.",
+  ],
+  "quest.2585DB2810804711.title": "Vinculador de Almas",
+  "quest.7360C5D00787B0D1.title": "Capacitor Octádico",
+  "quest.1841784756EC4A2C.title": "Motor de Almas",
+  "quest.44CFF9E6A752A7BA.title": "Lingote de Aço do End",
+  "quest.1D72620041D36812.title": "Lingote de Liga Vibrante",
+  "quest.5F1EAB26E9186F17.title": "Fatiar e Emendar",
+  "quest.1BF7E60B2B6593F9.quest_desc": [
+    "Encanta itens usando um livro escrito e XP.",
+    "Bancada: 3x Lingote de Aço Sombrio, 2x Diamante, Livro, Lectern.",
+  ],
+  "quest.16D2908F07169641.quest_desc": [
+    "Um capacitor melhor.",
+    "Bancada: 2x Lingote de Liga Energética, 2x Capacitor Básico, Pó de Carvão.",
+  ],
+  "quest.7BAAAE1A0AB7FD10.title": "Capacitor Básico",
+  "quest.632C9A083AD5F6CE.title": "Lingote de Aço Sombrio",
+  "quest.1D72620041D36812.quest_desc": [
+    "Uma liga de energia de topo.",
+    "Bancada: 9x Pepita de Liga Vibrante.",
+  ],
+  "quest.47544699BAAEC3DE.quest_desc": [
+    "Cria itens automaticamente.",
+    "Bancada: 3x Silício, 2x Lingote de Ferro, 2x Engrenagem de Ferro, Chassis do Vazio, Crafting Table.",
+  ],
+  "quest.47544699BAAEC3DE.title": "Fabricador",
+  "quest.20197077A14CF733.quest_desc": [
+    "Mói minérios para mais pó.",
+    "Bancada: 2x Engrenagem de Ferro, 2x Lingote de Ferro, 2x Obsidiana, Flint, Chassis do Vazio, mais.",
+  ],
+  "quest.7BAAAE1A0AB7FD10.quest_desc": [
+    "Melhora máquinas.",
+    "Bancada: 4x Pepita de Ouro, 2x Grains Of Infinity Dust, Lingote de Cobre.",
+  ],
+  "quest.44CFF9E6A752A7BA.quest_desc": [
+    "Um aço melhorado do End.",
+    "Bancada: 9x Pepita de Aço do End.",
+  ],
+  "quest.4266B1603E72820D.quest_desc": [
+    "Uma liga inicial para condutos.",
+    "Bancada: 9x Pepita de Liga Condutiva.",
+  ],
+  "quest.533B740416C89C43.quest_desc": [
+    "A moldura das máquinas básicas.",
+    "Bancada: 4x Lingote de Ferro, 4x Grains Of Infinity Dust.",
+  ],
+  "quest.632C9A083AD5F6CE.quest_desc": [
+    "Uma liga forte para ferramentas e máquinas.",
+    "Bancada: 9x Pepita de Aço Sombrio.",
+  ],
+  "quest.5C99498DA591B235.title": "Chassis de Almas",
+  "quest.5497303B8AC71D8F.title": "Estação Agrícola",
+  "quest.62E1C30668E9F2E4.title": "&4&n&oDireitos Autorais",
+  "quest.2585DB2810804711.quest_desc": [
+    "Prende almas capturadas em itens.",
+    "Bancada: 4x Lingote de Almário, 2x Energized Gear, Frasco de Alma, Chassis de Almas, Controlador Lógico Z.",
+  ],
+  "quest.5497303B8AC71D8F.quest_desc": [
+    "Planta e colhe lavouras e árvores para você.",
+    "Bancada: 2x Energized Gear, 2x Lingote de Almário, 2x Lingote de Aço Sombrio, Cristal Pulsante, Chassis de Almas, mais.",
+  ],
+  "quest.1116DAC72E346BB0.quest_desc": [
+    "Gera o mob de uma alma capturada usando energia.",
+    "Bancada: 4x Lingote de Almário, 2x Cristal Vibrante, Gerador Quebrado, Chassis de Almas, Controlador Lógico Z.",
+  ],
+  "quest.1827E082741CAB27.quest_desc": [
+    "Funde materiais em ligas do Ender IO.",
+    "Bancada: 3x Fornalha, 2x Engrenagem de Ferro, 2x Lingote de Ferro, Chassis do Vazio, Obsidiana.",
+  ],
+  "quest.4D80F99B79C7F4DB.title": "Lingote de Liga Energética",
+  "quest.5C99498DA591B235.quest_desc": [
+    "A moldura das máquinas de alma.",
+    "Bancada: 4x Corrente de Almas, 4x Lingote de Almário, Quartzo.",
+  ],
+  "quest.7360C5D00787B0D1.quest_desc": [
+    "O melhor capacitor base.",
+    "Bancada: 2x Lingote de Liga Vibrante, 2x Capacitor de Camada Dupla, Glowstone.",
+  ],
+  "quest.1116DAC72E346BB0.title": "Gerador Energizado",
+  "quest.097580DFA8605E15.title": "Crisol de Fermentação",
+  "quest.4266B1603E72820D.title": "Lingote de Liga Condutiva",
+  "quest.097580DFA8605E15.quest_desc": [
+    "Fermenta fluidos em combustíveis.",
+    "Bancada: 2x Lingote de Aço Sombrio, 2x Lingote de Liga Condutiva, 2x Engrenagem de Ferro, Barril, Chassis do Vazio, mais.",
+  ],
+  "quest.5E1944773FA4B5D0.title": "Gerador Stirling",
+  "quest.533B740416C89C43.title": "Chassis do Vazio",
+  "quest.28E41614BEC45705.title": "Lingote de Liga de Redstone",
+}

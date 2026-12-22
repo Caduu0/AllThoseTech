@@ -1,0 +1,793 @@
+{
+  id: "1CF298881BC72134",
+  group: "0DFDE9082B56AC3C",
+  order_index: 2,
+  icon: {
+    id: "sophisticatedbackpacks:backpack",
+    count: 1,
+  },
+  filename: "storage_backpacks",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "6C6AC0521A8058DB",
+  quests: [
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "6C6AC0521A8058DB",
+      tasks: [
+        {
+          id: "2C3169A65C48F802",
+          type: "item",
+          item: {
+            id: "sophisticatedstorage:barrel",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3B27215B8E54BED2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "6C6AC0521A8058DB",
+      ],
+      size: 1.0,
+      id: "60DCDD2CCB0F3B17",
+      tasks: [
+        {
+          id: "1F192C7172893684",
+          type: "item",
+          item: {
+            id: "sophisticatedstorage:copper_barrel",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2BA9001F3F53905F",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "60DCDD2CCB0F3B17",
+      ],
+      size: 1.0,
+      id: "377F669F392ABABE",
+      tasks: [
+        {
+          id: "7561AD6884D65CB2",
+          type: "item",
+          item: {
+            id: "sophisticatedstorage:iron_barrel",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "63AFC2A0E4D8CE62",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "377F669F392ABABE",
+      ],
+      size: 1.0,
+      id: "15F587B8F279F936",
+      tasks: [
+        {
+          id: "4713BAD239595892",
+          type: "item",
+          item: {
+            id: "sophisticatedstorage:gold_barrel",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1389043A77F241C0",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "15F587B8F279F936",
+      ],
+      size: 1.0,
+      id: "121773C731135623",
+      tasks: [
+        {
+          id: "31AC23A8D9B45063",
+          type: "item",
+          item: {
+            id: "sophisticatedstorage:diamond_barrel",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "08E57B85E761B6B2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 15.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "121773C731135623",
+      ],
+      size: 1.25,
+      id: "38131BDE581AD2A5",
+      tasks: [
+        {
+          id: "4A8DA7D2491B0A1B",
+          type: "item",
+          item: {
+            id: "sophisticatedstorage:netherite_barrel",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "46A8867F10CCB8B5",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "6C6AC0521A8058DB",
+      ],
+      size: 1.0,
+      id: "2F98D402AC158344",
+      tasks: [
+        {
+          id: "7C77441A2FA0D613",
+          type: "item",
+          item: {
+            id: "sophisticatedstorage:controller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3060DDDC2A5F6BC1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "2F98D402AC158344",
+      ],
+      size: 1.0,
+      id: "4867BF8AE03EEF7D",
+      tasks: [
+        {
+          id: "56BF0C892AD5D472",
+          type: "item",
+          item: {
+            id: "sophisticatedstorage:storage_link",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "09FF42115DFFB828",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "4867BF8AE03EEF7D",
+      ],
+      size: 1.25,
+      id: "36C6607C3E073305",
+      tasks: [
+        {
+          id: "283320A65875D910",
+          type: "item",
+          item: {
+            id: "sophisticatedstorage:storage_io",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "602CAA9ED11A7764",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "7C865EA9ECB21651",
+      tasks: [
+        {
+          id: "4FC602FE6F5C3858",
+          type: "item",
+          item: {
+            id: "sophisticatedbackpacks:backpack",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0ED8079FA6BE25C4",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "7C865EA9ECB21651",
+      ],
+      size: 1.0,
+      id: "73AE3CC022371FA7",
+      tasks: [
+        {
+          id: "378DB79E36E079DA",
+          type: "item",
+          item: {
+            id: "sophisticatedbackpacks:copper_backpack",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3D22EFA89742950E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "73AE3CC022371FA7",
+      ],
+      size: 1.0,
+      id: "72E357120CEE261F",
+      tasks: [
+        {
+          id: "6A5452FDAE752D7B",
+          type: "item",
+          item: {
+            id: "sophisticatedbackpacks:iron_backpack",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4FA394DD4FB3C760",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "72E357120CEE261F",
+      ],
+      size: 1.0,
+      id: "1C1016D65CC2790A",
+      tasks: [
+        {
+          id: "226829F43B00CB3C",
+          type: "item",
+          item: {
+            id: "sophisticatedbackpacks:gold_backpack",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4F66833477A33F49",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "1C1016D65CC2790A",
+      ],
+      size: 1.0,
+      id: "154BE0B48669F40A",
+      tasks: [
+        {
+          id: "69BCF8AFEBEEA915",
+          type: "item",
+          item: {
+            id: "sophisticatedbackpacks:diamond_backpack",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "348843BE430A9244",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "154BE0B48669F40A",
+      ],
+      size: 1.25,
+      id: "246C66D87EA15A17",
+      tasks: [
+        {
+          id: "3EDCA0454860D204",
+          type: "item",
+          item: {
+            id: "sophisticatedbackpacks:netherite_backpack",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1E34D28C20FAD181",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "194EE8A8CEB0CF48",
+      tasks: [
+        {
+          id: "0A8133E507CA8E8A",
+          type: "item",
+          item: {
+            id: "functionalstorage:oak_1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3446A66591D0B799",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "194EE8A8CEB0CF48",
+      ],
+      size: 1.0,
+      id: "7D8EF9879F8F66C5",
+      tasks: [
+        {
+          id: "2111D8C55E77B0EB",
+          type: "item",
+          item: {
+            id: "functionalstorage:storage_controller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "60F8154B857843F1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "7D8EF9879F8F66C5",
+      ],
+      size: 1.0,
+      id: "0DF6820CBD1BC03D",
+      tasks: [
+        {
+          id: "45034188B07696F3",
+          type: "item",
+          item: {
+            id: "functionalstorage:netherite_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "51988BFB1FE957C1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "5EBB61942C7F7E8A",
+      tasks: [
+        {
+          id: "2C25A55BAA0DAA79",
+          type: "item",
+          item: {
+            id: "irontanks:copper_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "059AEE4AEE2665FA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5EBB61942C7F7E8A",
+      ],
+      size: 1.0,
+      id: "49A253C181190597",
+      tasks: [
+        {
+          id: "694DF0BF62A56F57",
+          type: "item",
+          item: {
+            id: "irontanks:iron_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "03AC1EA7BF815C75",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "49A253C181190597",
+      ],
+      size: 1.0,
+      id: "5288888896BB4FDD",
+      tasks: [
+        {
+          id: "45D965D53D2CB261",
+          type: "item",
+          item: {
+            id: "irontanks:diamond_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "245541F4BC7538D8",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "284D1BE9C9184551",
+      tasks: [
+        {
+          id: "4A05A90D0D0655B7",
+          type: "item",
+          item: {
+            id: "deepnullreforged:deep_null_0",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "49FA0BA02CAB6FFC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "284D1BE9C9184551",
+      ],
+      size: 1.0,
+      id: "5C1A43F8BCE667FD",
+      tasks: [
+        {
+          id: "63D9C02B509C275B",
+          type: "item",
+          item: {
+            id: "deepnullreforged:deep_null_3",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "43DF6511F873E698",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "5C1A43F8BCE667FD",
+      ],
+      size: 1.0,
+      id: "1F58FBBBC0784994",
+      tasks: [
+        {
+          id: "6A7313A53D1641D0",
+          type: "item",
+          item: {
+            id: "deepnullreforged:deep_null_5",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "227A4F11D3FD4EAA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "2A9983E34636A63B",
+      tasks: [
+        {
+          id: "461962CC443E2365",
+          type: "item",
+          item: {
+            id: "dimstorage:dim_core",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7B7AE42F758DCBA6",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2A9983E34636A63B",
+      ],
+      size: 1.0,
+      id: "0F227739FC2E646A",
+      tasks: [
+        {
+          id: "561E1E5CEE0C3FF4",
+          type: "item",
+          item: {
+            id: "dimstorage:dimensional_chest",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "12D624E69445F0AA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "0F227739FC2E646A",
+      ],
+      size: 1.0,
+      id: "52191524FC7F5EE7",
+      tasks: [
+        {
+          id: "72BBF64A775957EF",
+          type: "item",
+          item: {
+            id: "dimstorage:dimensional_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "352ACF5F6896E806",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "52191524FC7F5EE7",
+      ],
+      size: 1.25,
+      id: "308EAB7B740A9094",
+      tasks: [
+        {
+          id: "48956FC2B5145B99",
+          type: "item",
+          item: {
+            id: "dimstorage:dimensional_tablet",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1D0D6AD2491C1055",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 7.5,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "4D951B3190D1D549",
+      tasks: [
+        {
+          id: "08A7AFCCDA860C62",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

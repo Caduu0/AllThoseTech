@@ -1,0 +1,427 @@
+{
+  id: "00CA6735C896B71C",
+  group: "2D94C833B9097DA3",
+  order_index: 2,
+  icon: {
+    id: "aether_ii:altar",
+    count: 1,
+  },
+  filename: "aether_enchanting",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "63B3BBA788FCDBC2",
+  quests: [
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "63B3BBA788FCDBC2",
+      tasks: [
+        {
+          id: "683285DEECB5CA49",
+          type: "item",
+          item: {
+            id: "aether_ii:altar",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "612CEA76CF349209",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "63B3BBA788FCDBC2",
+      ],
+      size: 1.0,
+      id: "6AB49BCF6BDD6691",
+      tasks: [
+        {
+          id: "454F6525C1A3DF60",
+          type: "item",
+          item: {
+            id: "aether_ii:holystone_furnace",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "21E74EA33EB5166B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "6AB49BCF6BDD6691",
+      ],
+      size: 1.0,
+      id: "4C4B08C9D7C7CC30",
+      tasks: [
+        {
+          id: "6CB11BB3D13BE5CC",
+          type: "item",
+          item: {
+            id: "aether_ii:arkenium_forge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3DC20F1DB866E91C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "4C4B08C9D7C7CC30",
+      ],
+      size: 1.0,
+      id: "028A9D6732A0B605",
+      tasks: [
+        {
+          id: "1EB84DF91EFEFC18",
+          type: "item",
+          item: {
+            id: "aether_ii:artisans_bench",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "45985244F5FF04EB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "028A9D6732A0B605",
+      ],
+      size: 1.25,
+      id: "3379C16F96E8C5CD",
+      tasks: [
+        {
+          id: "3A201B9826ABEB29",
+          type: "item",
+          item: {
+            id: "aether_ii:alkahest_purifier",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3ECF555C40E8D925",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "63B3BBA788FCDBC2",
+      ],
+      size: 1.0,
+      id: "76F90342F4E69074",
+      tasks: [
+        {
+          id: "365CC2A139A8B828",
+          type: "item",
+          item: {
+            id: "aether_ii:ambrosium_shard",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4A4DDE934E08C706",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "76F90342F4E69074",
+      ],
+      size: 1.0,
+      id: "038D3FDA43888E9E",
+      tasks: [
+        {
+          id: "0CE745FDA68A14FD",
+          type: "item",
+          item: {
+            id: "aether_ii:zanite_gemstone",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "051ACADD0BC484B5",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "038D3FDA43888E9E",
+      ],
+      size: 1.0,
+      id: "337B809A4F38CF4F",
+      tasks: [
+        {
+          id: "78ED271E89E4934B",
+          type: "item",
+          item: {
+            id: "aether_ii:arkenium_plate",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "05E1250309E8E97C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "337B809A4F38CF4F",
+      ],
+      size: 1.25,
+      id: "722971616DE2166F",
+      tasks: [
+        {
+          id: "62618251F46E3C04",
+          type: "item",
+          item: {
+            id: "aether_ii:gravitite_plate",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7047E813227B6ABE",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "408A07C8E09112F4",
+      tasks: [
+        {
+          id: "24689A6F7C0BBB46",
+          type: "item",
+          item: {
+            id: "apothic_enchanting:hellshelf",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2DDCE0386B185DC8",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "408A07C8E09112F4",
+      ],
+      size: 1.0,
+      id: "71E0EBB4A7ABD75D",
+      tasks: [
+        {
+          id: "767A1AB3B409B11A",
+          type: "item",
+          item: {
+            id: "apothic_enchanting:seashelf",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "30ED6BCC70CAE754",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "71E0EBB4A7ABD75D",
+      ],
+      size: 1.0,
+      id: "08A3F1ED2022D884",
+      tasks: [
+        {
+          id: "63510B30A99BEC1B",
+          type: "item",
+          item: {
+            id: "apothic_enchanting:endshelf",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3E9EA06E396D2DC6",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "08A3F1ED2022D884",
+      ],
+      size: 1.0,
+      id: "5A1F8E609E8F93DD",
+      tasks: [
+        {
+          id: "1BE33F72CC1C0723",
+          type: "item",
+          item: {
+            id: "apothic_enchanting:library",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0594BDD4C3CBD368",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "5A1F8E609E8F93DD",
+      ],
+      size: 1.25,
+      id: "4C8A050D549E5697",
+      tasks: [
+        {
+          id: "61F127AF519950A1",
+          type: "item",
+          item: {
+            id: "apothic_enchanting:ender_library",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2432A015EFCDF7F9",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 3.0,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "1CF56831A6A3912E",
+      tasks: [
+        {
+          id: "713F0447E14867CB",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

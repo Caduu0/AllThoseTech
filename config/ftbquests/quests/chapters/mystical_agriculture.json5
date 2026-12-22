@@ -1,0 +1,647 @@
+{
+  id: "482E796A08CB1914",
+  group: "3286D3D256B0DCB8",
+  order_index: 0,
+  icon: {
+    id: "mysticalagriculture:supremium_essence",
+    count: 1,
+  },
+  filename: "mystical_agriculture",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "135794BDFA6E70A1",
+  quests: [
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "135794BDFA6E70A1",
+      tasks: [
+        {
+          id: "3927EBA6969AAC64",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:inferium_essence",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "388B3C7B124D2205",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "135794BDFA6E70A1",
+        "7891F178910442A3",
+      ],
+      size: 1.0,
+      id: "1292B6D356B95F23",
+      tasks: [
+        {
+          id: "6A0A79A7F3A42B21",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:infusion_crystal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "31947A0E738D6F89",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "1292B6D356B95F23",
+      ],
+      size: 1.0,
+      id: "69CACB0C9055B903",
+      tasks: [
+        {
+          id: "0DBE99DF9199E4AD",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:inferium_farmland",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7E4257ADFC46D63A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "69CACB0C9055B903",
+      ],
+      size: 1.0,
+      id: "01F4E14BDA8A5EAA",
+      tasks: [
+        {
+          id: "28007C3CB9064BD3",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:prudentium_essence",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "72FD7AD2ABC9218E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "01F4E14BDA8A5EAA",
+      ],
+      size: 1.0,
+      id: "4B16270142C40007",
+      tasks: [
+        {
+          id: "75D2CA5D6EE4F33D",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:tertium_essence",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5BB8F2625A3DBFB2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "4B16270142C40007",
+      ],
+      size: 1.0,
+      id: "7651C918A97DD5BE",
+      tasks: [
+        {
+          id: "2E4049D6E351CD26",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:imperium_essence",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "158CDF401D4960CC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "7651C918A97DD5BE",
+      ],
+      size: 1.0,
+      id: "6E59E1CEEBB2B8A6",
+      tasks: [
+        {
+          id: "6781A5E3FEDF745B",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:supremium_essence",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "17A7B41D8A5580A8",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "6E59E1CEEBB2B8A6",
+      ],
+      size: 1.25,
+      id: "72D161C8D393B2F4",
+      tasks: [
+        {
+          id: "068E817E8829A318",
+          type: "item",
+          item: {
+            id: "mysticalagradditions:insanium_essence",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3838E2E6E0304448",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "38AF03CFD483A200",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "7891F178910442A3",
+      tasks: [
+        {
+          id: "277E33EFC1805408",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:prosperity_shard",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4948870866A15267",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "7891F178910442A3",
+      ],
+      size: 1.0,
+      id: "3CEE1492264010DC",
+      tasks: [
+        {
+          id: "7730DFA16AA971E6",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:soulium_dust",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3FFF29B5C4D625FC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "3CEE1492264010DC",
+      ],
+      size: 1.0,
+      id: "1D59E3FC4FB06DE7",
+      tasks: [
+        {
+          id: "339FAE372926D36E",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:infusion_altar",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "53E78F39FEE259F8",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "1D59E3FC4FB06DE7",
+      ],
+      size: 1.0,
+      id: "5077B60B66DD5203",
+      tasks: [
+        {
+          id: "04A62D28A9561FF9",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:infusion_pedestal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4B6350B49A86A1E3",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "5077B60B66DD5203",
+      ],
+      size: 1.0,
+      id: "4D9B328888F11CF3",
+      tasks: [
+        {
+          id: "18699FA754ED103A",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:awakening_altar",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "41793A336414B142",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "4D9B328888F11CF3",
+      ],
+      size: 1.25,
+      id: "1029044E6C683A24",
+      tasks: [
+        {
+          id: "11C31F2F425FB34A",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:awakening_pedestal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4E3B5F26DDB7EC00",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "02A465D3406EFC88",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "3CEE1492264010DC",
+      ],
+      size: 1.0,
+      id: "3680698525A22A7F",
+      tasks: [
+        {
+          id: "183A7D2FC699DE0C",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:soulium_dagger",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2A540E9D801ED614",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "3680698525A22A7F",
+      ],
+      size: 1.25,
+      id: "6F2184E548B35FB1",
+      tasks: [
+        {
+          id: "56146C99D46A5C97",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:soul_jar",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "10757FD517E24B9A",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "5374644F1F44A4A7",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "6E59E1CEEBB2B8A6",
+      ],
+      size: 1.0,
+      id: "0075B230226B177C",
+      tasks: [
+        {
+          id: "7285CE957D20413A",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:supremium_pickaxe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "26848A46607057EA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "0075B230226B177C",
+      ],
+      size: 1.25,
+      id: "2C7967C88A75EABB",
+      tasks: [
+        {
+          id: "581A3DBC7852352C",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:awakened_supremium_pickaxe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7799880F771B2049",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "625D877CC3426038",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "1292B6D356B95F23",
+      ],
+      size: 1.0,
+      id: "25DC31A3948D241D",
+      tasks: [
+        {
+          id: "726B70D76D39E5E1",
+          type: "item",
+          item: {
+            id: "mysticalautomation:farmer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5342388E8E3981C0",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "25DC31A3948D241D",
+      ],
+      size: 1.0,
+      id: "4810F263AE7C9437",
+      tasks: [
+        {
+          id: "4D1F4FB2EE99AE09",
+          type: "item",
+          item: {
+            id: "mysticalautomation:infuser",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "60159C91B60C6376",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "4810F263AE7C9437",
+      ],
+      size: 1.25,
+      id: "3A4F75C65CB439FC",
+      tasks: [
+        {
+          id: "37E456DD1E2B7211",
+          type: "item",
+          item: {
+            id: "mysticalautomation:crafter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2B5F8F777CEFB9C7",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "4555083AC398695E",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 6.0,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "551DC06088660C34",
+      tasks: [
+        {
+          id: "44D801EA0AFD00DD",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

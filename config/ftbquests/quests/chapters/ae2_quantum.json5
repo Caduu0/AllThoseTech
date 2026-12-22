@@ -1,0 +1,748 @@
+{
+  id: "3BAE03E7325DBC4A",
+  group: "1273D509AC409E2A",
+  order_index: 3,
+  icon: {
+    id: "advanced_ae:quantum_core",
+    count: 1,
+  },
+  filename: "ae2_quantum",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "0C40779825A97ECE",
+  quests: [
+    {
+      x: 0.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2655AACAE7569F84",
+        "1C368D01C3F06A81",
+      ],
+      size: 1.0,
+      id: "0C40779825A97ECE",
+      tasks: [
+        {
+          id: "05AF469754515607",
+          type: "item",
+          item: {
+            id: "advanced_ae:reaction_chamber",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "32022C43FE18913B",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "45BF9D58049356E3",
+      ],
+      size: 1.0,
+      id: "3BFAD7AEC027399E",
+      tasks: [
+        {
+          id: "3A89F3A52749249F",
+          type: "item",
+          item: {
+            id: "advanced_ae:adv_pattern_provider",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "38879E88781B0E07",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "0C40779825A97ECE",
+        "5B19EEFFC78C35CB",
+      ],
+      size: 1.0,
+      id: "5CD052F340E58664",
+      tasks: [
+        {
+          id: "3BCDB8979E5DC6AA",
+          type: "item",
+          item: {
+            id: "advanced_ae:shattered_singularity",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0718989856C5973F",
+          type: "xp",
+          xp: 20,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5CD052F340E58664",
+      ],
+      size: 1.0,
+      id: "460A526600221BE9",
+      tasks: [
+        {
+          id: "4103D2925D3CAEEC",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_infused_dust",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6581AB30CD8886A1",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "460A526600221BE9",
+      ],
+      size: 1.0,
+      id: "058C086AEDB0F379",
+      tasks: [
+        {
+          id: "2303A9477F10414F",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_infusion_bucket",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6B3FCF0B6593E731",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "058C086AEDB0F379",
+      ],
+      size: 1.0,
+      id: "1371C8DA1C1ADCC3",
+      tasks: [
+        {
+          id: "5346FFA7F1625852",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_alloy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6B47A5EC4376ADBF",
+          type: "xp",
+          xp: 20,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "5CD052F340E58664",
+      ],
+      size: 1.0,
+      id: "1CD4261F6CEB0A32",
+      tasks: [
+        {
+          id: "6477854450F3F021",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_processor_press",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "38E0DB7EAFC74EDA",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "1371C8DA1C1ADCC3",
+        "1CD4261F6CEB0A32",
+      ],
+      size: 1.0,
+      id: "090F497749CA5167",
+      tasks: [
+        {
+          id: "5E39429A1E1DC73B",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_processor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "51588E82B6D33B36",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5CD052F340E58664",
+        "704395007B370878",
+      ],
+      size: 1.0,
+      id: "3ED4E62CE9CA92FB",
+      tasks: [
+        {
+          id: "7B1103E90260A8E4",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_unit",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1BE9D247D7B28FE9",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "3ED4E62CE9CA92FB",
+      ],
+      size: 1.0,
+      id: "518D95B8BAC48CB3",
+      tasks: [
+        {
+          id: "4A7AD2C51EDE7486",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_accelerator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "777B89257C1F629C",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "090F497749CA5167",
+        "0EC9B0CE565DCE8B",
+        "09E9B77D5A1BA223",
+      ],
+      size: 1.0,
+      id: "11E10F100B8D191D",
+      tasks: [
+        {
+          id: "28498B81E1CE972A",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_storage_128",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "54618C3216AE1968",
+          type: "xp",
+          xp: 20,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "11E10F100B8D191D",
+      ],
+      size: 1.0,
+      id: "6A607F912CBA49CA",
+      tasks: [
+        {
+          id: "4B49D3BD0A1A5080",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_storage_256",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "68A75E5A66A9E601",
+          type: "xp",
+          xp: 20,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "518D95B8BAC48CB3",
+        "6A607F912CBA49CA",
+      ],
+      size: 1.0,
+      id: "33A57CE533D50885",
+      tasks: [
+        {
+          id: "6045549F0E6C1868",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_core",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7C5D4F03D3C9E378",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "33A57CE533D50885",
+      ],
+      size: 1.0,
+      id: "6EA0CF85509E8272",
+      tasks: [
+        {
+          id: "12500F996E4F9F6A",
+          type: "item",
+          item: {
+            id: "advanced_ae:data_entangler",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1D7B44C9C087E666",
+          type: "xp",
+          xp: 30,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "33A57CE533D50885",
+      ],
+      size: 1.0,
+      id: "3877088C6C1C8CB0",
+      tasks: [
+        {
+          id: "7E8DEE8AA07DC843",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_multi_threader",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4E1D01DC2503B324",
+          type: "xp",
+          xp: 30,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "518D95B8BAC48CB3",
+      ],
+      size: 1.0,
+      id: "5EB13C8A131A9962",
+      tasks: [
+        {
+          id: "0D2C1387E8D18404",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_crafter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "532100DA7F17E8F4",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "1371C8DA1C1ADCC3",
+      ],
+      size: 1.0,
+      id: "1905EA3D16A7CB53",
+      tasks: [
+        {
+          id: "75D678E5FA73F03D",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_alloy_plate",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4804CBD7567CA455",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 6.25,
+      shape: "square",
+      dependencies: [
+        "1905EA3D16A7CB53",
+        "090F497749CA5167",
+      ],
+      size: 1.0,
+      id: "7B575D25F5E0A695",
+      tasks: [
+        {
+          id: "333CEDCB92A4BBB7",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_upgrade_base",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "07AC3F0273A862B0",
+          type: "xp",
+          xp: 20,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "1905EA3D16A7CB53",
+        "11E10F100B8D191D",
+      ],
+      size: 1.0,
+      id: "080BE6173E85D72E",
+      tasks: [
+        {
+          id: "4367D3FF5AAAC7F0",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_helmet",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2D3E86CAF519E871",
+          type: "xp",
+          xp: 30,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "1905EA3D16A7CB53",
+        "11E10F100B8D191D",
+      ],
+      size: 1.0,
+      id: "18563013740FE02A",
+      tasks: [
+        {
+          id: "5A71203A035BF35B",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_chestplate",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6C6A18EAD12A455E",
+          type: "xp",
+          xp: 30,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "1905EA3D16A7CB53",
+        "11E10F100B8D191D",
+      ],
+      size: 1.0,
+      id: "77744B39C3DBFCC0",
+      tasks: [
+        {
+          id: "0F7FB266B79E3F1F",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_leggings",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7DDD4B69C5FB395F",
+          type: "xp",
+          xp: 30,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "1905EA3D16A7CB53",
+        "11E10F100B8D191D",
+      ],
+      size: 1.0,
+      id: "5799BA66BB5232B6",
+      tasks: [
+        {
+          id: "6419CDDD65724258",
+          type: "item",
+          item: {
+            id: "advanced_ae:quantum_boots",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1AA60C6AB77AE5ED",
+          type: "xp",
+          xp: 30,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "7B575D25F5E0A695",
+        "18563013740FE02A",
+      ],
+      size: 1.0,
+      id: "4C95A3FCEAEEED51",
+      tasks: [
+        {
+          id: "17058545C4A3754D",
+          type: "item",
+          item: {
+            id: "advanced_ae:flight_card",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "04CA1B9F64EB2C38",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "7B575D25F5E0A695",
+        "18563013740FE02A",
+      ],
+      size: 1.0,
+      id: "67E81549EE35AA69",
+      tasks: [
+        {
+          id: "54D7D1279DAB5C20",
+          type: "item",
+          item: {
+            id: "advanced_ae:recharging_card",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0A42B9B818DCD2DF",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "advanced_ae:quantum_chestplate",
+        count: 1,
+      },
+      x: 15.0,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "6EA0CF85509E8272",
+        "3877088C6C1C8CB0",
+        "5EB13C8A131A9962",
+        "4C95A3FCEAEEED51",
+        "67E81549EE35AA69",
+      ],
+      size: 1.5,
+      id: "38A5F999B68A4399",
+      tasks: [
+        {
+          id: "6D6390172130CAD3",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "2CA2B3201137ACE0",
+          type: "xp",
+          xp: 100,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 7.5,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "64D2D242B0B462AD",
+      tasks: [
+        {
+          id: "2865625E7A835BDF",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

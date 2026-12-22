@@ -1,0 +1,72 @@
+{
+  "quest.38D96F00E31296DC.quest_desc": [
+    "Teleporta você daqui.",
+    "Bancada: 3x Pérola do Ender, 3x Lingote de Ferro, 2x Redstone, Estrutura de Máquina.",
+  ],
+  "quest.67383784FC3EDD2F.quest_desc": [
+    "Constrói, move ou escava áreas inteiras.",
+    "Bancada: 4x Pepita de Allthemodium, 3x Bloco de Redstone, Pérola do Ender, Estrutura de Máquina.",
+  ],
+  "quest.3AD426C665F17E84.quest_desc": [
+    "Achado no mundo, necessário para peças do RFTools.",
+    "Bancada: Diamante, Esmeralda, Lingote de Ouro, Lingote de Ferro, Redstone, mais.",
+  ],
+  "quest.7C7FF0AE17C67A36.quest_desc": [
+    "Um gerador a carvão simples.",
+    "Bancada: 6x Coals, 2x Tocha de Redstone, Estrutura de Máquina.",
+  ],
+  "quest.5287C4C602396852.quest_desc": [
+    "Um fabricador automático.",
+    "Bancada: 2x Tocha de Redstone, 2x Crafting Table, Estrutura de Máquina.",
+  ],
+  "quest.3A08C96A90ECC4E9.quest_desc": [
+    "O destino de um transmissor.",
+    "Bancada: 3x Lingote de Ferro, 3x Pérola do Ender, 2x Redstone, Estrutura de Máquina.",
+  ],
+  "quest.76BCDCB04A68A6BB.quest_desc": [
+    "A moldura de toda máquina do RFTools.",
+    "Bancada: 4x Lingote de Ferro, 2x Blue Dye, 2x Pepita de Ouro.",
+  ],
+  "quest.26C9266C4EDD425B.title": "&4&n&oDireitos Autorais",
+  "quest.7C376D74D36DABBE.quest_desc": [
+    "Armazena energia.",
+    "Bancada: 4x Redstone, 4x Power Core (Low), Estrutura de Máquina.",
+  ],
+  "quest.1BEBDDC2558FA377.quest_desc": [
+    "Uma célula de energia maior.",
+    "Bancada: 4x Redstone, 4x Power Core (Medium), Powercell (Low).",
+  ],
+  "quest.06D720880A09373B.quest_desc": [
+    "Guarda mais receitas.",
+    "Bancada: 2x Tocha de Redstone, 2x Crafting Table, Crafter Tier 1.",
+  ],
+  "quest.4D55AB8372A2CCB3.quest_desc": [
+    "Escolhe para onde o transmissor envia você.",
+    "Bancada: 6x Redstone, 2x Tocha de Redstone, Estrutura de Máquina.",
+  ],
+  "quest.76BCDCB04A68A6BB.title": "Estrutura de Máquina",
+  "quest.609946CC3B1E9C00.quest_desc": [
+    "Aplica efeitos em uma área inteira.",
+    "Bancada: 4x Pérola do Ender, Diamond Block, Gold Block, Estrutura de Máquina, Bloco de Ferro, mais.",
+  ],
+  "quest.5C713D72E31C642D.quest_desc": [
+    "O maior fabricador.",
+    "Bancada: 2x Tocha de Redstone, 2x Crafting Table, Crafter Tier 2.",
+  ],
+  "quest.19F0F2CA80782AFD.quest_desc": [
+    "Diz ao Builder em qual forma trabalhar.",
+    "Bancada: 4x Papel, 2x Tijolos, 2x Redstone, Lingote de Ferro.",
+  ],
+  "quest.36814D3A9275FA68.quest_desc": [
+    "A maior célula de energia.",
+    "Bancada: 4x Redstone, 4x Power Core (High), Powercell (Medium).",
+  ],
+  "quest.249C0862B254C026.quest_desc": [
+    "Transforma o Builder em pedreira.",
+    "Bancada: 8x Terra, Shape Card (Clearing Quarry).",
+  ],
+  "quest.0C420E7BF1F49C35.quest_desc": [
+    "Mostra informações em uma parede.",
+    "Bancada: 5x Vidro, 3x Lingote de Ferro, Machine Base.",
+  ],
+}

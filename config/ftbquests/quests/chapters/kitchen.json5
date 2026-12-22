@@ -1,0 +1,508 @@
+{
+  id: "3F23930DD963D86A",
+  group: "3286D3D256B0DCB8",
+  order_index: 2,
+  icon: {
+    id: "cookingforblockheads:cooking_table",
+    count: 1,
+  },
+  filename: "kitchen",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "3F111054439F84F9",
+  quests: [
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "3F111054439F84F9",
+      tasks: [
+        {
+          id: "582B73F5D1FC2238",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:recipe_book",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4A64A9130D2D9A09",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "3F111054439F84F9",
+      ],
+      size: 1.0,
+      id: "5461AAE6BD1F0E8F",
+      tasks: [
+        {
+          id: "38A768462320D118",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:crafting_book",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6D24F61158423A9E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "5461AAE6BD1F0E8F",
+      ],
+      size: 1.0,
+      id: "00F7BF6F9D09AA70",
+      tasks: [
+        {
+          id: "6E45D7539F65A563",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:cooking_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "27976CC9AB1157A7",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "00F7BF6F9D09AA70",
+      ],
+      size: 1.0,
+      id: "3184226ACC44190D",
+      tasks: [
+        {
+          id: "5DF1D83D6784EF26",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:white_oven",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "192A62F1F1BA3E96",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "3184226ACC44190D",
+      ],
+      size: 1.0,
+      id: "753E09AE18AF6DAC",
+      tasks: [
+        {
+          id: "59BBA9E66FA26B0A",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:sink",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6C47D612D040D829",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "753E09AE18AF6DAC",
+      ],
+      size: 1.0,
+      id: "4ABA9E6B0156D85A",
+      tasks: [
+        {
+          id: "7DC8D9C188C9C57F",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:white_fridge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4EED7429AFFC7157",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "4ABA9E6B0156D85A",
+      ],
+      size: 1.0,
+      id: "47C71879046FB3F1",
+      tasks: [
+        {
+          id: "2FB9E3D8E31D1E57",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:toaster",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "073056024472D88C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "47C71879046FB3F1",
+      ],
+      size: 1.25,
+      id: "553542F0D57E37E0",
+      tasks: [
+        {
+          id: "320BCFB73FF0191D",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:milk_jar",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7F4A4659B3D8776A",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "4FEF8ED52A9FBB4A",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "00F7BF6F9D09AA70",
+      ],
+      size: 1.0,
+      id: "16F4C2CB3C08476F",
+      tasks: [
+        {
+          id: "14E74EABA5FC0920",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:tool_rack",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "627FC6E4D8EE9202",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "16F4C2CB3C08476F",
+      ],
+      size: 1.0,
+      id: "52C1A7F138BE88CC",
+      tasks: [
+        {
+          id: "6ED747F12539A8CB",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:spice_rack",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "46F3073CDF948E6C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "52C1A7F138BE88CC",
+      ],
+      size: 1.0,
+      id: "7F0CD50E78743A9C",
+      tasks: [
+        {
+          id: "23C0D4484734A004",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:counter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2EE49373A25C31E1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "7F0CD50E78743A9C",
+      ],
+      size: 1.25,
+      id: "7189472918786CA7",
+      tasks: [
+        {
+          id: "3798F9AE4729DC58",
+          type: "item",
+          item: {
+            id: "cookingforblockheads:cabinet",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "713F3E1743612EE5",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "4E3EC8C002DC014E",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "0342EDF8DB6AF012",
+      tasks: [
+        {
+          id: "2453A8581ABB4882",
+          type: "item",
+          item: {
+            id: "farmingforblockheads:market",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "079ED5AB609E1F4B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "4F82E1DED9EE0D89",
+      tasks: [
+        {
+          id: "46DD798C6A1258D4",
+          type: "item",
+          item: {
+            id: "farmingforblockheads:feeding_trough",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "77B52530E386D0E7",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "5756D17357F1FA07",
+      tasks: [
+        {
+          id: "38E2C3261407C14D",
+          type: "item",
+          item: {
+            id: "farmingforblockheads:chicken_nest",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7050459AFF115CC3",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "2E4761F0C9733B0D",
+      tasks: [
+        {
+          id: "7C157564C4D6F854",
+          type: "item",
+          item: {
+            id: "farmingforblockheads:red_fertilizer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "23B12ABFAE237FDE",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "2CEFFDBEC7A55017",
+      tasks: [
+        {
+          id: "3BA7E510803D1226",
+          type: "item",
+          item: {
+            id: "solcarrot:food_book",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "433E01FAE9927723",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 6.0,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "40A037AD816E8B1D",
+      tasks: [
+        {
+          id: "6B54ACB1DD239154",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

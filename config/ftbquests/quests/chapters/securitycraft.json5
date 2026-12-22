@@ -1,0 +1,584 @@
+{
+  id: "18C2D4C00C05B243",
+  group: "2D94C833B9097DA3",
+  order_index: 0,
+  icon: {
+    id: "securitycraft:keypad",
+    count: 1,
+  },
+  filename: "securitycraft",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "17C12E0531477103",
+  quests: [
+    {
+      x: 3.0,
+      y: 3.75,
+      shape: "square",
+      size: 1.0,
+      id: "17C12E0531477103",
+      tasks: [
+        {
+          id: "4361A61071BCA3CC",
+          type: "item",
+          item: {
+            id: "securitycraft:keypad_item",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0FA47D1669CFC7F2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "17C12E0531477103",
+      ],
+      size: 1.0,
+      id: "0994504D2F084FF7",
+      tasks: [
+        {
+          id: "5F9B470EF3A051F6",
+          type: "item",
+          item: {
+            id: "securitycraft:keypad_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "41027651E6AE0DAE",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "0994504D2F084FF7",
+      ],
+      size: 1.0,
+      id: "640843B9114123EB",
+      tasks: [
+        {
+          id: "227D2979B9B6D1AF",
+          type: "item",
+          item: {
+            id: "securitycraft:keypad_door_item",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "387C477E3D121B44",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "640843B9114123EB",
+      ],
+      size: 1.25,
+      id: "696136E286FB4998",
+      tasks: [
+        {
+          id: "26A2F798B735CE15",
+          type: "item",
+          item: {
+            id: "securitycraft:reinforced_stone",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1AFF76493DD54B84",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "5AF0E198F9100CCD",
+      tasks: [
+        {
+          id: "698942623BA79517",
+          type: "item",
+          item: {
+            id: "securitycraft:keycard_reader",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0084AF434BC3F663",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "5AF0E198F9100CCD",
+      ],
+      size: 1.0,
+      id: "5E9A9F7CA36C9476",
+      tasks: [
+        {
+          id: "73C0B88F0C200BE5",
+          type: "item",
+          item: {
+            id: "securitycraft:keycard_lock",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7CC350F2B9B5574E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "17C12E0531477103",
+      ],
+      size: 1.0,
+      id: "66DE882488A25BFB",
+      tasks: [
+        {
+          id: "1F1E644C7D947251",
+          type: "item",
+          item: {
+            id: "securitycraft:retinal_scanner",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3307A09DB9D748D1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "66DE882488A25BFB",
+        "37138684F249A514",
+      ],
+      size: 1.0,
+      id: "1C5787CDFA06BA38",
+      tasks: [
+        {
+          id: "50BAB0DFEDF5B364",
+          type: "item",
+          item: {
+            id: "securitycraft:inventory_scanner",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5598092BF21D1B2E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 6.25,
+      shape: "square",
+      size: 1.0,
+      id: "6404221A1FDC3F5B",
+      tasks: [
+        {
+          id: "07D8D004F41B504A",
+          type: "item",
+          item: {
+            id: "securitycraft:security_camera",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5F2ECD0A395A6C8E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 5.0,
+      shape: "hexagon",
+      dependencies: [
+        "6404221A1FDC3F5B",
+        "08DDAFBBAC66BCA1",
+      ],
+      size: 1.25,
+      id: "4C4CF4F9FD6F23BA",
+      tasks: [
+        {
+          id: "64669C3441F70F4B",
+          type: "item",
+          item: {
+            id: "securitycraft:motion_activated_light",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4067AA15DE0A6FE4",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "17C12E0531477103",
+      ],
+      size: 1.0,
+      id: "37138684F249A514",
+      tasks: [
+        {
+          id: "59558097AAF23181",
+          type: "item",
+          item: {
+            id: "securitycraft:laser_block",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1F80D25BC4C74CA2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "37138684F249A514",
+      ],
+      size: 1.0,
+      id: "08DDAFBBAC66BCA1",
+      tasks: [
+        {
+          id: "023232B171DED257",
+          type: "item",
+          item: {
+            id: "securitycraft:portable_radar",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "22536B0B7DAE2E8B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "08DDAFBBAC66BCA1",
+      ],
+      size: 1.25,
+      id: "30E7562AFBF78FE0",
+      tasks: [
+        {
+          id: "536B6FF9877EC4BF",
+          type: "item",
+          item: {
+            id: "securitycraft:alarm",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "16FAD24E37C03DE7",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "19F294A0CE893AAC",
+      tasks: [
+        {
+          id: "3139C5C7982CCB73",
+          type: "item",
+          item: {
+            id: "securitycraft:mine",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5267C9B9F3CA9A66",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "19F294A0CE893AAC",
+      ],
+      size: 1.0,
+      id: "1E80E2A097D55CEA",
+      tasks: [
+        {
+          id: "4BEB2F64484B5959",
+          type: "item",
+          item: {
+            id: "securitycraft:claymore",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4BE4B1491CD7F89A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "1E80E2A097D55CEA",
+      ],
+      size: 1.0,
+      id: "461CBAE05A5D0167",
+      tasks: [
+        {
+          id: "71D2BAFA6996408E",
+          type: "item",
+          item: {
+            id: "securitycraft:bouncing_betty",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1ADC118C79289965",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "461CBAE05A5D0167",
+        "08DDAFBBAC66BCA1",
+      ],
+      size: 1.25,
+      id: "26D4FED75F1DCF62",
+      tasks: [
+        {
+          id: "2BDD6F915738247D",
+          type: "item",
+          item: {
+            id: "securitycraft:ims",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "607D072C3EB5007F",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 7.5,
+      shape: "square",
+      size: 1.0,
+      id: "41ED5A36BC02E72D",
+      tasks: [
+        {
+          id: "0CE3D6DD5A02CF42",
+          type: "item",
+          item: {
+            id: "securitycraft:block_pocket_manager",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "47CFCF95AA122EA4",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 7.5,
+      shape: "square",
+      dependencies: [
+        "41ED5A36BC02E72D",
+        "08DDAFBBAC66BCA1",
+      ],
+      size: 1.0,
+      id: "7B4E10CC7C3577E9",
+      tasks: [
+        {
+          id: "6916A92947C1E618",
+          type: "item",
+          item: {
+            id: "securitycraft:secure_redstone_interface",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2EAEB70482B55319",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 7.5,
+      shape: "hexagon",
+      dependencies: [
+        "7B4E10CC7C3577E9",
+      ],
+      size: 1.25,
+      id: "47871E054E05B4BF",
+      tasks: [
+        {
+          id: "32A9385AD16495D0",
+          type: "item",
+          item: {
+            id: "securitycraft:secure_trading_station",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1AC7866FCA2FD089",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 5.25,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "09EEDFE3EA7D82F3",
+      tasks: [
+        {
+          id: "0E2E1014AE1D2C03",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

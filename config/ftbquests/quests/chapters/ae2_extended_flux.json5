@@ -1,0 +1,684 @@
+{
+  id: "458D8579E71E074F",
+  group: "1273D509AC409E2A",
+  order_index: 2,
+  icon: {
+    id: "extendedae:concurrent_processor",
+    count: 1,
+  },
+  filename: "ae2_extended_flux",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "2DCB13355615AEF6",
+  quests: [
+    {
+      x: 0.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2655AACAE7569F84",
+      ],
+      size: 1.0,
+      id: "2DCB13355615AEF6",
+      tasks: [
+        {
+          id: "4C7B738F0F521B0B",
+          type: "item",
+          item: {
+            id: "extendedae:entro_seed",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2519450351BD2A5F",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2DCB13355615AEF6",
+      ],
+      size: 1.0,
+      id: "7431EDFC4084B97E",
+      tasks: [
+        {
+          id: "6547C21DF8BC2779",
+          type: "item",
+          item: {
+            id: "extendedae:entro_crystal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3CFEB07F3240B4F1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "7431EDFC4084B97E",
+      ],
+      size: 1.0,
+      id: "77D36357DEDF86DC",
+      tasks: [
+        {
+          id: "1D15C5B2E815BFA9",
+          type: "item",
+          item: {
+            id: "extendedae:entro_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7C8F92D9646A15C3",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "77D36357DEDF86DC",
+      ],
+      size: 1.0,
+      id: "4BE9C3F322157D49",
+      tasks: [
+        {
+          id: "3CAF7CAB74C9E51F",
+          type: "item",
+          item: {
+            id: "extendedae:machine_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4C10866C4DF4A462",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "4BE9C3F322157D49",
+        "506234BBEE6632D0",
+      ],
+      size: 1.0,
+      id: "47901283CA87B9BF",
+      tasks: [
+        {
+          id: "1E5249F29A11BB56",
+          type: "item",
+          item: {
+            id: "extendedae:crystal_assembler",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4E28C405E00B5D52",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "47901283CA87B9BF",
+      ],
+      size: 1.0,
+      id: "5D845BA08F687982",
+      tasks: [
+        {
+          id: "42212CB51D5F6D1B",
+          type: "item",
+          item: {
+            id: "extendedae:concurrent_processor_press",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0C056FE0235678DC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5D845BA08F687982",
+      ],
+      size: 1.0,
+      id: "704395007B370878",
+      tasks: [
+        {
+          id: "256401F2D7BB38F8",
+          type: "item",
+          item: {
+            id: "extendedae:concurrent_processor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4E02B493D1FFB845",
+          type: "xp",
+          xp: 20,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "47901283CA87B9BF",
+      ],
+      size: 1.0,
+      id: "0EFBBBCA64AA4D05",
+      tasks: [
+        {
+          id: "174FAB0EED28D9F9",
+          type: "item",
+          item: {
+            id: "extendedae:crystal_fixer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6F09EA5E3F4CF8AA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "704395007B370878",
+        "5AC46EC52863E975",
+      ],
+      size: 1.0,
+      id: "45BF9D58049356E3",
+      tasks: [
+        {
+          id: "6D4EC7E6FD02BC57",
+          type: "item",
+          item: {
+            id: "extendedae:ex_pattern_provider",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "03CAAC699028C8EB",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "704395007B370878",
+      ],
+      size: 1.0,
+      id: "6F3CF93A657CC42E",
+      tasks: [
+        {
+          id: "3DBB1EB4323CD01E",
+          type: "item",
+          item: {
+            id: "extendedae:ex_interface",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6769CFB32C5500CA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "704395007B370878",
+      ],
+      size: 1.0,
+      id: "00D9516B156B7380",
+      tasks: [
+        {
+          id: "1587DA1DA35C17AB",
+          type: "item",
+          item: {
+            id: "extendedae:ex_drive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0D3E97B0015026F6",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "704395007B370878",
+        "4EB8ABBA5B79EBFC",
+      ],
+      size: 1.0,
+      id: "469C41826B694296",
+      tasks: [
+        {
+          id: "48CCC0796EB7C705",
+          type: "item",
+          item: {
+            id: "extendedae:ex_molecular_assembler",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7CC0615DE4866665",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "469C41826B694296",
+        "45BF9D58049356E3",
+      ],
+      size: 1.0,
+      id: "1E1FF5B370AA4216",
+      tasks: [
+        {
+          id: "43747A4EFC2C1E9D",
+          type: "item",
+          item: {
+            id: "extendedae:assembler_matrix_crafter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "67D0F410E2933432",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "704395007B370878",
+      ],
+      size: 1.0,
+      id: "003A49CA178279D0",
+      tasks: [
+        {
+          id: "475819F6A8EA1E12",
+          type: "item",
+          item: {
+            id: "extendedae:circuit_cutter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "19D2693CDEA54F3D",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "47901283CA87B9BF",
+      ],
+      size: 1.0,
+      id: "01BDD1D0E3ED7249",
+      tasks: [
+        {
+          id: "7E6561860F3F46E0",
+          type: "item",
+          item: {
+            id: "extendedae:wireless_connect",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0B103E2A397E6AC9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "2655AACAE7569F84",
+      ],
+      size: 1.0,
+      id: "3899D9C9AA363215",
+      tasks: [
+        {
+          id: "5ECBEEAF4C2423B3",
+          type: "item",
+          item: {
+            id: "appflux:redstone_crystal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "107B544E8A320457",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "3899D9C9AA363215",
+      ],
+      size: 1.0,
+      id: "212EC8D2C47C7FB7",
+      tasks: [
+        {
+          id: "1E8249855480649F",
+          type: "item",
+          item: {
+            id: "appflux:charged_redstone",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5C4A23DF6B4D7FDF",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "212EC8D2C47C7FB7",
+        "05AD36D0B42084D9",
+      ],
+      size: 1.0,
+      id: "2A882511903D302E",
+      tasks: [
+        {
+          id: "5B711DD31219F99C",
+          type: "item",
+          item: {
+            id: "appflux:energy_processor_press",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0C026E7360A72343",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "2A882511903D302E",
+      ],
+      size: 1.0,
+      id: "4819663BA7D25872",
+      tasks: [
+        {
+          id: "52E1CFCBBF02435E",
+          type: "item",
+          item: {
+            id: "appflux:energy_processor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "301688D3F6CAA826",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "4819663BA7D25872",
+        "0268B82E04C6434A",
+      ],
+      size: 1.0,
+      id: "5FC810D2184AFDB1",
+      tasks: [
+        {
+          id: "1B78EB3ED83ECD97",
+          type: "item",
+          item: {
+            id: "appflux:flux_accessor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1B1DD9503B1B91D4",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "3899D9C9AA363215",
+        "1EA71061B6BAEDD5",
+      ],
+      size: 1.0,
+      id: "3142A5C1133EDC3C",
+      tasks: [
+        {
+          id: "5F21CC60C6324A6A",
+          type: "item",
+          item: {
+            id: "appflux:fe_1k_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "45409472E195D77B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "3142A5C1133EDC3C",
+        "4819663BA7D25872",
+      ],
+      size: 1.0,
+      id: "092EE529099735D0",
+      tasks: [
+        {
+          id: "0730B97C9AC7A0FB",
+          type: "item",
+          item: {
+            id: "appflux:fe_256k_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "45CFA84B4980DBDB",
+          type: "xp",
+          xp: 15,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "092EE529099735D0",
+      ],
+      size: 1.0,
+      id: "1BBAD0F721B2C38C",
+      tasks: [
+        {
+          id: "50EBC1CB43B6D12F",
+          type: "item",
+          item: {
+            id: "appflux:fe_256m_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3D8A0781DA8A58C8",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 6.0,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "2E127B62A21DB91D",
+      tasks: [
+        {
+          id: "7E9C9AC2E6D27112",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

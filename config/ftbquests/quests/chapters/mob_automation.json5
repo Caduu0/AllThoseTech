@@ -1,0 +1,410 @@
+{
+  id: "4EE7141460FFDBA8",
+  group: "3286D3D256B0DCB8",
+  order_index: 5,
+  icon: {
+    id: "hostilenetworks:sim_chamber",
+    count: 1,
+  },
+  filename: "mob_automation",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "2FFE1D9562266958",
+  quests: [
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "2FFE1D9562266958",
+      tasks: [
+        {
+          id: "1C920948C2CAE666",
+          type: "item",
+          item: {
+            id: "hostilenetworks:prediction_matrix",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "199C7CCFE32BDAD5",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "2FFE1D9562266958",
+      ],
+      size: 1.0,
+      id: "6C50CC83791A0FF3",
+      tasks: [
+        {
+          id: "0C52E8A22286B5BD",
+          type: "item",
+          item: {
+            id: "hostilenetworks:deep_learner",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7836BE6B798CE3BB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "6C50CC83791A0FF3",
+      ],
+      size: 1.0,
+      id: "0C8D6ADD9D4C573D",
+      tasks: [
+        {
+          id: "528FD4EBCE969A6F",
+          type: "item",
+          item: {
+            id: "hostilenetworks:blank_data_model",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5AB3FB3538D19448",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "0C8D6ADD9D4C573D",
+      ],
+      size: 1.0,
+      id: "171F3486B58B0945",
+      tasks: [
+        {
+          id: "43E4C00E2A59A189",
+          type: "item",
+          item: {
+            id: "hostilenetworks:sim_chamber",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "29FDD02962C519AB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "171F3486B58B0945",
+      ],
+      size: 1.25,
+      id: "40B6C62AF45C0F3C",
+      tasks: [
+        {
+          id: "0EE1C1B340A1FA3F",
+          type: "item",
+          item: {
+            id: "hostilenetworks:loot_fabricator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "59021528BD295127",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "4A2A57A2878765F5",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "23E1D3259902A224",
+      tasks: [
+        {
+          id: "573A786F2E30DC82",
+          type: "item",
+          item: {
+            id: "easy_villagers:villager",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "05EB3DD6EE159E60",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "23E1D3259902A224",
+      ],
+      size: 1.0,
+      id: "330A0C66E9694966",
+      tasks: [
+        {
+          id: "41964C5BA07A0E35",
+          type: "item",
+          item: {
+            id: "easy_villagers:trader",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3DC38E4B1934796F",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "330A0C66E9694966",
+      ],
+      size: 1.0,
+      id: "779B22021562CEC0",
+      tasks: [
+        {
+          id: "6D6FF05DA036068E",
+          type: "item",
+          item: {
+            id: "easy_villagers:auto_trader",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0E08A2959CAA2A39",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "779B22021562CEC0",
+      ],
+      size: 1.0,
+      id: "290E201596209B5F",
+      tasks: [
+        {
+          id: "3EA0F60E7C5ACBD5",
+          type: "item",
+          item: {
+            id: "easy_villagers:breeder",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5D26F0099F099309",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "290E201596209B5F",
+      ],
+      size: 1.0,
+      id: "7160419F6354128E",
+      tasks: [
+        {
+          id: "192374CD1B964B22",
+          type: "item",
+          item: {
+            id: "easy_villagers:farmer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "10C11BFAF6C32373",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "7160419F6354128E",
+      ],
+      size: 1.25,
+      id: "198AC8571C94820D",
+      tasks: [
+        {
+          id: "4365F3C5F34BD374",
+          type: "item",
+          item: {
+            id: "easy_villagers:iron_farm",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4F15C6AC40BB8DF3",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "2562BCA269F6AB42",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 7103619844063962425,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "5C5D67A1A9B22C35",
+      tasks: [
+        {
+          id: "10B21B5DA08ECB46",
+          type: "item",
+          item: {
+            id: "easy_piglins:barterer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "64FDF76435886585",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "374FFB206B4A4A29",
+      tasks: [
+        {
+          id: "21B200011D322D54",
+          type: "item",
+          item: {
+            id: "ftbquests:missing_item",
+            count: 1,
+            components: {
+              "ftbquests:missing_item": "apothic_spawners:spawner",
+              "ftbquests:missing_item_count": 1,
+            },
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "478969F1E3CC487C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 4.5,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "1AB04D65BD9F892B",
+      tasks: [
+        {
+          id: "5B417AA350C90607",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

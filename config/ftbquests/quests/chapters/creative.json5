@@ -1,0 +1,542 @@
+{
+  id: "2B01FB6B99421AD2",
+  group: "484B0B6832B7B122",
+  order_index: 2,
+  icon: {
+    id: "ae2:creative_storage_cell",
+    count: 1,
+  },
+  filename: "creative",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "48F9A8571AD5D8FC",
+  quests: [
+    {
+      icon: {
+        id: "allthosetweaks:baccon",
+        count: 1,
+      },
+      x: 0.0,
+      y: 0.0,
+      shape: "hexagon",
+      size: 1.5,
+      id: "48F9A8571AD5D8FC",
+      tasks: [
+        {
+          id: "4C88FD6A028C2AB5",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "3FFE49BAB6A4FEC5",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: -2.81,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+        "33F23F8B19C6E291",
+      ],
+      size: 1.0,
+      id: "11C27F2696AA7B48",
+      tasks: [
+        {
+          id: "1D237940F0AA6831",
+          type: "item",
+          item: {
+            id: "ae2:creative_energy_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "21D0B8798197E072",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: 1.66,
+      y: -2.59,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+        "6EA0CF85509E8272",
+        "33A57CE533D50885",
+        "6A607F912CBA49CA",
+      ],
+      size: 1.0,
+      id: "2515CAE32B26BA8C",
+      tasks: [
+        {
+          id: "66C2D684277EE23D",
+          type: "item",
+          item: {
+            id: "ae2:creative_storage_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6015CCC38AD9B108",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: 2.88,
+      y: -1.94,
+      shape: "square",
+      dependencies: [
+        "2515CAE32B26BA8C",
+      ],
+      size: 1.0,
+      id: "1CD35CE959423F59",
+      tasks: [
+        {
+          id: "35775F99FDE52A6D",
+          type: "item",
+          item: {
+            id: "extendedae:infinity_water_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "62A16960E3B66FAF",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.31,
+      y: -0.86,
+      shape: "square",
+      dependencies: [
+        "2515CAE32B26BA8C",
+      ],
+      size: 1.0,
+      id: "1D06637A04819D8A",
+      tasks: [
+        {
+          id: "01BC413123710135",
+          type: "item",
+          item: {
+            id: "extendedae:infinity_cobblestone_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3F36173F1562CCB8",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.74,
+      y: 0.22,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "098D4CB47268F7DD",
+      tasks: [
+        {
+          id: "2BF8CBB5344B0F03",
+          type: "item",
+          item: {
+            id: "functionalstorage:creative_vending_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2793D6B762B5791C",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: 3.31,
+      y: 1.3,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "1789EBB8C6DCC55E",
+      tasks: [
+        {
+          id: "1AC6644D8639C91E",
+          type: "item",
+          item: {
+            id: "integrateddynamics:energy_battery_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "40E79FA517212510",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: 2.09,
+      y: 2.16,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "1E6889C2FA2BE2BB",
+      tasks: [
+        {
+          id: "1703CD45869789B7",
+          type: "item",
+          item: {
+            id: "irontanks:creative_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "075DDB03E45CC805",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: 0.83,
+      y: 2.81,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "245514BDC43B12D5",
+      tasks: [
+        {
+          id: "2BEACAABC722CC26",
+          type: "item",
+          item: {
+            id: "justdynathings:creative_goo",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "067F28E6503100F8",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: -0.83,
+      y: 2.81,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "16C089EC0439985F",
+      tasks: [
+        {
+          id: "158A3B4E6C191E2A",
+          type: "item",
+          item: {
+            id: "mininggadgets:upgrade_battery_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6CD2C596B9B6274C",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: -2.09,
+      y: 2.16,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "7314C96F6A7E5240",
+      tasks: [
+        {
+          id: "0D70C0DA4A88A2DB",
+          type: "item",
+          item: {
+            id: "mysticalagradditions:creative_essence",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "286306154A24DB59",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: -3.31,
+      y: 1.3,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "3473E45D6890AFA2",
+      tasks: [
+        {
+          id: "282AB913F0603117",
+          type: "item",
+          item: {
+            id: "oritech:creative_storage",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "21F679D7AB003DEF",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: -3.74,
+      y: 0.22,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "5235EFF7C5DC7B8D",
+      tasks: [
+        {
+          id: "40CE4A3232FF8D23",
+          type: "item",
+          item: {
+            id: "oritech:creative_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7866CB2D9DDBD986",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: -3.31,
+      y: -0.86,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "0742DC5DA56AA534",
+      tasks: [
+        {
+          id: "3108F28E41A1A188",
+          type: "item",
+          item: {
+            id: "pipez:infinity_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "30D39BB287F6DA38",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: -2.88,
+      y: -1.94,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "791CF0BCFD4734EA",
+      tasks: [
+        {
+          id: "218C66B976F5D08B",
+          type: "item",
+          item: {
+            id: "powah:energy_cell_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5931D33F6BFA6252",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: -1.66,
+      y: -2.59,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "330B0F61242400D8",
+      tasks: [
+        {
+          id: "76EAB9E4DA57B72F",
+          type: "item",
+          item: {
+            id: "refinedstorage:creative_controller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3D531297758CB6D6",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: -0.83,
+      y: -3.96,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "09CBCE80CC8F63CE",
+      tasks: [
+        {
+          id: "0ADA44309433507D",
+          type: "item",
+          item: {
+            id: "kubejs:lava_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3FC68F3711522627",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: 0.83,
+      y: -3.96,
+      shape: "square",
+      dependencies: [
+        "48F9A8571AD5D8FC",
+      ],
+      size: 1.0,
+      id: "4943D9081A503414",
+      tasks: [
+        {
+          id: "62504B6B9DEDA4F5",
+          type: "item",
+          item: {
+            id: "kubejs:dirt_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3C7E7ABFD4C4995C",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 0.0,
+      y: -5.96,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "5D14B043655B48BD",
+      tasks: [
+        {
+          id: "33E6E03A0F0433E0",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

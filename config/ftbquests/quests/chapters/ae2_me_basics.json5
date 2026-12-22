@@ -1,0 +1,880 @@
+{
+  id: "529B141425E03CE4",
+  group: "1273D509AC409E2A",
+  order_index: 0,
+  icon: {
+    id: "ae2:certus_quartz_crystal",
+    count: 1,
+  },
+  filename: "ae2_me_basics",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "62C8B44E27A9A738",
+  quests: [
+    {
+      x: 0.0,
+      y: 5.0,
+      shape: "square",
+      size: 1.0,
+      id: "62C8B44E27A9A738",
+      tasks: [
+        {
+          id: "6055E4AC47E41E42",
+          type: "item",
+          item: {
+            id: "ae2:meteorite_compass",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2FD36B0050134153",
+          type: "xp",
+          xp: 5,
+        },
+        {
+          id: "4A95DAE128E5674A",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "ae2:mysterious_cube",
+        count: 1,
+      },
+      x: 3.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "62C8B44E27A9A738",
+      ],
+      size: 1.0,
+      id: "156703E76F892FD2",
+      tasks: [
+        {
+          id: "78C0DDFC1554BC7A",
+          type: "item",
+          item: {
+            id: "ae2:silicon_press",
+            count: 1,
+          },
+        },
+        {
+          id: "4A0C3D6B46D44202",
+          type: "item",
+          item: {
+            id: "ae2:logic_processor_press",
+            count: 1,
+          },
+        },
+        {
+          id: "20BC800B1426D6A7",
+          type: "item",
+          item: {
+            id: "ae2:calculation_processor_press",
+            count: 1,
+          },
+        },
+        {
+          id: "2E322E2587D862E2",
+          type: "item",
+          item: {
+            id: "ae2:engineering_processor_press",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "34B877A1ECFA1BE1",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "271685461A7DA7DD",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "62C8B44E27A9A738",
+      ],
+      size: 1.0,
+      id: "5FC8DE778D870310",
+      tasks: [
+        {
+          id: "1FC1F0DC2F17E31C",
+          type: "item",
+          item: {
+            id: "ae2:certus_quartz_crystal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "669914E0FF71E10F",
+          type: "xp",
+          xp: 5,
+        },
+        {
+          id: "109CF533BF15F1A4",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5FC8DE778D870310",
+      ],
+      size: 1.0,
+      id: "0F0710DCA4E503E5",
+      tasks: [
+        {
+          id: "04EFA94AA41925EA",
+          type: "item",
+          item: {
+            id: "ae2:charger",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3301755657BB9BA0",
+          type: "xp",
+          xp: 5,
+        },
+        {
+          id: "59F5D7ED1B0D301F",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "0F0710DCA4E503E5",
+      ],
+      size: 1.0,
+      id: "4C01A4E4FF5884C4",
+      tasks: [
+        {
+          id: "0F6A84DBF27A1031",
+          type: "item",
+          item: {
+            id: "ae2:charged_certus_quartz_crystal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "49038D59E56689FB",
+          type: "xp",
+          xp: 5,
+        },
+        {
+          id: "00CF573309C1C6D8",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "4C01A4E4FF5884C4",
+      ],
+      size: 1.0,
+      id: "2655AACAE7569F84",
+      tasks: [
+        {
+          id: "54109819ED48F0AC",
+          type: "item",
+          item: {
+            id: "ae2:fluix_crystal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "340D01553A093C28",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "20A1ECEF883B3C11",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 6.25,
+      shape: "square",
+      dependencies: [
+        "156703E76F892FD2",
+      ],
+      size: 1.0,
+      id: "05AD36D0B42084D9",
+      tasks: [
+        {
+          id: "4D730AD7C10890BA",
+          type: "item",
+          item: {
+            id: "ae2:inscriber",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "37B34EB3603F9561",
+          type: "xp",
+          xp: 5,
+        },
+        {
+          id: "18DC3E5B6CB4B2DC",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "5FC8DE778D870310",
+      ],
+      size: 1.0,
+      id: "6FE2D37A3A7CC5F5",
+      tasks: [
+        {
+          id: "6C2698432D20C736",
+          type: "item",
+          item: {
+            id: "ae2:silicon",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2A26FB88791FF496",
+          type: "xp",
+          xp: 5,
+        },
+        {
+          id: "310E61117100DFF8",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "05AD36D0B42084D9",
+        "6FE2D37A3A7CC5F5",
+      ],
+      size: 1.0,
+      id: "10335F8A78BB58AF",
+      tasks: [
+        {
+          id: "45859344FE03286F",
+          type: "item",
+          item: {
+            id: "ae2:logic_processor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "582578A39C970BFA",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "25D6D77951E3675A",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 6.25,
+      shape: "square",
+      dependencies: [
+        "05AD36D0B42084D9",
+        "6FE2D37A3A7CC5F5",
+      ],
+      size: 1.0,
+      id: "483A6D475D304007",
+      tasks: [
+        {
+          id: "606AEA0D1FF061AF",
+          type: "item",
+          item: {
+            id: "ae2:calculation_processor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "40D6094B474F3D19",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "485584D75BC6708A",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "05AD36D0B42084D9",
+        "6FE2D37A3A7CC5F5",
+      ],
+      size: 1.0,
+      id: "438FCBDB2FC3F5BF",
+      tasks: [
+        {
+          id: "297D609C19615C60",
+          type: "item",
+          item: {
+            id: "ae2:engineering_processor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "774F6FA44F596224",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4E78A78EC4DF0791",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "2655AACAE7569F84",
+      ],
+      size: 1.0,
+      id: "4C1BDF9142A18BCE",
+      tasks: [
+        {
+          id: "1A41BF87752A610C",
+          type: "item",
+          item: {
+            id: "ae2:growth_accelerator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2070E03F1A8A77C7",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6C4AF369D85FCA13",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "2655AACAE7569F84",
+      ],
+      size: 1.0,
+      id: "0268B82E04C6434A",
+      tasks: [
+        {
+          id: "7AD2DDFF19770BE8",
+          type: "item",
+          item: {
+            id: "ae2:energy_acceptor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1D00D598C47262ED",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4AB888060BD83A0F",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2655AACAE7569F84",
+      ],
+      size: 1.0,
+      id: "04DDB92FA15023E0",
+      tasks: [
+        {
+          id: "35FD98FB7B91D9EC",
+          type: "item",
+          item: {
+            id: "ae2:fluix_glass_cable",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3AAA2438832365BC",
+          type: "xp",
+          xp: 5,
+        },
+        {
+          id: "01FC51EBFFB8DB36",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "04DDB92FA15023E0",
+        "438FCBDB2FC3F5BF",
+      ],
+      size: 1.0,
+      id: "1EA71061B6BAEDD5",
+      tasks: [
+        {
+          id: "1EF70EEAAA2E43AC",
+          type: "item",
+          item: {
+            id: "ae2:drive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2E8F9A4494331F3C",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "671BE6728DF2E215",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "1EA71061B6BAEDD5",
+        "10335F8A78BB58AF",
+      ],
+      size: 1.0,
+      id: "579D06812C7613EF",
+      tasks: [
+        {
+          id: "4C88288DEE7B933D",
+          type: "item",
+          item: {
+            id: "ae2:item_storage_cell_1k",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0D1B6112E6C93580",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2706E0CF309F5AC4",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "0268B82E04C6434A",
+        "579D06812C7613EF",
+      ],
+      size: 1.0,
+      id: "5FD6216056F1EBA3",
+      tasks: [
+        {
+          id: "22E07C651D248DD6",
+          type: "item",
+          item: {
+            id: "ae2:terminal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "45957BFC6658A433",
+          type: "xp",
+          xp: 15,
+        },
+        {
+          id: "3EDA23157C73D081",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5FD6216056F1EBA3",
+      ],
+      size: 1.0,
+      id: "506234BBEE6632D0",
+      tasks: [
+        {
+          id: "1BB55E10A986C0FC",
+          type: "item",
+          item: {
+            id: "ae2:crafting_terminal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7E7080BFDFB70C00",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "3F4AA0CD829C779F",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "579D06812C7613EF",
+        "483A6D475D304007",
+      ],
+      size: 1.0,
+      id: "4EA763E090137127",
+      tasks: [
+        {
+          id: "4211F4BB574A734E",
+          type: "item",
+          item: {
+            id: "ae2:item_storage_cell_4k",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1B73DBD8CE82A125",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "69A991D471D09D54",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "5FD6216056F1EBA3",
+      ],
+      size: 1.0,
+      id: "27F05AC85683B944",
+      tasks: [
+        {
+          id: "4AFC954CC7295C59",
+          type: "item",
+          item: {
+            id: "ae2:import_bus",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7EA7496E74A70AC3",
+          type: "xp",
+          xp: 5,
+        },
+        {
+          id: "6580DD02E3B953C6",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5FD6216056F1EBA3",
+      ],
+      size: 1.0,
+      id: "49D9893AF3FAFD85",
+      tasks: [
+        {
+          id: "36989A14B2392A76",
+          type: "item",
+          item: {
+            id: "ae2:export_bus",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1767A35709AB78CC",
+          type: "xp",
+          xp: 5,
+        },
+        {
+          id: "7598572A54D6D77C",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 15.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "27F05AC85683B944",
+        "49D9893AF3FAFD85",
+      ],
+      size: 1.0,
+      id: "147C103FA0122CB0",
+      tasks: [
+        {
+          id: "2DAEC730F4126188",
+          type: "item",
+          item: {
+            id: "ae2:storage_bus",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "69CD3A8DD5ED5BAB",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "40582DED6D1BC798",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "5FD6216056F1EBA3",
+      ],
+      size: 1.0,
+      id: "5B594B18C090FE71",
+      tasks: [
+        {
+          id: "037EF4324A2DF035",
+          type: "item",
+          item: {
+            id: "ae2:controller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "375CAAD525D4F971",
+          type: "xp",
+          xp: 15,
+        },
+        {
+          id: "0CC687E0D05AF531",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "0268B82E04C6434A",
+      ],
+      size: 1.0,
+      id: "33F23F8B19C6E291",
+      tasks: [
+        {
+          id: "76D26FBCC17164E6",
+          type: "item",
+          item: {
+            id: "ae2:energy_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7D921AEA7E27AB5F",
+          type: "xp",
+          xp: 5,
+        },
+        {
+          id: "756FB704D5A4BB68",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 7.5,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "38E18833D3A714A2",
+      tasks: [
+        {
+          id: "36BDF7FF78BEE847",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

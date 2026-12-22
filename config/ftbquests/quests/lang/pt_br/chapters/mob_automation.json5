@@ -1,0 +1,63 @@
+{
+  "quest.374FFB206B4A4A29.quest_desc": [
+    "Mova e melhore geradores de mobs com Toque Suave.",
+    "Não se fabrica: encontre, cultive ou obtenha no mundo.",
+  ],
+  "quest.290E201596209B5F.quest_desc": [
+    "Faz aldeões se reproduzirem.",
+    "Bancada: 5x Colorless Glass Panes, 2x Lingote de Ferro, Beds, Tábuas.",
+  ],
+  "quest.6C50CC83791A0FF3.quest_desc": [
+    "Guarda seus modelos de dados e aprende com os abates.",
+    "Bancada: 4x Obsidiana, 3x Repeater, Painel de Vidro, Pó de Redstone.",
+  ],
+  "quest.5C5D67A1A9B22C35.quest_desc": [
+    "Um piglin troca seu ouro.",
+    "Bancada: 5x Colorless Glass Panes, 2x Lingote de Ferro, Gold Block, Nether Bricks.",
+  ],
+  "quest.2FFE1D9562266958.quest_desc": [
+    "O combustível das simulações.",
+    "Bancada: 4x Painel de Vidro, Lingote de Ferro, Bola de Argila, Lingote de Ouro.",
+  ],
+  "quest.23E1D3259902A224.quest_desc": [
+    "Um aldeão que você pode pegar e carregar.",
+    "Não se fabrica: encontre, cultive ou obtenha no mundo.",
+  ],
+  "quest.290E201596209B5F.title": "Criador",
+  "quest.198AC8571C94820D.title": "Fazenda de Ferro",
+  "quest.330A0C66E9694966.title": "Comerciante",
+  "quest.198AC8571C94820D.quest_desc": [
+    "Ferro grátis de um aldeão.",
+    "Bancada: 5x Colorless Glass Panes, 2x Lingote de Ferro, Lava Bucket, Pedra.",
+  ],
+  "quest.7160419F6354128E.quest_desc": [
+    "Um aldeão cultiva plantações.",
+    "Bancada: 5x Colorless Glass Panes, 2x Lingote de Ferro, Balde de Água, Terra.",
+  ],
+  "quest.171F3486B58B0945.quest_desc": [
+    "Simula lutas e produz previsões.",
+    "Bancada: 2x Pérola do Ender, 2x Lapis, Painel de Vidro, Obsidiana, Comparator.",
+  ],
+  "quest.5C5D67A1A9B22C35.title": "Permutador",
+  "quest.40B6C62AF45C0F3C.quest_desc": [
+    "Transforma previsões em loot de mobs.",
+    "Bancada: 2x Diamante, 2x Lingote de Ouro, Lingote de Netherite, Obsidiana, Comparator.",
+  ],
+  "quest.23E1D3259902A224.title": "Aldeão",
+  "quest.7160419F6354128E.title": "Fazendeiro",
+  "quest.779B22021562CEC0.quest_desc": [
+    "Negocia sozinho.",
+    "Bancada: 5x Colorless Glass Panes, 2x Lingote de Ferro, Pó de Redstone, Lingote de Netherite.",
+  ],
+  "quest.779B22021562CEC0.title": "Comerciante Automático",
+  "quest.330A0C66E9694966.quest_desc": [
+    "Negocie com um aldeão em um bloco.",
+    "Bancada: 5x Colorless Glass Panes, 3x Lingote de Ferro, Pó de Redstone.",
+  ],
+  "quest.374FFB206B4A4A29.title": "Gerador de %s",
+  "quest.1AB04D65BD9F892B.title": "&4&n&oDireitos Autorais",
+  "quest.0C8D6ADD9D4C573D.quest_desc": [
+    "Vincule a um mob para começar a coletar dados.",
+    "Bancada: 4x Bola de Argila, 2x Pó de Redstone, Repeater, Pedra Lisa, Lingote de Ouro.",
+  ],
+}

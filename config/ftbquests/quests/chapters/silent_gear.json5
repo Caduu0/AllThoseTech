@@ -1,0 +1,584 @@
+{
+  id: "6938488D93A276EC",
+  group: "1C2727B309BB712A",
+  order_index: 1,
+  icon: {
+    id: "silentgear:pickaxe",
+    count: 1,
+  },
+  filename: "silent_gear",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "1051F6A014C6102A",
+  quests: [
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "1051F6A014C6102A",
+      tasks: [
+        {
+          id: "3D926B61A4ED3E34",
+          type: "item",
+          item: {
+            id: "silentgear:blueprint_paper",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2C2820CECDB851C5",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "1051F6A014C6102A",
+      ],
+      size: 1.0,
+      id: "2089CDAB0EE5A47E",
+      tasks: [
+        {
+          id: "32A2D02ECAA95F2C",
+          type: "item",
+          item: {
+            id: "silentgear:material_grader",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0F004F4AF2D64725",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2089CDAB0EE5A47E",
+      ],
+      size: 1.0,
+      id: "205E702FA538C522",
+      tasks: [
+        {
+          id: "65F6169B2F5EDCC2",
+          type: "item",
+          item: {
+            id: "silentgear:stone_anvil",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0EDA09B9894C6D4A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "1051F6A014C6102A",
+      ],
+      size: 1.0,
+      id: "5F0FF6B848DD4048",
+      tasks: [
+        {
+          id: "2421F79AF5B354A8",
+          type: "item",
+          item: {
+            id: "silentgear:blueprint_book",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2758C03A9ACE9578",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "5F0FF6B848DD4048",
+      ],
+      size: 1.0,
+      id: "0978E08CE58E7DE6",
+      tasks: [
+        {
+          id: "4F6D289C183DCE51",
+          type: "item",
+          item: {
+            id: "silentgear:pickaxe_head",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "235D6E31601997AF",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "0978E08CE58E7DE6",
+      ],
+      size: 1.25,
+      id: "37370643605B241A",
+      tasks: [
+        {
+          id: "72A181DFF5920E66",
+          type: "item",
+          item: {
+            id: "silentgear:pickaxe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1314F4E628ACB36F",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 3.75,
+      shape: "square",
+      size: 1.0,
+      id: "7F1D0228092444C9",
+      tasks: [
+        {
+          id: "51D8BEFD1FE53403",
+          type: "item",
+          item: {
+            id: "silentgear:crimson_iron_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3647656CF612DE62",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "7F1D0228092444C9",
+      ],
+      size: 1.0,
+      id: "046A75519A7E1E92",
+      tasks: [
+        {
+          id: "3DF8E2CC1C4580F9",
+          type: "item",
+          item: {
+            id: "silentgear:crimson_steel_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "65CE3D9B9654BDB4",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "046A75519A7E1E92",
+      ],
+      size: 1.0,
+      id: "635A6A0E76B1B1AA",
+      tasks: [
+        {
+          id: "24CF8F133ADDD03F",
+          type: "item",
+          item: {
+            id: "silentgear:blaze_gold_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "70561B599F012779",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "635A6A0E76B1B1AA",
+      ],
+      size: 1.0,
+      id: "639F5DE86AF25CCC",
+      tasks: [
+        {
+          id: "3EC0EFA780398DBC",
+          type: "item",
+          item: {
+            id: "silentgear:azure_silver_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0FFB17216ACFE516",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "639F5DE86AF25CCC",
+      ],
+      size: 1.0,
+      id: "5102497AD60EE86C",
+      tasks: [
+        {
+          id: "5D8E92F70A2D5731",
+          type: "item",
+          item: {
+            id: "silentgear:azure_electrum_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "49CBC44473F21DE9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 5.0,
+      shape: "hexagon",
+      dependencies: [
+        "5102497AD60EE86C",
+      ],
+      size: 1.25,
+      id: "453D39968016750E",
+      tasks: [
+        {
+          id: "6C16FCE62442A100",
+          type: "item",
+          item: {
+            id: "silentgear:tyrian_steel_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "160B3EC712226942",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "5F1C33AE4BF7D0EB",
+      tasks: [
+        {
+          id: "6CC5CB141607F360",
+          type: "item",
+          item: {
+            id: "silentgear:alloy_forge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "22BED8B5AAB84767",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "5F1C33AE4BF7D0EB",
+      ],
+      size: 1.0,
+      id: "434D6D82ACCCEF6C",
+      tasks: [
+        {
+          id: "5A012B819C17041A",
+          type: "item",
+          item: {
+            id: "silentgear:metal_press",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0239AEAAD7A6AFF6",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "310AF107C958C729",
+      tasks: [
+        {
+          id: "2E2CCA89FD4EA114",
+          type: "item",
+          item: {
+            id: "productivemetalworks:fire_clay",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "58FD17F7F2A1B120",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "310AF107C958C729",
+      ],
+      size: 1.0,
+      id: "2B323AD062E5ADE4",
+      tasks: [
+        {
+          id: "7950872C8D44C094",
+          type: "item",
+          item: {
+            id: "productivemetalworks:casting_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0F798B62ED6FBE13",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "2B323AD062E5ADE4",
+      ],
+      size: 1.0,
+      id: "028F5BB0DEE5AD10",
+      tasks: [
+        {
+          id: "68AB34A9740DA07D",
+          type: "item",
+          item: {
+            id: "productivemetalworks:casting_basin",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "443EF6052FB660FD",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "028F5BB0DEE5AD10",
+      ],
+      size: 1.0,
+      id: "29AAF7EAE2900BF7",
+      tasks: [
+        {
+          id: "2BBD18244009C80B",
+          type: "item",
+          item: {
+            id: "productivemetalworks:foundry_tap",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2CE8830576318A46",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "29AAF7EAE2900BF7",
+      ],
+      size: 1.0,
+      id: "6FE3925C1AC124A3",
+      tasks: [
+        {
+          id: "324E9718F9F52825",
+          type: "item",
+          item: {
+            id: "productivemetalworks:powered_heating_coil",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2F1B2827BFCF7D72",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "6FE3925C1AC124A3",
+        "0978E08CE58E7DE6",
+      ],
+      size: 1.25,
+      id: "03DC57C0093596CB",
+      tasks: [
+        {
+          id: "4952D384B47DD340",
+          type: "item",
+          item: {
+            id: "sgearmetalworks:pickaxe_cast",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6EBBAC646136BFA0",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 5.25,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "6857F8CA2A5E56DE",
+      tasks: [
+        {
+          id: "10E4937B1F36F2CC",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

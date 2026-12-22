@@ -1,0 +1,719 @@
+{
+  id: "6D8D2DB1270E67CB",
+  group: "0DFDE9082B56AC3C",
+  order_index: 0,
+  icon: {
+    id: "pipez:universal_pipe",
+    count: 1,
+  },
+  filename: "pipes_cables",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "0B4897E12E836E77",
+  quests: [
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "0B4897E12E836E77",
+      tasks: [
+        {
+          id: "41975585C02FF597",
+          type: "item",
+          item: {
+            id: "xnet:netcable_blue",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4A902CEFB93A89EB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "0B4897E12E836E77",
+        "76BCDCB04A68A6BB",
+      ],
+      size: 1.0,
+      id: "32959DAE7FFE2443",
+      tasks: [
+        {
+          id: "7ED81793F5D8B16A",
+          type: "item",
+          item: {
+            id: "xnet:controller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2CBD310A3DCCC294",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "32959DAE7FFE2443",
+      ],
+      size: 1.0,
+      id: "235DA78D7C12193D",
+      tasks: [
+        {
+          id: "52701435E1892089",
+          type: "item",
+          item: {
+            id: "xnet:connector_blue",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "603DF824364FD30A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "235DA78D7C12193D",
+      ],
+      size: 1.0,
+      id: "109928CDAB14D9DD",
+      tasks: [
+        {
+          id: "40E80941CA0717A2",
+          type: "item",
+          item: {
+            id: "xnet:advanced_connector_blue",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "207B26DCFE34B5DE",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "109928CDAB14D9DD",
+      ],
+      size: 1.0,
+      id: "248102F8D4D1E860",
+      tasks: [
+        {
+          id: "538BF69861F54057",
+          type: "item",
+          item: {
+            id: "xnet:router",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0C4BE1855D83A112",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "248102F8D4D1E860",
+      ],
+      size: 1.0,
+      id: "38951B1FD7C5D1F9",
+      tasks: [
+        {
+          id: "4620264D04DD3168",
+          type: "item",
+          item: {
+            id: "xnet:wireless_router",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "65098A85C2C6B7C5",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "38951B1FD7C5D1F9",
+      ],
+      size: 1.25,
+      id: "14306D67C5E057BD",
+      tasks: [
+        {
+          id: "3C3EAA7C20206D64",
+          type: "item",
+          item: {
+            id: "xnet:antenna",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7D9AEF2AA320AEA7",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "017D1C0FF6FA8ECC",
+      tasks: [
+        {
+          id: "05D4FC9C0A3D7CFC",
+          type: "item",
+          item: {
+            id: "pipez:item_pipe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0160A4629B58E09C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "017D1C0FF6FA8ECC",
+      ],
+      size: 1.0,
+      id: "340ADB67E56EDA68",
+      tasks: [
+        {
+          id: "19A56042D9DDA28D",
+          type: "item",
+          item: {
+            id: "pipez:fluid_pipe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6C3B81287E0DA1CC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "340ADB67E56EDA68",
+      ],
+      size: 1.0,
+      id: "2D7B05EF684C9B63",
+      tasks: [
+        {
+          id: "275BB53CD956517C",
+          type: "item",
+          item: {
+            id: "pipez:energy_pipe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6905B9C1816B7288",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "2D7B05EF684C9B63",
+      ],
+      size: 1.0,
+      id: "5DE231A03B837DEB",
+      tasks: [
+        {
+          id: "1CF2B21C135E91C5",
+          type: "item",
+          item: {
+            id: "pipez:universal_pipe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "13CFFB7075CA4F8F",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5DE231A03B837DEB",
+      ],
+      size: 1.0,
+      id: "28BB508F966060A8",
+      tasks: [
+        {
+          id: "41E1A18EDCB49C25",
+          type: "item",
+          item: {
+            id: "pipez:basic_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "36D4F8CF98F845EF",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "28BB508F966060A8",
+      ],
+      size: 1.0,
+      id: "3E9EFE2615A5ECA9",
+      tasks: [
+        {
+          id: "7171BFB9AFCDC83D",
+          type: "item",
+          item: {
+            id: "pipez:improved_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4F41A9BC26D5DE7C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "3E9EFE2615A5ECA9",
+      ],
+      size: 1.0,
+      id: "0D647608C33D3DA9",
+      tasks: [
+        {
+          id: "2C8BA6E72E049B3E",
+          type: "item",
+          item: {
+            id: "pipez:advanced_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "14E396B0253569C7",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "0D647608C33D3DA9",
+      ],
+      size: 1.25,
+      id: "338973012A3464D4",
+      tasks: [
+        {
+          id: "11CCDE6DF00FF498",
+          type: "item",
+          item: {
+            id: "pipez:ultimate_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6BA8345845BF8B32",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "0D84759C60E1486D",
+      tasks: [
+        {
+          id: "0198B71C93345E2A",
+          type: "item",
+          item: {
+            id: "laserio:laser_wrench",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2097CA5C41E7C43C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "0D84759C60E1486D",
+      ],
+      size: 1.0,
+      id: "2611F26F40C368BF",
+      tasks: [
+        {
+          id: "2DA3274404C775BA",
+          type: "item",
+          item: {
+            id: "laserio:laser_node",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7948F95E9AFA8E8F",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2611F26F40C368BF",
+      ],
+      size: 1.0,
+      id: "5F16315A78785C60",
+      tasks: [
+        {
+          id: "0CE2B95139E3C748",
+          type: "item",
+          item: {
+            id: "laserio:card_item",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1E0B33B6FE4D5E86",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5F16315A78785C60",
+      ],
+      size: 1.0,
+      id: "7C0FF4EBFE5B8E93",
+      tasks: [
+        {
+          id: "00882BBB2940BC0A",
+          type: "item",
+          item: {
+            id: "laserio:card_fluid",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "72717A22CB41C6EA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "7C0FF4EBFE5B8E93",
+      ],
+      size: 1.0,
+      id: "29033B5F349F2F08",
+      tasks: [
+        {
+          id: "4E61CED3216E333C",
+          type: "item",
+          item: {
+            id: "laserio:card_energy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "31F7109AE50C2642",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "29033B5F349F2F08",
+      ],
+      size: 1.25,
+      id: "3B05A6874EEF1E45",
+      tasks: [
+        {
+          id: "2855F16985A4FB9E",
+          type: "item",
+          item: {
+            id: "laserio:overclocker_card",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5C3317867CDD30E0",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 3.75,
+      shape: "square",
+      size: 1.0,
+      id: "32BEE9D283E73750",
+      tasks: [
+        {
+          id: "194DF104225BCC0C",
+          type: "item",
+          item: {
+            id: "logisticsnetworks:wrench",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "49F6A964C94FBBCB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "32BEE9D283E73750",
+      ],
+      size: 1.0,
+      id: "16C58EACFF468C48",
+      tasks: [
+        {
+          id: "5BC34E13E06A3F4E",
+          type: "item",
+          item: {
+            id: "logisticsnetworks:logistics_node",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "12F72AC7D56AB6A4",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "16C58EACFF468C48",
+      ],
+      size: 1.0,
+      id: "225EF1E770938956",
+      tasks: [
+        {
+          id: "7BC904ED4E909363",
+          type: "item",
+          item: {
+            id: "logisticsnetworks:computer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1882779AE44648B8",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "225EF1E770938956",
+      ],
+      size: 1.25,
+      id: "32722D5CA24BAF71",
+      tasks: [
+        {
+          id: "3A488D0994AFF3B9",
+          type: "item",
+          item: {
+            id: "logisticsnetworks:server_rack",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6E4A8296428AE247",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 5.25,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "37A198A072360312",
+      tasks: [
+        {
+          id: "5F07BE2733DD6C48",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

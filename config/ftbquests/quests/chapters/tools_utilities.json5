@@ -1,0 +1,709 @@
+{
+  id: "539B1201BC797F13",
+  group: "1C2727B309BB712A",
+  order_index: 4,
+  icon: {
+    id: "extendedcrafting:ultimate_table",
+    count: 1,
+  },
+  filename: "tools_utilities",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "3D4B5C48B1331A12",
+  quests: [
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "3D4B5C48B1331A12",
+      tasks: [
+        {
+          id: "107877F756E0CDAD",
+          type: "item",
+          item: {
+            id: "extendedcrafting:luminessence",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5137DD559AFA9FAC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "3D4B5C48B1331A12",
+      ],
+      size: 1.0,
+      id: "2ACBE3C5361C824B",
+      tasks: [
+        {
+          id: "400258BE276E897A",
+          type: "item",
+          item: {
+            id: "extendedcrafting:basic_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "680D1B9D69411DCE",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2ACBE3C5361C824B",
+      ],
+      size: 1.0,
+      id: "69BC752EEC7780D4",
+      tasks: [
+        {
+          id: "35F0C1879DE6EAC5",
+          type: "item",
+          item: {
+            id: "extendedcrafting:advanced_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "656FCBE22D12E0BE",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "69BC752EEC7780D4",
+      ],
+      size: 1.0,
+      id: "5B87236DB24FB527",
+      tasks: [
+        {
+          id: "41ABC21BF23034B2",
+          type: "item",
+          item: {
+            id: "extendedcrafting:elite_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "595558B998DBE6F8",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "5B87236DB24FB527",
+      ],
+      size: 1.0,
+      id: "7F185BC762023998",
+      tasks: [
+        {
+          id: "7012DD6786C3F581",
+          type: "item",
+          item: {
+            id: "extendedcrafting:ultimate_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3B63818BD371B59E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "7F185BC762023998",
+      ],
+      size: 1.25,
+      id: "30718C24C9F96155",
+      tasks: [
+        {
+          id: "55B43B7B4F1A05E7",
+          type: "item",
+          item: {
+            id: "extendedcrafting:ultimate_auto_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "410A21C9B9E12537",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "69BC752EEC7780D4",
+      ],
+      size: 1.0,
+      id: "1BC0A0BA2D66FCA3",
+      tasks: [
+        {
+          id: "1C0451ACAE331567",
+          type: "item",
+          item: {
+            id: "extendedcrafting:crafting_core",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "530CFC5614D55A08",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "1BC0A0BA2D66FCA3",
+      ],
+      size: 1.25,
+      id: "2D21A55E25B280B2",
+      tasks: [
+        {
+          id: "74F2634DB641B449",
+          type: "item",
+          item: {
+            id: "extendedcrafting:pedestal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "678F337924DF1C91",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5B87236DB24FB527",
+      ],
+      size: 1.0,
+      id: "7A64C442C7574DB0",
+      tasks: [
+        {
+          id: "433F7BA3DB0C3DB9",
+          type: "item",
+          item: {
+            id: "extendedcrafting:compressor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "04E4A4E24A24DC17",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "7A64C442C7574DB0",
+      ],
+      size: 1.0,
+      id: "1D73BEF4044E2EA0",
+      tasks: [
+        {
+          id: "4A7C6D83B5A66EB0",
+          type: "item",
+          item: {
+            id: "extendedcrafting:singularity",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "28DABC490DD1A49B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "1D73BEF4044E2EA0",
+      ],
+      size: 1.25,
+      id: "6AF20FA0B402D26E",
+      tasks: [
+        {
+          id: "678BE8DC3396ED62",
+          type: "item",
+          item: {
+            id: "extendedcrafting:ultimate_singularity",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2E93120541D659FB",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "0100C72765865406",
+      tasks: [
+        {
+          id: "02D3E459BEA41CB9",
+          type: "item",
+          item: {
+            id: "buildinggadgets2:gadget_building",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "21B7461C1E4EB2E8",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "0100C72765865406",
+      ],
+      size: 1.0,
+      id: "30177A6B93A226D9",
+      tasks: [
+        {
+          id: "39FB5DDF8C94552A",
+          type: "item",
+          item: {
+            id: "buildinggadgets2:gadget_exchanging",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0E3AEFCA0F986B63",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "30177A6B93A226D9",
+      ],
+      size: 1.0,
+      id: "4591D501492C78D5",
+      tasks: [
+        {
+          id: "54EFB13A6C3C7507",
+          type: "item",
+          item: {
+            id: "buildinggadgets2:gadget_destruction",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0163D4B1BB612DF3",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "5B9FC5D0DBF82785",
+      tasks: [
+        {
+          id: "5D6B07F72611DD52",
+          type: "item",
+          item: {
+            id: "constructionstick:iron_stick",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2D1C1B53753A0CD2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5B9FC5D0DBF82785",
+      ],
+      size: 1.0,
+      id: "0A8811AF5D936042",
+      tasks: [
+        {
+          id: "33D0F4898B458FDE",
+          type: "item",
+          item: {
+            id: "constructionstick:diamond_stick",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "168151A257EE5A70",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "0A8811AF5D936042",
+      ],
+      size: 1.0,
+      id: "3425DFEA62A852D4",
+      tasks: [
+        {
+          id: "1DF513A3994D3F72",
+          type: "item",
+          item: {
+            id: "constructionstick:netherite_stick",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "213210576C9C2A0D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "1D3808138FFA915E",
+      tasks: [
+        {
+          id: "0A5AC80C13D8F4CE",
+          type: "item",
+          item: {
+            id: "utilitarian:angel_block",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0B5EC6142FE8ECA9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "1D3808138FFA915E",
+      ],
+      size: 1.0,
+      id: "75D019BF111DB027",
+      tasks: [
+        {
+          id: "14665D9FBFAFE817",
+          type: "item",
+          item: {
+            id: "utilitarian:fluid_hopper",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0C93576F938A9240",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "3E338C8C3EFF15C2",
+      tasks: [
+        {
+          id: "4FD4C05E9908F75C",
+          type: "item",
+          item: {
+            id: "darkutils:blank_plate",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "14FC134AA86B8A16",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "3E338C8C3EFF15C2",
+      ],
+      size: 1.0,
+      id: "3009D785FD32D45C",
+      tasks: [
+        {
+          id: "4634D2BDC098A1CB",
+          type: "item",
+          item: {
+            id: "darkutils:vector_plate",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6FF52CD39F975F1C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "3009D785FD32D45C",
+      ],
+      size: 1.0,
+      id: "746C009DC9E081D3",
+      tasks: [
+        {
+          id: "67BF0441311E5266",
+          type: "item",
+          item: {
+            id: "darkutils:damage_plate",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "53AA841D3BE08A59",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "291EBA8967835320",
+      tasks: [
+        {
+          id: "0C32615D32A8A819",
+          type: "item",
+          item: {
+            id: "bhc:red_heart",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "663CEE91250800B2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "291EBA8967835320",
+      ],
+      size: 1.0,
+      id: "334D0E25C7383C52",
+      tasks: [
+        {
+          id: "059F2707A24F73F4",
+          type: "item",
+          item: {
+            id: "bhc:red_heart_canister",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4C1AAC9604100FF8",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "7A80B61964467893",
+      tasks: [
+        {
+          id: "6DCC8A20D5575932",
+          type: "item",
+          item: {
+            id: "artifacts:umbrella",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0FF5D740DC50EDCE",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 6.75,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "209BAD6E61A83882",
+      tasks: [
+        {
+          id: "297F965BD8EF663C",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

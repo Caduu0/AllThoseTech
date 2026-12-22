@@ -1,0 +1,643 @@
+{
+  id: "4EB3811E98F08558",
+  group: "084888D56687E3B4",
+  order_index: 2,
+  icon: {
+    id: "enderio:alloy_smelter",
+    count: 1,
+  },
+  filename: "enderio_machines",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "5E1944773FA4B5D0",
+  quests: [
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "5E1944773FA4B5D0",
+      tasks: [
+        {
+          id: "5782CBF5E544F0BC",
+          type: "item",
+          item: {
+            id: "enderio:stirling_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "430C0532F45B2C7C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5E1944773FA4B5D0",
+      ],
+      size: 1.0,
+      id: "20197077A14CF733",
+      tasks: [
+        {
+          id: "5B378D7750316047",
+          type: "item",
+          item: {
+            id: "enderio:sag_mill",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "10CB4EB93E9D5174",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "20197077A14CF733",
+      ],
+      size: 1.0,
+      id: "1827E082741CAB27",
+      tasks: [
+        {
+          id: "09BADEAB48C354D9",
+          type: "item",
+          item: {
+            id: "enderio:alloy_smelter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "617B818B529F95E3",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5C99498DA591B235",
+      ],
+      size: 1.0,
+      id: "5F1EAB26E9186F17",
+      tasks: [
+        {
+          id: "32A2A10BB572CEDD",
+          type: "item",
+          item: {
+            id: "enderio:slice_and_splice",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1845C12345E76763",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5F1EAB26E9186F17",
+      ],
+      size: 1.0,
+      id: "2585DB2810804711",
+      tasks: [
+        {
+          id: "2A86BD9C4BB83DA6",
+          type: "item",
+          item: {
+            id: "enderio:soul_binder",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3BD5FDA86E7BE93D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "2585DB2810804711",
+      ],
+      size: 1.25,
+      id: "1116DAC72E346BB0",
+      tasks: [
+        {
+          id: "7FF310AEA9133A8F",
+          type: "item",
+          item: {
+            id: "enderio:powered_spawner",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "57484110F3273F4D",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "1827E082741CAB27",
+      ],
+      size: 1.0,
+      id: "4266B1603E72820D",
+      tasks: [
+        {
+          id: "32F8EB179936BCA5",
+          type: "item",
+          item: {
+            id: "enderio:conductive_alloy_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3CCC5376496E6CB1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "4266B1603E72820D",
+      ],
+      size: 1.0,
+      id: "28E41614BEC45705",
+      tasks: [
+        {
+          id: "1DB1E1CE248BD081",
+          type: "item",
+          item: {
+            id: "enderio:redstone_alloy_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7EC14C9B1A044B45",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "28E41614BEC45705",
+      ],
+      size: 1.0,
+      id: "4D80F99B79C7F4DB",
+      tasks: [
+        {
+          id: "72337851A1894F30",
+          type: "item",
+          item: {
+            id: "enderio:energetic_alloy_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "26A4A1D9CA763223",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "4D80F99B79C7F4DB",
+      ],
+      size: 1.25,
+      id: "1D72620041D36812",
+      tasks: [
+        {
+          id: "665CA713105C7F49",
+          type: "item",
+          item: {
+            id: "enderio:vibrant_alloy_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3A4ACDCF2F6050C9",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "1827E082741CAB27",
+      ],
+      size: 1.0,
+      id: "632C9A083AD5F6CE",
+      tasks: [
+        {
+          id: "04D5C88362D21B02",
+          type: "item",
+          item: {
+            id: "enderio:dark_steel_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "196C4654004DE03B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "632C9A083AD5F6CE",
+      ],
+      size: 1.25,
+      id: "44CFF9E6A752A7BA",
+      tasks: [
+        {
+          id: "5ABE182194F355AD",
+          type: "item",
+          item: {
+            id: "enderio:end_steel_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "13E9FED99D497432",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "1827E082741CAB27",
+      ],
+      size: 1.0,
+      id: "533B740416C89C43",
+      tasks: [
+        {
+          id: "33EAF3129E3E9E52",
+          type: "item",
+          item: {
+            id: "enderio:void_chassis",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3160BCD1311EB262",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "533B740416C89C43",
+      ],
+      size: 1.0,
+      id: "5C99498DA591B235",
+      tasks: [
+        {
+          id: "1E6CDAA0F5FE4C7F",
+          type: "item",
+          item: {
+            id: "enderio:ensouled_chassis",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "495DFAE130222167",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "7BAAAE1A0AB7FD10",
+      tasks: [
+        {
+          id: "771178B70B49765B",
+          type: "item",
+          item: {
+            id: "enderio:basic_capacitor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "77C7B3386D314D75",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "7BAAAE1A0AB7FD10",
+      ],
+      size: 1.0,
+      id: "16D2908F07169641",
+      tasks: [
+        {
+          id: "0CC084B4D34E4AAB",
+          type: "item",
+          item: {
+            id: "enderio:double_layer_capacitor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "39A3B2F3DE6BC5AB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "16D2908F07169641",
+      ],
+      size: 1.0,
+      id: "7360C5D00787B0D1",
+      tasks: [
+        {
+          id: "39099FAED7462CF7",
+          type: "item",
+          item: {
+            id: "enderio:octadic_capacitor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "71D4187C8DEFEA11",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "533B740416C89C43",
+      ],
+      size: 1.25,
+      id: "097580DFA8605E15",
+      tasks: [
+        {
+          id: "3FED300761FD5465",
+          type: "item",
+          item: {
+            id: "enderio:vat",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6081F811720F74FB",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 5.0,
+      shape: "hexagon",
+      dependencies: [
+        "533B740416C89C43",
+      ],
+      size: 1.25,
+      id: "47544699BAAEC3DE",
+      tasks: [
+        {
+          id: "7D1E034ACBD6D9D5",
+          type: "item",
+          item: {
+            id: "enderio:crafter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "29C8EB88188FE05D",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "5C99498DA591B235",
+      ],
+      size: 1.25,
+      id: "5497303B8AC71D8F",
+      tasks: [
+        {
+          id: "34B0B62DBA850957",
+          type: "item",
+          item: {
+            id: "enderio:farming_station",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "14AFA563A286FA73",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "2585DB2810804711",
+      ],
+      size: 1.25,
+      id: "1BF7E60B2B6593F9",
+      tasks: [
+        {
+          id: "51D87FE3C13A7538",
+          type: "item",
+          item: {
+            id: "enderio:enchanter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3A46BCD0AFC12A1C",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "2585DB2810804711",
+      ],
+      size: 1.25,
+      id: "1841784756EC4A2C",
+      tasks: [
+        {
+          id: "1A75C7DFE0343502",
+          type: "item",
+          item: {
+            id: "enderio:soul_engine",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "282786175B0D2F23",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 5.25,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "62E1C30668E9F2E4",
+      tasks: [
+        {
+          id: "6C96478F17AE32BB",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

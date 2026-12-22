@@ -1,0 +1,121 @@
+{
+  "quest.338973012A3464D4.title": "Melhoria de Tubo Ultimate",
+  "quest.32722D5CA24BAF71.quest_desc": [
+    "Amplia o servidor da rede.",
+    "Bancada: 2x Echo Shard, 2x Crying Obsidian, 2x Lingote de Netherite, Fabricador, Computador, mais.",
+  ],
+  "quest.3B05A6874EEF1E45.title": "Overclocker de Cartão",
+  "quest.5DE231A03B837DEB.title": "Tubo Universal",
+  "quest.225EF1E770938956.title": "Computador",
+  "quest.32BEE9D283E73750.quest_desc": [
+    "A ferramenta para configurar sua rede de logística.",
+    "Bancada: 3x Polished Blackstone, 2x Tocha de Redstone, 2x Botão de Pedra, Painel de Vidro.",
+  ],
+  "quest.16C58EACFF468C48.quest_desc": [
+    "Um nó sem fio colocado nas máquinas.",
+    "Bancada: 4x Deepslate, 2x Grades de Ferro, Redstone, Funil, Pérola do Ender.",
+  ],
+  "quest.7C0FF4EBFE5B8E93.quest_desc": [
+    "Manda um nó mover fluidos.",
+    "Bancada: 3x Pepita de Ouro, 2x Pó de Redstone, 2x Quartzo, Balde, Chip Lógico.",
+  ],
+  "quest.017D1C0FF6FA8ECC.quest_desc": [
+    "Move itens.",
+    "Bancada: 6x Lingote de Ferro, 2x Liberador, Pó de Redstone.",
+  ],
+  "quest.017D1C0FF6FA8ECC.title": "Tubo de Itens",
+  "quest.5F16315A78785C60.title": "Cartão de Item",
+  "quest.32959DAE7FFE2443.title": "Controladora",
+  "quest.225EF1E770938956.quest_desc": [
+    "Gerencie suas redes por uma tela.",
+    "Bancada: 7x Lingote de Ferro, Vidro, Comparator.",
+  ],
+  "quest.3E9EFE2615A5ECA9.title": "Melhoria de Tubo Aprimorada",
+  "quest.2611F26F40C368BF.quest_desc": [
+    "Move coisas por laser, sem canos.",
+    "Bancada: 4x Lingote de Ferro, 4x Painel de Vidro, Conector a Laser.",
+  ],
+  "quest.0D647608C33D3DA9.title": "Melhoria de Tubo Avançado",
+  "quest.28BB508F966060A8.quest_desc": [
+    "Transferência mais rápida.",
+    "Bancada: 4x Lingote de Ferro, 4x Pepita de Ferro, Pó de Redstone.",
+  ],
+  "quest.16C58EACFF468C48.title": "Nó Logístico",
+  "quest.338973012A3464D4.quest_desc": [
+    "A melhoria mais rápida.",
+    "Bancada: 4x Lingote de Netherite, 4x Bloco de Redstone, Melhoria de Tubo Avançado.",
+  ],
+  "quest.0D647608C33D3DA9.quest_desc": [
+    "Transferência em alta velocidade.",
+    "Bancada: 4x Diamante, 4x Bloco de Redstone, Melhoria de Tubo Aprimorada.",
+  ],
+  "quest.29033B5F349F2F08.title": "Cartão de Energia",
+  "quest.29033B5F349F2F08.quest_desc": [
+    "Manda um nó mover energia.",
+    "Bancada: 3x Pepita de Ouro, 2x Pó de Redstone, 2x Quartzo, Bloco de Redstone, Chip Lógico.",
+  ],
+  "quest.3B05A6874EEF1E45.quest_desc": [
+    "Deixa os cartões mais rápidos.",
+    "Bancada: 4x Lingote de Ouro, 2x Pó de Redstone, Chip Lógico.",
+  ],
+  "quest.38951B1FD7C5D1F9.quest_desc": [
+    "Liga roteadores sem cabos.",
+    "Bancada: 4x Pérola do Ender, 3x Redstone, Comparator, Estrutura de Máquina.",
+  ],
+  "quest.0B4897E12E836E77.quest_desc": [
+    "O cabo do XNet.",
+    "Bancada: 4x Linha, 3x Redstone, Blue Dye, Pepita de Ouro.",
+  ],
+  "quest.14306D67C5E057BD.quest_desc": [
+    "Dá alcance ao roteador sem fio.",
+    "Bancada: 4x Grades de Ferro, 3x Lingote de Ferro.",
+  ],
+  "quest.28BB508F966060A8.title": "Melhoria de Tubo Básico",
+  "quest.2611F26F40C368BF.title": "Nó a Laser",
+  "quest.32959DAE7FFE2443.quest_desc": [
+    "Decide o que vai para onde.",
+    "Bancada: 2x Repeater, 2x Redstone, 2x Lingote de Ferro, Comparator, Estrutura de Máquina, mais.",
+  ],
+  "quest.248102F8D4D1E860.quest_desc": [
+    "Compartilha canais entre redes.",
+    "Bancada: 2x Powered Rail, 2x Redstone, 2x Lingote de Ferro, Comparator, Estrutura de Máquina, mais.",
+  ],
+  "quest.340ADB67E56EDA68.quest_desc": [
+    "Move fluidos.",
+    "Bancada: 6x Lingote de Ferro, 2x Balde, Pó de Redstone.",
+  ],
+  "quest.7C0FF4EBFE5B8E93.title": "Cartão de Fluido",
+  "quest.0D84759C60E1486D.title": "Chave a Laser",
+  "quest.0D84759C60E1486D.quest_desc": [
+    "Liga nós laser.",
+    "Bancada: 3x Lingote de Ferro, Chip Lógico.",
+  ],
+  "quest.3E9EFE2615A5ECA9.quest_desc": [
+    "Ainda mais rápida, com filtros.",
+    "Bancada: 4x Lingote de Ouro, 4x Pó de Redstone, Melhoria de Tubo Básico.",
+  ],
+  "quest.109928CDAB14D9DD.quest_desc": [
+    "Alcança qualquer lado da máquina.",
+    "Bancada: Blue Connector, Pérola do Ender, Diamante, Redstone.",
+  ],
+  "quest.340ADB67E56EDA68.title": "Tubo de Fluido",
+  "quest.5F16315A78785C60.quest_desc": [
+    "Manda um nó mover itens.",
+    "Bancada: 3x Pepita de Ouro, 2x Pó de Redstone, 2x Quartzo, Lapis, Chip Lógico.",
+  ],
+  "quest.5DE231A03B837DEB.quest_desc": [
+    "Move tudo em um único cano.",
+    "Bancada: 2x Tubo de Itens, 2x Tubo de Energia, 2x Tubo de Fluido, 2x Tubo de Gás, Bloco de Redstone.",
+  ],
+  "quest.2D7B05EF684C9B63.quest_desc": [
+    "Move energia.",
+    "Bancada: 6x Lingote de Ferro, 2x Bloco de Redstone, Pó de Redstone.",
+  ],
+  "quest.37A198A072360312.title": "&4&n&oDireitos Autorais",
+  "quest.235DA78D7C12193D.quest_desc": [
+    "Conecta máquinas ao cabo XNet.",
+    "Bancada: 4x Blue Dye, 3x Redstone, Baú, Lingote de Ouro.",
+  ],
+  "quest.32BEE9D283E73750.title": "Chave Inglesa",
+  "quest.2D7B05EF684C9B63.title": "Tubo de Energia",
+}

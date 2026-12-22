@@ -1,0 +1,715 @@
+{
+  id: "376CD60C353C7FAB",
+  group: "084888D56687E3B4",
+  order_index: 3,
+  icon: {
+    id: "enderio:conduit",
+    count: 1,
+  },
+  filename: "enderio_conduits",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "08F23E9E5A8AC2DF",
+  quests: [
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "08F23E9E5A8AC2DF",
+      tasks: [
+        {
+          id: "3F945B6DADAA86F0",
+          type: "item",
+          item: {
+            id: "enderio:conduit_binder",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "525A01B5DBB56068",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "08F23E9E5A8AC2DF",
+      ],
+      size: 1.0,
+      id: "11E8E169F2826500",
+      tasks: [
+        {
+          id: "51DA3C0B28F0C44E",
+          type: "item",
+          item: {
+            id: "enderio:conduit",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0619A50EAF00989D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "11E8E169F2826500",
+      ],
+      size: 1.0,
+      id: "2B83F9E61F924347",
+      tasks: [
+        {
+          id: "7D1C0FD822137880",
+          type: "item",
+          item: {
+            id: "enderio:conduit_probe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "68D61583B7226A19",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "2B83F9E61F924347",
+      ],
+      size: 1.25,
+      id: "1E3C9C519EBABA6A",
+      tasks: [
+        {
+          id: "3F4A3376D9ECB5E6",
+          type: "item",
+          item: {
+            id: "enderio:conduit_facade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "313D702DAD6F6AAC",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "60AF278FD4C4C2E0",
+      tasks: [
+        {
+          id: "502FAECF957EE9B5",
+          type: "item",
+          item: {
+            id: "enderio:basic_item_filter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5451DE7EE2ED8938",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "60AF278FD4C4C2E0",
+      ],
+      size: 1.0,
+      id: "0EFDEFBF04FEB089",
+      tasks: [
+        {
+          id: "4DDB15B934DFE8FF",
+          type: "item",
+          item: {
+            id: "enderio:advanced_item_filter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7314CAE6DF63F106",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "0EFDEFBF04FEB089",
+      ],
+      size: 1.0,
+      id: "573B0987D40DE0B0",
+      tasks: [
+        {
+          id: "5841C59490D69F78",
+          type: "item",
+          item: {
+            id: "enderio:big_item_filter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2682B21C9CF406BD",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "5160361E65C14768",
+      tasks: [
+        {
+          id: "1F8E616127C2F214",
+          type: "item",
+          item: {
+            id: "enderio:basic_capacitor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "33884DADBE8AA738",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5160361E65C14768",
+        "16D2908F07169641",
+      ],
+      size: 1.0,
+      id: "0A7270FCF407E141",
+      tasks: [
+        {
+          id: "6AA6E54B7A341007",
+          type: "item",
+          item: {
+            id: "enderio:advanced_capacitor_bank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "722EF37B7B8380D7",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "0A7270FCF407E141",
+        "7360C5D00787B0D1",
+      ],
+      size: 1.0,
+      id: "33CAE17BB26BF025",
+      tasks: [
+        {
+          id: "0C068E0542AE8F23",
+          type: "item",
+          item: {
+            id: "enderio:vibrant_capacitor_bank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6FF8F264F09C095B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "5C99498DA591B235",
+      ],
+      size: 1.0,
+      id: "1AD1A6DB1225A202",
+      tasks: [
+        {
+          id: "5748F95C635FB0F1",
+          type: "item",
+          item: {
+            id: "enderio:powered_spawner",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4D5ED7DCE3C7105D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "59E44E0FC890D614",
+      tasks: [
+        {
+          id: "210C130D0A82D689",
+          type: "item",
+          item: {
+            id: "enderio:energetic_photovoltaic_module",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "022C4DB6C70AC737",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "59E44E0FC890D614",
+      ],
+      size: 1.0,
+      id: "7E8F02BD781CA426",
+      tasks: [
+        {
+          id: "1072B1B97D061BF9",
+          type: "item",
+          item: {
+            id: "enderio:pulsating_photovoltaic_module",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "182E8BE26C93CD1C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "square",
+      dependencies: [
+        "7E8F02BD781CA426",
+      ],
+      size: 1.0,
+      id: "59F709C27269C112",
+      tasks: [
+        {
+          id: "1E30D2E92F124B14",
+          type: "item",
+          item: {
+            id: "enderio:vibrant_photovoltaic_module",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "75258C93EBA454BE",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "08F23E9E5A8AC2DF",
+      ],
+      size: 1.0,
+      id: "24E3B3C5B8B90A68",
+      tasks: [
+        {
+          id: "337EF53118DC602A",
+          type: "item",
+          item: {
+            id: "enderio:travel_anchor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0DAFA4EEFCEEDE43",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      size: 1.0,
+      id: "13AC6AD6A35E1526",
+      tasks: [
+        {
+          id: "0FD1A85B5AFD0001",
+          type: "item",
+          item: {
+            id: "enderio:fluid_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1F8BDF52A69BE847",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "13AC6AD6A35E1526",
+      ],
+      size: 1.0,
+      id: "467E5682E2EFDB53",
+      tasks: [
+        {
+          id: "1360A4209AC02CAF",
+          type: "item",
+          item: {
+            id: "enderio:pressurized_fluid_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "73D233E808B330F2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "533B740416C89C43",
+      ],
+      size: 1.0,
+      id: "79A59F12E1E627B6",
+      tasks: [
+        {
+          id: "7D9E17B054084AE8",
+          type: "item",
+          item: {
+            id: "enderio:wired_charger",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "18C7FDABE6A57649",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "79A59F12E1E627B6",
+      ],
+      size: 1.0,
+      id: "7603A0FDE1151DCB",
+      tasks: [
+        {
+          id: "42CF77D4AC2D1407",
+          type: "item",
+          item: {
+            id: "enderio:wireless_charger",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "106DD60184503EC8",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "7603A0FDE1151DCB",
+      ],
+      size: 1.0,
+      id: "08224E3A99D708ED",
+      tasks: [
+        {
+          id: "40D4B438BA00E61A",
+          type: "item",
+          item: {
+            id: "enderio:wireless_charger_antenna",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4255384F5165704B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 2.5,
+      shape: "square",
+      size: 1.0,
+      id: "307D339A2E8142B8",
+      tasks: [
+        {
+          id: "056D0E37A08E5260",
+          type: "item",
+          item: {
+            id: "enderio:xp_vacuum",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "48B105B2A5A98BEA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "307D339A2E8142B8",
+        "5C99498DA591B235",
+      ],
+      size: 1.0,
+      id: "6CDC140047FAC5EB",
+      tasks: [
+        {
+          id: "0D0E7C177B1F25FD",
+          type: "item",
+          item: {
+            id: "enderio:xp_obelisk",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "371093DCDFE2BD3A",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5C99498DA591B235",
+      ],
+      size: 1.0,
+      id: "2DE983355D15F3EC",
+      tasks: [
+        {
+          id: "522F6B6FE4CE9D67",
+          type: "item",
+          item: {
+            id: "enderio:aversion_obelisk",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7204B7B9E98C5810",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2DE983355D15F3EC",
+      ],
+      size: 1.0,
+      id: "5CB7B31A24C32310",
+      tasks: [
+        {
+          id: "4F1EBD1BA4099F98",
+          type: "item",
+          item: {
+            id: "enderio:attractor_obelisk",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2F893E97CB331E25",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5CB7B31A24C32310",
+      ],
+      size: 1.0,
+      id: "65B5F8927CA01A15",
+      tasks: [
+        {
+          id: "13A8BB5998C75DAE",
+          type: "item",
+          item: {
+            id: "enderio:weather_obelisk",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2FE23AA8CBFB60DC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 6.75,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "6969F68807925717",
+      tasks: [
+        {
+          id: "24AFE8F4CA400635",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

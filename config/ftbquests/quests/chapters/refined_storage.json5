@@ -1,0 +1,999 @@
+{
+  id: "347C1F59F0380A09",
+  group: "7DEB7CA039001820",
+  order_index: 0,
+  icon: {
+    id: "refinedstorage:controller",
+    count: 1,
+  },
+  filename: "refined_storage",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "15331B3D2CF2F61E",
+  quests: [
+    {
+      x: 3.0,
+      y: 3.75,
+      shape: "square",
+      size: 1.0,
+      id: "15331B3D2CF2F61E",
+      tasks: [
+        {
+          id: "31B6CCF677520C90",
+          type: "item",
+          item: {
+            id: "refinedstorage:quartz_enriched_iron",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0AD513D810E05C1D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "15331B3D2CF2F61E",
+      ],
+      size: 1.0,
+      id: "5871096EFCA3B6B0",
+      tasks: [
+        {
+          id: "232D5C23CB0FD379",
+          type: "item",
+          item: {
+            id: "refinedstorage:machine_casing",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "03690425B3E9FFA2",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "5871096EFCA3B6B0",
+        "2392528C5A47CAED",
+      ],
+      size: 1.0,
+      id: "2FD55BA1C0B84543",
+      tasks: [
+        {
+          id: "656ADF303822442E",
+          type: "item",
+          item: {
+            id: "refinedstorage:controller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "421FEA9A64028A74",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "2FD55BA1C0B84543",
+      ],
+      size: 1.0,
+      id: "05F15B4E9DDB5B31",
+      tasks: [
+        {
+          id: "0066BD08644F105F",
+          type: "item",
+          item: {
+            id: "refinedstorage:disk_drive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "648AF221BFB0BF66",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "05F15B4E9DDB5B31",
+        "50642FFA48EC351D",
+      ],
+      size: 1.0,
+      id: "0E21E8C5DF8047C8",
+      tasks: [
+        {
+          id: "49CC878D4FA51D68",
+          type: "item",
+          item: {
+            id: "refinedstorage:grid",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "50154092D27CF91E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "0E21E8C5DF8047C8",
+      ],
+      size: 1.0,
+      id: "66B8F54B4BB30E21",
+      tasks: [
+        {
+          id: "0866A2446310C06C",
+          type: "item",
+          item: {
+            id: "refinedstorage:crafting_grid",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3D8792CFAE8B1807",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "66B8F54B4BB30E21",
+      ],
+      size: 1.0,
+      id: "645422A75011479A",
+      tasks: [
+        {
+          id: "03D66B9C2F5D7794",
+          type: "item",
+          item: {
+            id: "refinedstorage:pattern_grid",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "72EEFCA563561758",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "645422A75011479A",
+      ],
+      size: 1.0,
+      id: "03C30FE1FD304F26",
+      tasks: [
+        {
+          id: "329B502A380BFDF2",
+          type: "item",
+          item: {
+            id: "refinedstorage:autocrafter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "53CA0A0AD166428F",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 15.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "03C30FE1FD304F26",
+      ],
+      size: 1.0,
+      id: "0A5B030526249E5C",
+      tasks: [
+        {
+          id: "6BACC58695C49F56",
+          type: "item",
+          item: {
+            id: "refinedstorage:autocrafter_manager",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1BE82B933306D570",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 16.5,
+      y: 5.0,
+      shape: "hexagon",
+      dependencies: [
+        "0A5B030526249E5C",
+      ],
+      size: 1.25,
+      id: "6D6DE4360A1D0FBA",
+      tasks: [
+        {
+          id: "257749824894F3E3",
+          type: "item",
+          item: {
+            id: "refinedstorage:autocrafting_monitor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "75AD9DCC50A49DD7",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "0FAA67E4E07B7822",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 5.0,
+      shape: "square",
+      size: 1.0,
+      id: "2C5C03E07693F44A",
+      tasks: [
+        {
+          id: "44797B1533728F3A",
+          type: "item",
+          item: {
+            id: "refinedstorage:silicon",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "713D887EB7F4AE85",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "2C5C03E07693F44A",
+      ],
+      size: 1.0,
+      id: "007DC3A62E11F036",
+      tasks: [
+        {
+          id: "304A5D74469D4675",
+          type: "item",
+          item: {
+            id: "refinedstorage:basic_processor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "22A31D7E48E2E017",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "007DC3A62E11F036",
+      ],
+      size: 1.0,
+      id: "4AD99D4FB314DA17",
+      tasks: [
+        {
+          id: "5C2919562F4482D4",
+          type: "item",
+          item: {
+            id: "refinedstorage:improved_processor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1046337A70C6FE9C",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "4AD99D4FB314DA17",
+      ],
+      size: 1.0,
+      id: "2392528C5A47CAED",
+      tasks: [
+        {
+          id: "17AD8AF1140E61D5",
+          type: "item",
+          item: {
+            id: "refinedstorage:advanced_processor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "093043AEE96152E7",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "05F15B4E9DDB5B31",
+      ],
+      size: 1.0,
+      id: "639E007B699F85A5",
+      tasks: [
+        {
+          id: "74C39B648E52C062",
+          type: "item",
+          item: {
+            id: "refinedstorage:1k_storage_disk",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "24DDB29BB6C69E62",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "639E007B699F85A5",
+      ],
+      size: 1.0,
+      id: "021092605E4516C2",
+      tasks: [
+        {
+          id: "75435F6F59DBF252",
+          type: "item",
+          item: {
+            id: "refinedstorage:4k_storage_disk",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "33440CA35904EF2D",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 1.25,
+      shape: "square",
+      dependencies: [
+        "021092605E4516C2",
+      ],
+      size: 1.0,
+      id: "316445DDD2CB5B46",
+      tasks: [
+        {
+          id: "5775AA1D7149EEC6",
+          type: "item",
+          item: {
+            id: "refinedstorage:16k_storage_disk",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2D43507D1ACCDBAB",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "316445DDD2CB5B46",
+      ],
+      size: 1.25,
+      id: "3D8ADA6866C619A3",
+      tasks: [
+        {
+          id: "2ECB253D152FDB70",
+          type: "item",
+          item: {
+            id: "refinedstorage:64k_storage_disk",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1C06C428F555278B",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "38A48F998F4EDFC1",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "05F15B4E9DDB5B31",
+      ],
+      size: 1.25,
+      id: "68FDA946E6376979",
+      tasks: [
+        {
+          id: "55248872E68A8330",
+          type: "item",
+          item: {
+            id: "refinedstorage:64b_fluid_storage_disk",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "19D9959757AAC770",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "694795D4C2C9E6B4",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "0E21E8C5DF8047C8",
+      ],
+      size: 1.0,
+      id: "7DEB80A57821F936",
+      tasks: [
+        {
+          id: "4D457EA333D4A19A",
+          type: "item",
+          item: {
+            id: "refinedstorage:importer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "516F0704F1A87D87",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "7DEB80A57821F936",
+      ],
+      size: 1.0,
+      id: "45ECB53C8D4E59F4",
+      tasks: [
+        {
+          id: "0F31329C6BDE6EC5",
+          type: "item",
+          item: {
+            id: "refinedstorage:exporter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7003AB7295099791",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 13.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "45ECB53C8D4E59F4",
+      ],
+      size: 1.0,
+      id: "0561314BE952254D",
+      tasks: [
+        {
+          id: "5B489345CF381298",
+          type: "item",
+          item: {
+            id: "refinedstorage:external_storage",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "64677957EE6E9BF3",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 15.0,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "0561314BE952254D",
+      ],
+      size: 1.25,
+      id: "2EA4B410D369B969",
+      tasks: [
+        {
+          id: "1B0795AEC0FB1C58",
+          type: "item",
+          item: {
+            id: "refinedstorage:interface",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "17ABA30660B56EFB",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "5A4DBF3118AB697E",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "2FD55BA1C0B84543",
+      ],
+      size: 1.0,
+      id: "21FB5BA73BEA15B9",
+      tasks: [
+        {
+          id: "0EEA67AAB230280D",
+          type: "item",
+          item: {
+            id: "refinedstorage:relay",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "10A04131758E1A3E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "21FB5BA73BEA15B9",
+        "50642FFA48EC351D",
+      ],
+      size: 1.0,
+      id: "6A11B6E0CBF10D40",
+      tasks: [
+        {
+          id: "34ABCFDAE7E714AF",
+          type: "item",
+          item: {
+            id: "refinedstorage:network_transmitter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5043496A2D34D043",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 6.25,
+      shape: "hexagon",
+      dependencies: [
+        "6A11B6E0CBF10D40",
+      ],
+      size: 1.25,
+      id: "76E9D8128B09AEAB",
+      tasks: [
+        {
+          id: "7BAC72BF44D682F7",
+          type: "item",
+          item: {
+            id: "refinedstorage:network_receiver",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3EE24380E664B49F",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "67EC3458F6537AC5",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "0E21E8C5DF8047C8",
+      ],
+      size: 1.0,
+      id: "60104A134D9CEC5D",
+      tasks: [
+        {
+          id: "55E13DEE9A5ABD82",
+          type: "item",
+          item: {
+            id: "refinedstorage:wireless_transmitter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "31F81BBBAD588D7E",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "60104A134D9CEC5D",
+      ],
+      size: 1.25,
+      id: "277FB3CC66EC6A73",
+      tasks: [
+        {
+          id: "4CF55C4C74F3CE6E",
+          type: "item",
+          item: {
+            id: "refinedstorage:portable_grid",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1B3A0CC0DC2B58ED",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "0DB3DE1CFF41622F",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 6.25,
+      shape: "square",
+      dependencies: [
+        "4AD99D4FB314DA17",
+      ],
+      size: 1.0,
+      id: "035CBB716413C717",
+      tasks: [
+        {
+          id: "63EFD21CF7370750",
+          type: "item",
+          item: {
+            id: "refinedstorage:construction_core",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "509D3D712D679B50",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "035CBB716413C717",
+        "15331B3D2CF2F61E",
+      ],
+      size: 1.25,
+      id: "0A8E37A4864E97AB",
+      tasks: [
+        {
+          id: "012E0F7661E9CF35",
+          type: "item",
+          item: {
+            id: "refinedstorage:constructor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "745315BF075148BE",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "27A44932E14614B6",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "4AD99D4FB314DA17",
+      ],
+      size: 1.0,
+      id: "50642FFA48EC351D",
+      tasks: [
+        {
+          id: "0FAB99A44A64FF55",
+          type: "item",
+          item: {
+            id: "refinedstorage:destruction_core",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "29E104D226C41206",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 6.25,
+      shape: "hexagon",
+      dependencies: [
+        "50642FFA48EC351D",
+      ],
+      size: 1.25,
+      id: "5BEBC46415172299",
+      tasks: [
+        {
+          id: "28D7D5421D8C09AA",
+          type: "item",
+          item: {
+            id: "refinedstorage:destructor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4BB4DBF574950D76",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "5CED78E1E2F5E485",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "2392528C5A47CAED",
+        "5871096EFCA3B6B0",
+      ],
+      size: 1.25,
+      id: "61FB707DE0B6ED16",
+      tasks: [
+        {
+          id: "5FDF47EE322C5A2C",
+          type: "item",
+          item: {
+            id: "refinedstorage:security_manager",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "16FEE3E47ACA9F43",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "2E27FCA6D98D9D06",
+          type: "loot",
+          exclude_from_claim_all: true,
+          table_id: 8502370445492231902,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 8.25,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "5B2B1722E6DB49C9",
+      tasks: [
+        {
+          id: "1CA085B608A3CE93",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

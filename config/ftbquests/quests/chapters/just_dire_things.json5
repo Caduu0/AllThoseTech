@@ -1,0 +1,675 @@
+{
+  id: "7D641594778975CB",
+  group: "1C2727B309BB712A",
+  order_index: 3,
+  icon: {
+    id: "justdirethings:celestigem",
+    count: 1,
+  },
+  filename: "just_dire_things",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  autofocus_id: "5401929483C3DF8B",
+  quests: [
+    {
+      x: 0.0,
+      y: 3.75,
+      shape: "square",
+      size: 1.0,
+      id: "5401929483C3DF8B",
+      tasks: [
+        {
+          id: "4085BB9DCD7F5D8E",
+          type: "item",
+          item: {
+            id: "justdirethings:gooblock_tier1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0399FFBE5922E1CC",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "5401929483C3DF8B",
+      ],
+      size: 1.0,
+      id: "234F4A510543BF4B",
+      tasks: [
+        {
+          id: "5DF7155B66D3DA0A",
+          type: "item",
+          item: {
+            id: "justdirethings:ferricore_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "686B0C0741B38FC0",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "234F4A510543BF4B",
+      ],
+      size: 1.0,
+      id: "3BDFA3C5E2D0F6C2",
+      tasks: [
+        {
+          id: "6C3260039BC0F824",
+          type: "item",
+          item: {
+            id: "justdirethings:gooblock_tier2",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "057DED19E48997EF",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.5,
+      shape: "square",
+      dependencies: [
+        "3BDFA3C5E2D0F6C2",
+      ],
+      size: 1.0,
+      id: "27CE2377DD0E7698",
+      tasks: [
+        {
+          id: "4831496590B0115A",
+          type: "item",
+          item: {
+            id: "justdirethings:blazegold_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6008E833141A64F9",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "27CE2377DD0E7698",
+      ],
+      size: 1.0,
+      id: "102A0D7FCAAB2669",
+      tasks: [
+        {
+          id: "4E39C8773E8FDE43",
+          type: "item",
+          item: {
+            id: "justdirethings:gooblock_tier3",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "304A8B983A0F2F27",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "102A0D7FCAAB2669",
+      ],
+      size: 1.0,
+      id: "5B65D4978808DE8C",
+      tasks: [
+        {
+          id: "130D4D8EAD4E0390",
+          type: "item",
+          item: {
+            id: "justdirethings:celestigem",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "091FF77FE5C4F845",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "5B65D4978808DE8C",
+      ],
+      size: 1.0,
+      id: "11ED415C84824E9B",
+      tasks: [
+        {
+          id: "3AE7ACCC3E232D3B",
+          type: "item",
+          item: {
+            id: "justdirethings:gooblock_tier4",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "52196201EE428982",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "11ED415C84824E9B",
+      ],
+      size: 1.0,
+      id: "32AE67B864F519E4",
+      tasks: [
+        {
+          id: "061B031B40D8DAE2",
+          type: "item",
+          item: {
+            id: "justdirethings:eclipsealloy_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1BA5C065E7F86DCA",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 3.75,
+      shape: "square",
+      dependencies: [
+        "234F4A510543BF4B",
+      ],
+      size: 1.0,
+      id: "6522C913A4AC30AE",
+      tasks: [
+        {
+          id: "215A160D777CD97C",
+          type: "item",
+          item: {
+            id: "justdirethings:ferricore_pickaxe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "210D3C4DC7B5A9C1",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "27CE2377DD0E7698",
+      ],
+      size: 1.25,
+      id: "0296FE46E976286B",
+      tasks: [
+        {
+          id: "723061E551919935",
+          type: "item",
+          item: {
+            id: "justdirethings:blazegold_pickaxe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "548BE55D278F8EED",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "5B65D4978808DE8C",
+      ],
+      size: 1.25,
+      id: "6C337497CB34222F",
+      tasks: [
+        {
+          id: "5921149C276E8D37",
+          type: "item",
+          item: {
+            id: "justdirethings:celestigem_paxel",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "213E877192A73088",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 5.0,
+      shape: "hexagon",
+      dependencies: [
+        "32AE67B864F519E4",
+      ],
+      size: 1.25,
+      id: "2FA3685A44F70822",
+      tasks: [
+        {
+          id: "1A9C015F9A093E99",
+          type: "item",
+          item: {
+            id: "justdirethings:eclipsealloy_paxel",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "25132D146888B87A",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "27CE2377DD0E7698",
+      ],
+      size: 1.25,
+      id: "266B72CDEAEED804",
+      tasks: [
+        {
+          id: "2CF14181CB673598",
+          type: "item",
+          item: {
+            id: "justdirethings:blockbreakert1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "177168B91D97725A",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 1.25,
+      shape: "hexagon",
+      dependencies: [
+        "266B72CDEAEED804",
+        "5B65D4978808DE8C",
+      ],
+      size: 1.25,
+      id: "5347930746AB73A7",
+      tasks: [
+        {
+          id: "61188E557ED4213D",
+          type: "item",
+          item: {
+            id: "justdirethings:blockbreakert2",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1918A8CD75BBDC63",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "27CE2377DD0E7698",
+      ],
+      size: 1.25,
+      id: "5CE3184A652B5452",
+      tasks: [
+        {
+          id: "53B41809FA909519",
+          type: "item",
+          item: {
+            id: "justdirethings:blockplacert1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "550DD1F4D364515B",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 7.5,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "27CE2377DD0E7698",
+      ],
+      size: 1.25,
+      id: "74EEFF014D6EAEF5",
+      tasks: [
+        {
+          id: "1FF189491C5C375C",
+          type: "item",
+          item: {
+            id: "justdirethings:clickert1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "17A09DB0C98C6898",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 2.5,
+      shape: "hexagon",
+      dependencies: [
+        "74EEFF014D6EAEF5",
+        "5B65D4978808DE8C",
+      ],
+      size: 1.25,
+      id: "31AC85CB814441EA",
+      tasks: [
+        {
+          id: "032CC73410B6B4C8",
+          type: "item",
+          item: {
+            id: "justdirethings:clickert2",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3B869AE170B1290C",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 5.0,
+      shape: "square",
+      dependencies: [
+        "234F4A510543BF4B",
+      ],
+      size: 1.0,
+      id: "3835680A73371A70",
+      tasks: [
+        {
+          id: "2AFA25BB98E5D957",
+          type: "item",
+          item: {
+            id: "justdirethings:generatort1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3E537E8B16AB8946",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      x: 6.0,
+      y: 5.0,
+      shape: "hexagon",
+      dependencies: [
+        "3835680A73371A70",
+        "27CE2377DD0E7698",
+      ],
+      size: 1.25,
+      id: "1A409A456426DBFC",
+      tasks: [
+        {
+          id: "29F5CEB805C4A74D",
+          type: "item",
+          item: {
+            id: "justdirethings:generatorfluidt1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0332E581985FA65B",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 9.0,
+      y: 6.25,
+      shape: "hexagon",
+      dependencies: [
+        "1A409A456426DBFC",
+        "5B65D4978808DE8C",
+      ],
+      size: 1.25,
+      id: "7564C0512BA17634",
+      tasks: [
+        {
+          id: "389AF6464B56A170",
+          type: "item",
+          item: {
+            id: "justdirethings:energytransmitter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "53BD143179523E79",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "5B65D4978808DE8C",
+      ],
+      size: 1.25,
+      id: "54C402DAE9024B23",
+      tasks: [
+        {
+          id: "72AAA860350B8C62",
+          type: "item",
+          item: {
+            id: "justdirethings:time_crystal_block",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3F362B4EB50AA91B",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 3.75,
+      shape: "hexagon",
+      dependencies: [
+        "54C402DAE9024B23",
+        "32AE67B864F519E4",
+      ],
+      size: 1.25,
+      id: "0BF1FBA063649E60",
+      tasks: [
+        {
+          id: "74F8850CE32F0867",
+          type: "item",
+          item: {
+            id: "justdirethings:paradoxmachine",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "738AD46498E5E3F1",
+          type: "xp",
+          xp: 25,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "square",
+      size: 1.0,
+      id: "2A685F3EFE9D59B3",
+      tasks: [
+        {
+          id: "3EED38018468895F",
+          type: "item",
+          item: {
+            id: "justdynathings:advanced_time_wand",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7D6FDE4B2F7AB70B",
+          type: "xp",
+          xp: 10,
+        },
+      ],
+    },
+    {
+      disable_toast: true,
+      x: 6.0,
+      y: -2.0,
+      shape: "heart",
+      hide_dependency_lines: true,
+      hide_dependent_lines: true,
+      disable_recipe_mod: true,
+      hide_until_deps_visible: true,
+      hide_until_deps_complete: true,
+      hide_text_until_complete: true,
+      size: 1.0,
+      optional: true,
+      can_repeat: false,
+      invisible: true,
+      ignore_reward_blocking: true,
+      hide_details_until_startable: true,
+      require_sequential_tasks: false,
+      hide_lock_icon: true,
+      id: "7786D79360CE2DC6",
+      tasks: [
+        {
+          id: "5936B0CB1940EC29",
+          type: "custom",
+          icon: {
+            id: "ftbquests:custom_icon",
+            count: 1,
+            components: {
+              "ftbquests:icon": "allthosetweaks:textures/allthosetechsf.png",
+            },
+          },
+          disable_toast: true,
+          optional_task: true,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}
